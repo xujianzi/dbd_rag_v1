@@ -1,0 +1,494 @@
+{
+  "version": "1.0",
+  "description": "DBD (Dead by Daylight) 知识图谱 Schema",
+  "statistics": {
+    "total_entities": 82,
+    "total_relations": 311,
+    "total_attributes": 299,
+    "entity_types_count": 3,
+    "relation_types_count": 12,
+    "attribute_types_count": 19
+  },
+  "entity_types": [
+    {
+      "name": "幸存者",
+      "count": 31,
+      "description": "游戏中的正派角色，需要修理发电机并逃离"
+    },
+    {
+      "name": "杀手",
+      "count": 33,
+      "description": "游戏中的反派角色，负责追捕和献祭逃生者"
+    },
+    {
+      "name": "游戏机制",
+      "count": 18,
+      "description": "游戏中的各种机制和交互对象"
+    }
+  ],
+  "relations": [
+    {
+      "name": "使用力量",
+      "count": 29,
+      "examples": [
+        {
+          "head": "Nemesis",
+          "tail": "T病毒"
+        },
+        {
+          "head": "军团",
+          "tail": "野性狂暴"
+        },
+        {
+          "head": "医生",
+          "tail": "卡特的電火花"
+        }
+      ],
+      "description": "杀手使用的特殊能力"
+    },
+    {
+      "name": "使用武器",
+      "count": 28,
+      "examples": [
+        {
+          "head": "Nemesis",
+          "tail": "雙拳"
+        },
+        {
+          "head": "军团",
+          "tail": "猎刀"
+        },
+        {
+          "head": "医生",
+          "tail": "狼牙棒"
+        }
+      ],
+      "description": "杀手使用的武器"
+    },
+    {
+      "name": "可以修理",
+      "count": 1,
+      "examples": [
+        {
+          "head": "幸存者",
+          "tail": "发电机"
+        }
+      ],
+      "description": "逃生者可以修理的对象"
+    },
+    {
+      "name": "可以挂钩",
+      "count": 1,
+      "examples": [
+        {
+          "head": "杀手",
+          "tail": "钩子"
+        }
+      ],
+      "description": "杀手可以执行的动作"
+    },
+    {
+      "name": "可以破坏",
+      "count": 1,
+      "examples": [
+        {
+          "head": "杀手",
+          "tail": "发电机"
+        }
+      ],
+      "description": "杀手可以破坏的对象"
+    },
+    {
+      "name": "可以被挂在",
+      "count": 1,
+      "examples": [
+        {
+          "head": "幸存者",
+          "tail": "钩子"
+        }
+      ],
+      "description": "逃生者被挂的位置"
+    },
+    {
+      "name": "可以解救队友从",
+      "count": 1,
+      "examples": [
+        {
+          "head": "幸存者",
+          "tail": "钩子"
+        }
+      ],
+      "description": "逃生者救援队友的位置"
+    },
+    {
+      "name": "归属角色",
+      "count": 71,
+      "examples": [
+        {
+          "head": "与我共舞",
+          "tail": "凯特·登森"
+        },
+        {
+          "head": "了如指掌",
+          "tail": "门徒"
+        },
+        {
+          "head": "侦探直觉",
+          "tail": "大卫·泰普"
+        }
+      ],
+      "description": "技能归属的角色"
+    },
+    {
+      "name": "拥有技能",
+      "count": 71,
+      "examples": [
+        {
+          "head": "凤敏",
+          "tail": "技术员"
+        },
+        {
+          "head": "凤敏",
+          "tail": "警戒"
+        },
+        {
+          "head": "凤敏",
+          "tail": "轻盈敏捷"
+        }
+      ],
+      "description": "角色拥有的技能"
+    },
+    {
+      "name": "本名为",
+      "count": 24,
+      "examples": [
+        {
+          "head": "医生",
+          "tail": "赫尔曼·卡特"
+        },
+        {
+          "head": "地獄修士",
+          "tail": "艾略特・斯賓塞"
+        },
+        {
+          "head": "奇點",
+          "tail": "赫克斯-A7-13"
+        }
+      ],
+      "description": "角色的真实姓名"
+    },
+    {
+      "name": "激活后开启",
+      "count": 1,
+      "examples": [
+        {
+          "head": "发电机",
+          "tail": "逃生大门"
+        }
+      ],
+      "description": "游戏机制的连锁效果"
+    },
+    {
+      "name": "类型",
+      "count": 82,
+      "examples": [
+        {
+          "head": "Nemesis",
+          "tail": "杀手"
+        },
+        {
+          "head": "乌鸦",
+          "tail": "游戏机制"
+        },
+        {
+          "head": "亚当·弗朗西斯",
+          "tail": "幸存者"
+        }
+      ],
+      "description": "实体的类型分类"
+    }
+  ],
+  "attributes": [
+    {
+      "name": "III级稀有度",
+      "count": 1,
+      "examples": [
+        {
+          "entity": "技能",
+          "value": "罕见"
+        }
+      ],
+      "description": "三级技能的稀有度"
+    },
+    {
+      "name": "II级稀有度",
+      "count": 1,
+      "examples": [
+        {
+          "entity": "技能",
+          "value": "稀少"
+        }
+      ],
+      "description": "二级技能的稀有度"
+    },
+    {
+      "name": "I级稀有度",
+      "count": 1,
+      "examples": [
+        {
+          "entity": "技能",
+          "value": "不常见"
+        }
+      ],
+      "description": "一级技能的稀有度"
+    },
+    {
+      "name": "完整修理耗时",
+      "count": 1,
+      "examples": [
+        {
+          "entity": "发电机",
+          "value": "90秒"
+        }
+      ],
+      "description": "完整修理所需时间"
+    },
+    {
+      "name": "定位类型",
+      "count": 5,
+      "examples": [
+        {
+          "entity": "大卫·金",
+          "value": "团队支援"
+        },
+        {
+          "entity": "德怀特·费菲尔德",
+          "value": "团队支援"
+        },
+        {
+          "entity": "德怀特·费菲尔德",
+          "value": "团队领袖"
+        }
+      ],
+      "description": "角色的定位和特点"
+    },
+    {
+      "name": "对象类型",
+      "count": 18,
+      "examples": [
+        {
+          "entity": "乌鸦",
+          "value": "游戏机制"
+        },
+        {
+          "entity": "发电机",
+          "value": "游戏机制"
+        },
+        {
+          "entity": "图腾",
+          "value": "游戏机制"
+        }
+      ],
+      "description": "对象的类型分类"
+    },
+    {
+      "name": "技能检验失败惩罚",
+      "count": 1,
+      "examples": [
+        {
+          "entity": "发电机",
+          "value": "10%进度损失"
+        }
+      ],
+      "description": "技能检验失败的惩罚"
+    },
+    {
+      "name": "技能类型",
+      "count": 71,
+      "examples": [
+        {
+          "entity": "与我共舞",
+          "value": "幸存者技能"
+        },
+        {
+          "entity": "了如指掌",
+          "value": "杀手技能"
+        },
+        {
+          "entity": "侦探直觉",
+          "value": "幸存者技能"
+        }
+      ],
+      "description": "技能的类型（杀手技能/幸存者技能）"
+    },
+    {
+      "name": "最大同时修理人数",
+      "count": 1,
+      "examples": [
+        {
+          "entity": "发电机",
+          "value": "4人"
+        }
+      ],
+      "description": "可同时修理的最大人数"
+    },
+    {
+      "name": "本名",
+      "count": 24,
+      "examples": [
+        {
+          "entity": "医生",
+          "value": "赫尔曼·卡特"
+        },
+        {
+          "entity": "地獄修士",
+          "value": "艾略特・斯賓塞"
+        },
+        {
+          "entity": "奇點",
+          "value": "赫克斯-A7-13"
+        }
+      ],
+      "description": "角色的真实姓名"
+    },
+    {
+      "name": "武器",
+      "count": 28,
+      "examples": [
+        {
+          "entity": "Nemesis",
+          "value": "雙拳"
+        },
+        {
+          "entity": "军团",
+          "value": "猎刀"
+        },
+        {
+          "entity": "医生",
+          "value": "狼牙棒"
+        }
+      ],
+      "description": "杀手使用的武器"
+    },
+    {
+      "name": "特殊能力",
+      "count": 29,
+      "examples": [
+        {
+          "entity": "Nemesis",
+          "value": "T病毒"
+        },
+        {
+          "entity": "军团",
+          "value": "野性狂暴"
+        },
+        {
+          "entity": "医生",
+          "value": "卡特的電火花"
+        }
+      ],
+      "description": "杀手的特殊能力"
+    },
+    {
+      "name": "第一阶段时间",
+      "count": 1,
+      "examples": [
+        {
+          "entity": "钩子",
+          "value": "60秒"
+        }
+      ],
+      "description": "第一阶段持续时间"
+    },
+    {
+      "name": "第二阶段时间",
+      "count": 1,
+      "examples": [
+        {
+          "entity": "钩子",
+          "value": "60秒"
+        }
+      ],
+      "description": "第二阶段持续时间"
+    },
+    {
+      "name": "等级数量",
+      "count": 1,
+      "examples": [
+        {
+          "entity": "技能",
+          "value": "3个等级"
+        }
+      ],
+      "description": "技能等级的数量"
+    },
+    {
+      "name": "自我脱钩概率",
+      "count": 1,
+      "examples": [
+        {
+          "entity": "钩子",
+          "value": "4%"
+        }
+      ],
+      "description": "自我脱钩的成功概率"
+    },
+    {
+      "name": "角色类型",
+      "count": 64,
+      "examples": [
+        {
+          "entity": "Nemesis",
+          "value": "杀手"
+        },
+        {
+          "entity": "亚当·弗朗西斯",
+          "value": "幸存者"
+        },
+        {
+          "entity": "伊洛迪·拉科托",
+          "value": "幸存者"
+        }
+      ],
+      "description": "角色的类型（杀手/幸存者）"
+    },
+    {
+      "name": "解锁等级",
+      "count": 33,
+      "examples": [
+        {
+          "entity": "与我共舞",
+          "value": "30级"
+        },
+        {
+          "entity": "了如指掌",
+          "value": "35级"
+        },
+        {
+          "entity": "侦探直觉",
+          "value": "35级"
+        }
+      ],
+      "description": "技能解锁所需的等级"
+    },
+    {
+      "name": "难度等级",
+      "count": 17,
+      "examples": [
+        {
+          "entity": "克劳黛特·莫莱",
+          "value": "容易"
+        },
+        {
+          "entity": "凤敏",
+          "value": "一般"
+        },
+        {
+          "entity": "劳丽·斯特罗德",
+          "value": "困难"
+        }
+      ],
+      "description": "角色的上手难度"
+    }
+  ]
+}

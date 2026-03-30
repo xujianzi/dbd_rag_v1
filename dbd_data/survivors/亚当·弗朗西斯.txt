@@ -1,0 +1,120 @@
+【页面标题】亚当·弗朗西斯
+==================================================
+亚当·弗朗西斯 是其中一個 Survivors currently featured in Dead by Daylight .
+他是 CHAPTER IX: Shattered Bloodline 中倖存者角色, 此章節DLC發行於2018年09月18號。
+
+────────────────────────────────────────
+【目录】
+────────────────────────────────────────
+  • 1 Overview
+  • 2 Lore
+  • 3 亞當的技能
+  • 4 Achievements
+  • 5 Customisation 5.1 Default 5.2 Prestige 5.3 Event 5.4 DLC 5.5 Archives 5.6 In-Game Store 5.6.1 Outfits 5.6.2 Heads 5.6.3 Torsos 5.6.4 Legs
+  • 5.1 Default
+  • 5.2 Prestige
+  • 5.3 Event
+  • 5.4 DLC
+  • 5.5 Archives
+  • 5.6 In-Game Store 5.6.1 Outfits 5.6.2 Heads 5.6.3 Torsos 5.6.4 Legs
+  • 5.6.1 Outfits
+  • 5.6.2 Heads
+  • 5.6.3 Torsos
+  • 5.6.4 Legs
+  • 6 DLC 6.1 Available DLC 6.2 Unavailable DLC
+  • 6.1 Available DLC
+  • 6.2 Unavailable DLC
+  • 7 Gallery
+
+────────────────────────────────────────
+【Overview [ ]】
+────────────────────────────────────────
+亚当·弗朗西斯 是個足智多謀的教師，能夠快速適應新環境並制定新策略。
+他的專屬技能 : Diversion , Deliverance , and Autodidact , help him to distract the Killer, survive desperate situations and become more skilled as the trial continues.
+Difficulty rating: Intermediate (based on only using his Unique Perks)
+
+────────────────────────────────────────
+【Lore [ ]】
+────────────────────────────────────────
+Adam was born in Rollington Town in Kingston, Jamaica. His father died in a car accident when he was two, and his uncle took him in. His uncle was a strict, but fair man, who raised him to value education.
+At Kingston College, Adam discovered his father's published works, which triggered his passion for literature. His campus, however, was known for its focus on athletics. As a shy teenager with his nose stuck in books, he was the perfect prey for bullies. What he lacked in sports, he made up in grit. He learned to defend himself in the thick of it.
+It's during his years in college that he started to imagine his life elsewhere. While his close friends orbited the music industry, he followed a surer path. His grades granted him admission to higher education, and there was a demand for teachers abroad.
+After graduating university, he taught extra classes to afford applying fees overseas. He had a steady diet of long commutes, grading piles, nightly lesson plans, and early classes. After a year, he managed to apply for a position abroad. His first plane ride took him to Southern Japan for a new start.
+His life in Kagoshima was hectic. There was little time to do everything he took for granted back home. His Japanese was elementary at best, which slowed him down. Buying groceries took hours, long commutes had to be planned, and lesson plans relied on Japanese notions, which he had to learn.
+But after a few months, he found his rhythm. He reflected on it one morning while riding the train to work. He no longer had to study the Kanji characters filling the map. He knew his way. His language skills had improved, he felt connected to his students, and he'd treat himself to luxurious restaurants on weekends. He even had his first vacation planned.
+Within seconds, Adam's world was brought down to a slow motion. Rails hissed, bags came pouring down, and the floor trembled before the hit: Adam crashed forward as the train flipped upside down. He landed on a window pane as an unhinged door came flying at a passenger. He rolled over so that the door would hit him instead of the girl. He shut his eyes as he braced for impact, but nothing happened.
+He squinted one eye open and he saw nothing but darkness. A heavy Fog had taken over the train. Ice seemed to flow through his body, reaching his lips first, then the tip of his fingers before spreading to his legs. Lulled by the warm hum of the dark whisper, he closed his eyes, drifting.
+No one truly knows what happened to Adam Francis. The school teachers imagined the worst when they watched the train derailment on the news and saw he was missing. Their fears seemed to be confirmed when Adam's bag was recovered from the crash site, but his body was never found. To this day, his uncle believes that Adam took off after the train crash, alive still, somewhere out there.
+
+────────────────────────────────────────
+【亞當的技能 [ ]】
+────────────────────────────────────────
+這些技能一開始只會出現在亞當的 血網 裡。在到達30等後, 可傳授的版本會在以下等級出現在血網:
+  • 声东击西 - 30等
+  • 善有善报 - 35等
+  • 自学成才 - 40等
+解鎖後，所有逃生者將可以在各自的 血網 裡找到亞當的技能。
+主動技能。 在不被追逐的情況下在殺手的恐懼範圍內逗留 40 / 35 / 30 秒， 聲東擊西 便會激活。 當 聲東擊西 處于激活狀態時，靜止蹲伏並按下 主動能力鍵 ，可以扔出一顆鵝卵石，可在 20 米範圍內干擾殺手的注意力。 技能被使用過後冷卻。 干擾由兩部分組成：
+  • 響亮的聲音提示
+  • 血絲劃痕
+“簡單的事和正確的事是兩碼事。如果將兩者混淆，難以預料你會變成什麽樣的人。” ——亞當·弗朗西斯
+成功安全解救一名上钩逃生者后，技能便会激活。
+赋予你 100 % 的上钩自行挣脱的成功率。
+成功使用 善有善报 技能挣脱 钩子 后将受到 不愈 状态 （无法恢复至健康状态）影响，持续 100 / 80 / 60 秒。
+“抚养我长大的人教会了我如何在逆境中求生。”——亚当·弗朗西斯
+进入游戏时，治疗 逃生者 动作中的 技能检验 （QTE）默认造成 -25 % 的进度惩罚。
+治疗他人时每成功完成一次技能检验，都会使你获得一个代币，上限 3 / 4 / 5 代币。
+每个代币会赋予你 +15 % 的成功完成技能检验的进度奖励。
+当使用 自学成才 技能时将无法触发完美的技能检验。
+  • 当使用 医疗箱 道具进行治疗时 自学成才 技能将不会生效。
+“只要努力，一切皆有可能”——亚当·弗朗西斯
+
+────────────────────────────────────────
+【Achievements [ ]】
+────────────────────────────────────────
+Main article: Achievements
+There is currently 1 Achievement which is related to Adam. Template:AchSurv
+
+────────────────────────────────────────
+【Customisation [ ]】
+────────────────────────────────────────
+Players can customise their Character by choosing one outfit style from each category. Blood-stained attire is obtained after Adam reaches Level 50 and prestiges.
+Adam's attire includes:
+
+▶ Default [ ]
+Template:Adam's Default Cosmetics
+
+▶ Prestige [ ]
+Template:Adam's Prestige Cosmetics
+
+▶ Event [ ]
+Template:Adam's Event Cosmetics
+
+▶ DLC [ ]
+Template:Adam's DLC Cosmetics
+
+▶ Archives [ ]
+Template:Adam's Archive Cosmetics
+
+▶ In-Game Store [ ]
+Template:Adam's Outfit Store
+Template:Adam's Head Store
+Template:Adam's Torso Store
+Template:Adam's Leg Store
+
+────────────────────────────────────────
+【DLC [ ]】
+────────────────────────────────────────
+Main article: Downloadable Content
+Adam is currently part of 1 DLC Package:
+
+▶ Available DLC [ ]
+  • Shattered Bloodline
+
+▶ Unavailable DLC [ ]
+  • None
+
+────────────────────────────────────────
+【Gallery [ ]】
+────────────────────────────────────────
+For more go to Adam's Gallery

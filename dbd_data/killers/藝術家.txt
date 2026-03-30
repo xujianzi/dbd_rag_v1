@@ -1,0 +1,333 @@
+【页面标题】藝術家
+==================================================
+藝術家 ，本名 卡米娜·莫拉 ，是 黎明杀机 中的 37 位 杀手 之一。
+她是发布于 2021年 11月 30日的 DLC 章节22：谋杀画像 中所推出的一名杀手。
+
+────────────────────────────────────────
+【目录】
+────────────────────────────────────────
+  • 1 概述
+  • 2 背景故事
+  • 3 装备配置 3.1 藝術家的技能 3.1.1 转生 3.2 武器：锋利调色刀 3.3 力量：折磨鸦群 3.3.1 力量的细节 3.4 力量: 折磨鴉群 3.5 折磨鸦群的附加品
+  • 3.1 藝術家的技能 3.1.1 转生
+  • 3.1.1 转生
+  • 3.2 武器：锋利调色刀
+  • 3.3 力量：折磨鸦群 3.3.1 力量的细节
+  • 3.3.1 力量的细节
+  • 3.4 力量: 折磨鴉群
+  • 3.5 折磨鸦群的附加品
+  • 4 成就
+  • 5 自定义外观选项 5.1 预设 5.2 转生 5.2.1 技能护符 5.3 特殊 5.4 活动 5.5 藏书库 5.6 商城 5.7 Alternate Character Models
+  • 5.1 预设
+  • 5.2 转生 5.2.1 技能护符
+  • 5.2.1 技能护符
+  • 5.3 特殊
+  • 5.4 活动
+  • 5.5 藏书库
+  • 5.6 商城
+  • 5.7 Alternate Character Models
+  • 6 DLC 6.1 可购买的 DLC
+  • 6.1 可购买的 DLC
+  • 7 History 7.1 Special Vulnerability
+  • 7.1 Special Vulnerability
+  • 8 更新日志 8.1 补丁 6.7.0
+  • 8.1 补丁 6.7.0
+  • 9 冷知识 9.1 Audio Emitters 9.2 Dire Crows 9.3 Falling from Height
+  • 9.1 Audio Emitters
+  • 9.2 Dire Crows
+  • 9.3 Falling from Height
+  • 10 图库 10.1 游戏内图片
+  • 10.1 游戏内图片
+
+────────────────────────────────────────
+【概述 [ ]】
+────────────────────────────────────────
+藝術家 是一名远程侦察型杀手，能够发射恐鸦穿越地图发现并攻击逃生者
+她的专属技能包括 冷酷之拥 、 天灾钩子：痛苦共鸣 与 厄咒：余痕 使她可以阻断逃生者的目标、折磨被钩住的逃生者以及将被摧毁的图腾转为自己的优势
+难度: 适中 （这些杀手要求玩家熟悉角色的基础知识，即使他们与简单的杀手有共同的机制）
+
+────────────────────────────────────────
+【背景故事 [ ]】
+────────────────────────────────────────
+更多的故事在 “古书第12册 - 失谐”： Twelve to Midnight. The Crows.
+卡米娜·莫拉是一位卓有天赋的艺术家，背负着弟弟死亡的愧疚。在智利南部一个崎岖的沿海村庄长大的她，会对巴塔哥尼亚的崇高景观进行写生。她坐在外面，一边画着戏剧性的峡湾，一边喂着在房子旁边的树上筑巢的乌鸦。
+她从小就背负着母亲突然离开的愧疚。她的父亲又把母亲的遗弃归咎于卡米娜，这使她更加悲痛。尽管她自己还是个孩子，但她已经成了马蒂亚斯——她弟弟的照顾者。
+一年后的某天，卡米娜正和马蒂亚斯在外面画画，这时电话响了。她的父亲仍然在院子里，喝着啤酒。卡米娜急忙跑到屋里接电话，几秒钟后就挂断了。当她出门后，却发现怎么都找不到马蒂亚斯。她问父亲，但他丝毫没有关注过马蒂亚斯的去向。她呼喊自己弟弟的名字，到处找他在哪里。在寻找的过程中，她看到一件鲜红色的外套漂浮在房子旁边的狭窄小河上——那是马蒂亚斯的外套。她跳进小河，发现他漂浮在水面上，眼神空洞，一眨不眨。他掉进河里淹死了。
+她的尖叫声仿佛撕开了天空。卡米娜的父亲发现她在小河岸边啜泣，怀里抱着弟弟的尸体，周围是一群乌鸦。她的父亲把马蒂亚斯的尸体从她身边抢走，而她一直哭到声嘶力竭。
+第二天早上，整个世界仿佛都笼罩在黑暗里。她父亲一言不发，因为他已不需要说什么。卡米娜知道一切都是自己的错。几个月过去了，但她的失落感却仍像晨露一样新鲜。由于对自我的厌恶，她无法再画画了。没有了马蒂亚斯，生活毫无意义。
+在马蒂亚斯生日的那个黯淡早晨，卡米娜走到离家几个街区远的一座窄桥上。她确信没有什么能给她带来解脱。母亲离开，弟弟去世，而父亲只会怪罪她。她相信自己对人世没什么眷恋了。
+卡米娜走到矗立在湍急河流上的桥栏杆前。当地人给这里取了个绰号叫“死亡之跃”。几辆车驶过卡米娜身边，但没有一辆停下来。似乎没人在乎她。她爬过栏杆站在桥的边缘，她的腿摇摇晃晃。她往下看着汹涌的河水砸向一块巨石。她闭上眼睛。我们很快会再见，马蒂亚斯。
+突然，天空中传来一阵嘈杂的啼叫声。卡米娜睁开眼睛，看到一片羽毛组成的黑云飞向自己。黑云裂开，光亮的黑色乌鸦从天空中飞来。有一只落在她的肩膀上，紧紧盯着卡米娜的眼睛，仿佛在窥视她的灵魂。她抓着栏杆的手松开了，乌鸦聒噪地叫了起来。卡米娜疑惑地凝视着乌鸦。
+又一只乌鸦落在栏杆上，紧接着又一只。很快，一大群乌鸦都落在桥的栏杆上，紧紧地贴着她。她感觉到它们沉重的目光盯着她，充满了算计和神秘感，似乎在评估自己。她低头看了一下，结果一阵雷鸣般的叫声打断了她的黑暗冲动。鸦群似乎很担心她的性命。当她悬挂在边缘，风吹过她的乌发时，卡米娜感觉自己成了它们的一份子。自从马蒂亚斯死后，卡米娜第一次觉得自己并不孤独。
+她决定再给人生一次机会，回到了家里。鸦群离开了，但卡米娜怀疑自己如果再出什么事的话，它们肯定还会回来。
+卡米娜从她的磨难中得到启发，拿起了画笔。在随后的几周里，她画下了自己的经历，用黑色墨水描绘了“死亡之跃”与一片羽毛黑云，那是拯救她生命的鸦群。这段经历是变革性的，开启了她标志性的水墨超现实主义艺术。
+几年后，一些颜色刺破了纯粹的黑暗，这种媒介的转变进一步拓展了她的艺术形式。她在繁忙的街角绘制大型壁画，设计华丽的服装，以及朗诵激进的诗歌。卡米娜的艺术大规模地展示了家中亲人之间发生的悲剧，使人无法忽视。而她不管在哪里表演，乌鸦都如影随形。
+她的表演语法大胆，而某些艺术家也发觉她的风格鲜活而开始注意她。她与一群理解自己偶像派观点的画家们的关系越来越密切。她依靠自己的表演引发了“大规模超现实主义”运动，并最终成为现象级运动。
+她日益增长的名气吸引了一家跨国企业“瓦克公司”的委托。卡米娜调查了这个集团，结果发现他们把艺术品赠送给了一些不光彩的国会议员。瓦克公司委托的艺术家随后都下落不明了。
+卡米娜决心要揭露这个集团与政治腐败的联系，于是接受了委托。接下来的一周，卡米娜在一个公墓的骨灰盒上画了一幅巨大的壁画，将瓦克公司的标志画成了一个超现实主义的死神，收割着智利家庭的田地。她作画时穿了一件戏剧式服装，上面缝制了一首关于政治革命的诗。
+这幅作品引发了一场关于腐败的激进辩论。这场争论也让卡米娜成为了靶子。在收到匿名的死亡威胁后，她在父亲的房子里避难，为了安全起见，她还带上了自己最亲密的朋友们。
+某天晚上，一群蒙面枪手闯进了房子里。他们迅速制服了卡米娜和她的朋友，扔进一辆货车后迅速离开。
+第二天早上，一阵干涩的微风将沙尘吹到卡米娜的脸上唤醒了她。她坐在沙漠中央的一张椅子上，双腿被绑，双手被铐。她的朋友们也被五花大绑躺在地上。一片阴影笼罩在她的脸上。卡米娜抬起头。
+一个身穿长袍、用黑兜帽遮住脸的男人向她走来。他从长袍里掏出一把银质小刀。
+他抓住她的手，用一种陌生的语言背诵了一首赞美诗。卡米娜对上他的目光。他停止了吟诵，然后突然用小刀用力一砍。
+她痛苦的尖叫让她的朋友们在一幅可怕景象中醒来：卡米娜的双手被切断，落在了沙地上。
+蒙面人满意地微笑起来。现在看你还怎么画画？卡米娜一边咒骂一边尖叫着，拼命想挣脱束缚。
+男人捏住卡米娜的下巴。她朝着他的脸上吐口水。
+他哼了一声，撬开她的嘴，扯出了她的舌头。卡米娜挣扎着想摆脱手铐。他粗暴地一刀砍下了卡米娜的舌头。
+她痛苦地嚎叫起来。男人在长袍上把小刀擦干净，留下一片血迹。现在看你还怎么背诗？
+悲伤在卡米娜的胸口涌动，甚至比疼痛还要尖锐。被无法控制的愤怒所淹没，悲伤和失落盖过了她的感知。她已经失去了她的弟弟。而现在她又失去了应对这种痛苦的唯一方法。卡米娜像失去弟弟那天一样尖叫起来。
+聒噪的叫声在荒原上回荡。天空被旋风般的乌云所遮蔽。黑色羽毛落在卡米娜流血的手臂上。她抬起头来，看到一股乌鸦形成的洪流从云层中喷涌而出，俯冲向蒙面人。
+当贪婪的乌鸦无情地啄食他的血肉时，卡米娜笑了，看着她的超现实主义艺术变成了现实。
+但当她看到乌鸦转向下一个目标——她躺在地上的朋友们时，她的心愤怒地跳动起来。被痛苦、内疚和惊恐压倒的她大叫出声。但这是徒劳的，贪婪的乌鸦是无法控制的。
+随着她的朋友们痛苦的尖叫声越来越尖锐，黑暗笼罩了她的双眼。死亡即将来临，而这次又是她的错。
+一股深沉的黑雾吞没了她。
+
+────────────────────────────────────────
+【装备配置 [ ]】
+────────────────────────────────────────
+
+▶ 藝術家的技能 [ ]
+藝術家 有 3 个专属的 技能 ：
+（技能描述未加入 Template:Perk desc ）
+（技能描述未加入 Template:Perk desc ）
+（技能描述未加入 Template:Perk desc ）
+Each time a Survivor is hooked for the first time, Grim Embrace gains 1 Token. Upon reaching 4 Tokens, Grim Embrace activates:
+  • Blocks all 发电机 for 30 / 35 / 40 秒
+  • The 气场 of the 血祭品 is revealed to you for 6 秒
+"Are we nothing but prisoners to our sorrow?" — Carmina Mora
+At the start of the Trial, 4 random Hooks are changed into Scourge Hooks:
+  • The 气场 of Scourge Hooks are revealed to you in 白色
+技能开局拥有 4 层印记，每名逃生者初次被钩在天灾钩子上时，技能失去 1 层印记
+  • 当前最高修理进度的 发电机 爆炸，立即损失 15 / 20 / 25 % 进度，并开始回退
+  • Normal Generator Regression applies afterwards.
+  • All Survivors repairing that Generator will scream, but not reveal their location.
+印记耗尽后技能在本场对局剩余时间内无法再次使用 "The pain spills beyond flesh/darkness staining the horizon." — Girl in the Shadow by Carmina Mora
+  • You see the 气场 of cleansed 图腾
+You can perform a ritual on a cleansed Totem to resurrect it as a Rekindled Totem. For each Rekindled Totem active at the same time, Hex: Pentimento gains an additional effect:
+  • 1 Totem: reduces all Survivors' Repair speed by 20 / 25 / 30 %
+  • 2 Totems: reduces all Survivors' Healing speed by 20 / 25 / 30 %
+  • 3 Totems: reduces all Survivors' Recovery speed from being downed by 20 / 25 / 30 %
+  • 4 Totems: reduces all Survivors' Exit Gate Opening speed by 20 / 25 / 30 %
+  • 5 Totems: all Totems are permanently blocked by 恶灵
+When a Rekindled Totem is cleansed, its remains are consumed by The Entity and it cannot be rekindled. "Though a pentimento is an inherently concealed piece of art, there is something to be said of the desire to discover that which is beyond." — A Guide to Art & Process (1961)
+
+▶ 转生 [ ]
+转生 藝術家 会自动将她的可分享技能 等级 I 添加到所有杀手的技能库中，並解锁其他杀手可在 血网 升级的能力。
+再转生两次 藝術家 将会自动把 等级 II 和 等级 III 添加到所有杀手的技能库里。
+
+▶ 武器：锋利调色刀 [ ]
+锋利调色刀 是 藝術家 的主要武器。 The absurd edges of reality forged a sharp blade out of the palette knife she once used to paint her murals.
+
+▶ 力量：折磨鸦群 [ ]
+更多关于 折磨鸦群 的细节，请参考 主条目
+长按 力量键 可蓄力折磨鸦群。蓄力完毕后，按下攻击鍵召唤一只恐鸦。你可以继续长按力量键并再次按下 攻击键 以快速重复此动作。
+恐鸦被召唤后会休眠一段时间。召唤新的恐鸦会延长此前已召唤的恐鸦休眠时间。
+按下 能力键 即可命令恐鸦起飞。
+恐鸦飞行期间可以在短距离内造成伤害。杀手可以通 过恐鸦的飞行路径获得提示。
+恐鸦超过飞行路径继续前进后不会再造成伤害,但可 以穿过各种障碍物,并利用杀手本能显示附近的逃生 者。
+在此阶段，恐鸦可以产生鸦群包围自己命中的逃生者，并使杀手看到被包围的逃生者身上的鸦群 气场 。 逃生者可以通过驱赶动作或进入储物柜将鸦群驱赶离开。在此期间，鸦群的气场不会对杀手显示。
+被鸦群包围的逃生者如果被第二只恐鸦命中则会受到伤害。
+BIRDS OF TORMENT Press the Power button to charge Birds of Torment . Once fully charged, tap the Attack button to summon a Dire Crow . This action can be repeated in quick succession by continuously holding the Power button and tapping the Attack button again.
+恐鸦： When at least one Dire Crow is summoned, it stays idle for a limited amount of time. Spawning a new Dire Crow will extend the time the previously spawned Dire Crow stays idle.
+Tap the Ability button to propel all Idle Dire Crows into flight, following their indicated Flight Path .
+飞行路径： Dire Crows inflict damage to Survivors while still on their Flight Path , which is indicated to The Artist .
+Once Dire Crows continue past their individual Flight Paths or fly through an obstacle within it, they turn into a Swarm , able to pass through any obstacles while flying on through the environment.
+鸦群： While a Swarm continues in a straight line throughout the environment, it will reveal any nearby Survivors through Killer Instinct .
+If a Swarm collides with a Survivor, it will start to swarm them with a Murder of Crows. The 气场 of the Swarm is revealed to The Artist in white at all times, except for when it is being repelled.
+If a Swarm collides with an already Swarmed Survivor, it will inflict damage.
+驱赶： Swarmed Survivors can repel the Swarm either by completing the Repel action or by entering a 柜子 . During this time, the Swarm's Aura is not revealed to The Artist .
+Colliding with an idle Dire Crow while repelling the Swarm , will reset the Repel action.
+
+▶ 力量的细节 [ ]
+行动速度：
+主要文章
+  • Summon, Charge, Cool-down, Fire: 3.68 m/s
+  • Projectile on Flight Path (initially): 20 m/s
+  • Projectile on Flight Path (eventually, after 0.3 seconds): 35 m/s
+  • Projectile off Flight Path : 35 m/s
+Dire Crows:
+  • Projectile speed on Flight Path : 20 m/s initially; 35 m/s after 0.3 seconds
+  • Projectile speed off Flight Path : 35 m/s
+  • Fire Cool-down duration: 1 second This refers to how long The Artist must wait after summoning a Dire Crow before it can be launched.
+  • This refers to how long The Artist must wait after summoning a Dire Crow before it can be launched.
+  • Aura visibility for Survivors: 0.75 seconds This refers to how long Survivors see the Aura of Dire Crow that was just launched.
+  • This refers to how long Survivors see the Aura of Dire Crow that was just launched.
+  • Audio range: 12 metres This refers to the radius in which a nearby Dire Crow will emit sound effects that can be heard by Survivors.
+  • This refers to the radius in which a nearby Dire Crow will emit sound effects that can be heard by Survivors.
+  • Idle timer: 10 seconds This refers to how long Dire Crows can stay idle before they disintegrate. The timer is reset whenever The Artist places another Dire Crow .
+  • This refers to how long Dire Crows can stay idle before they disintegrate. The timer is reset whenever The Artist places another Dire Crow .
+  • Invincibility buffer: 0.75 seconds This refers to how long Survivors are immune from second Dire Crow hits after a first hit.
+  • This refers to how long Survivors are immune from second Dire Crow hits after a first hit.
+  • Sound warning can be heard when idle Dire Crow is close to expire.
+Ammunition:
+  • Default capacity: 3 Dire Crows
+  • Full Recharge times: after disintegrating from idling: 2 seconds after firing 1 Dire Crow : 5 seconds after firing 2 Dire Crows : 9 seconds after firing 3 Dire Crows : 12 seconds after firing 4 Dire Crows : 14 seconds after firing 5 Dire Crows : 15 seconds (not possible with current Add-ons, but the cool-down is defined in code nevertheless).
+  • after disintegrating from idling: 2 seconds
+  • after firing 1 Dire Crow : 5 seconds
+  • after firing 2 Dire Crows : 9 seconds
+  • after firing 3 Dire Crows : 12 seconds
+  • after firing 4 Dire Crows : 14 seconds
+  • after firing 5 Dire Crows : 15 seconds (not possible with current Add-ons, but the cool-down is defined in code nevertheless).
+Summoning:
+  • Charge time: 1 second
+  • Spawn distance from The Artist : 2.5 metres
+  • Cool-down between summons: 0.5 seconds
+  • Cool-down after firing: 1.5 seconds
+Flight Path:
+  • Guide length: 8 metres
+  • Guide width: 1 metre
+  • Path length: 7.5 metres
+  • Dire Crow spawn height: 1.3 metres
+Spawn Restrictions:
+  • Distance from other Dire Crows : >1 metre
+  • Distance from Generators & Hooks: No restriction
+  • Distance from hooked Survivors: >10 metres
+  • Distance from Exit Gate Switch: >2 metres
+  • Distance from Hatch: >1 metre
+Repel Action:
+  • Interaction duration: 8 seconds
+  • Aura Linger duration: 2.5 seconds This refers to how long The Artist will continue to see the Swarm after the Survivor starts to repel them.
+  • This refers to how long The Artist will continue to see the Swarm after the Survivor starts to repel them.
+  • Repelling lowers the volume of the cawing emitted by the Swarm .
+Destructive Action (obsolete):
+This mechanic was removed with 补丁 6.7.0 .
+  • By shining a flashlight on a Dire Crow , Survivors could remove them until the rest either disintegrated, or were launched.
+  • Flashlight Burn time: 1 second
+杀手本能：
+  • Linger duration: 3 seconds
+  • Delay buffer: 0.26 seconds
+  • Grace period: 4 seconds If a Survivor was hit within this period, it will cancel 杀手本能
+  • If a Survivor was hit within this period, it will cancel 杀手本能
+
+▶ 力量: 折磨鴉群 [ ]
+按下力量键读条1s，可在视角前长2.5m范围内召唤恐鸦并指定恐鸦之后飞行的方向，在此期间移动速度3.68m/s
+召唤完毕后恐鸦进入一段休眠时间，在休眠时间内再次按下力量键使恐鸦沿指定方向直线飞行(恐鸦的飞行无视障碍物)
+飞行开始后，在无障碍物遮挡的8m范围内命中逃生者，将对逃生者造成伤害
+(注：恐鸦触碰障碍物的判定为直接穿过障碍物，像穿过板窗或较低障碍物不属于触碰)
+若恐鸦飞过障碍物后命中逃生者不会造成伤害，并用杀手本能将周围逃生者的位置报告给杀手
+恐鸦刚开始飞行时的速度为20m/s，超过8m后提升为35m/s
+恐鸦数量为3只，发射1/2/3只恐鸦的冷却时间为5/9/12s
+冷却时恢复恐鸦发射次数，会一口气恢复所有恐鸦(与护士鬼影步的分开冷却有所不同)
+恐鸦命中逃生者后产生鸦群围绕逃生者，鸦群的气场将会杀手看见
+逃生者和挣脱或进入柜子来驱散鸦群
+被鸦群缠身的逃生者再次被第二只恐鸦击中将造成伤害
+小提示：鸦群冲刺时在短距离内会直接对逃生者造成伤害，超过距离只会上鸦群debuff，直接碰到放置好但是没有激活的的乌鸦也只会上鸦群debuff，但是有了这个debuff的人会不限制距离受到鸦群冲刺的伤害，并且在第二次碰到放置好没有激活的乌鸦时也会受到伤害
+
+▶ 折磨鸦群的附加品 [ ]
+Template:附加品：折磨鸦群(艺术家) Template:附加品：折磨鴉群(藝術家)
+  • 恐鸦 的 杀手本能 显示逃生者的时长增加 3 秒
+  • Increases the time required by Survivors to Repel a Dire Crow Swarm by +0.5 seconds
+  • Increases the 杀手本能 Detection radius of Dire Crows by +1.5 metres
+  • Increases the Idle time of Dire Crows before they disintegrate by +2 seconds
+  • When a Survivor attempts to Repel a Dire Crow Swarm , the Swarm's 气场 remains visible for another 1.5 seconds
+  • Survivors swarmed by Dire Crows suffer from the 减速 Status Effect for 1.5 seconds
+  • Increases the Idle time of Dire Crows before they disintegrate by +4 seconds
+  • Reduces the Cool-down time of 折磨鸦群 after a Dire Crow takes flight by -0.5 seconds
+  • Reduces the Cool-down time of 折磨鸦群 after a Dire Crow disintegrates from inactivity by -1.5 seconds
+  • Survivors damaged by Dire Crows suffer from the 出血 and 重伤 Status Effects .
+  • Survivors swarmed by Dire Crows suffer from the 浑然不觉 Status Effect .
+  • Survivors swarmed by Dire Crows suffer from the 疲劳 Status Effect .
+  • Survivors swarmed by Dire Crows suffer from the 障目 Status Effect . This effect persists for 15 seconds after Dire Crows are repelled from the Survivor.
+  • This effect persists for 15 seconds after Dire Crows are repelled from the Survivor.
+  • The 气场 of flying Dire Crows are no longer visible.
+  • The Auras of Dire Crows are visible for 0.5 seconds upon being summoned.
+  • Reduces the Slow-down duration of The Artist when Dire Crows take flight by -0.5 seconds
+"How are you going to tell poems now?" — Hooded Man
+  • Any Survivor within 3 metres of a Survivor, who is being swarmed by Dire Crows , will also be swarmed.
+"How are you going to paint now?" — Hooded Man
+  • The 气场 of Survivors within 5 metres of an idle Dire Crow are revealed to you for 3 seconds
+"See you soon, Matias." — Carmina Mora
+  • 恐鸦 最大数量增加 1
+  • 恐鸦 从开始休眠到消散的时间减少 2 秒
+"Perhaps, covered in darkness as I was, they saw me as one of their own." — Carmina Mora
+  • Grants the 无法侦测 Status Effect whenever 折磨鸦群 is on Cool-down and The Artist holds no Dire Crows .
+  • Reduces the number of Dire Crows The Artist is able to hold by -1 Dire Crow
+"They saved me when I could not save myself." — Carmina Mora
+  • When a Survivor completes the Repel action, they suffer from the 危险 Status Effect for 4 seconds
+"I see no salvation in the rot." — Carmina Mora
+
+────────────────────────────────────────
+【成就 [ ]】
+────────────────────────────────────────
+主要内容： 成就
+与藝術家相关的成就有 2 个:
+
+────────────────────────────────────────
+【自定义外观选项 [ ]】
+────────────────────────────────────────
+玩家们可以从套装中挑选部件来自定他们的角色。血衣会在藝術家每次转生达到 4、5、6 转后獲获得 1 个，共 3 个。
+藝術家的服装包含以下:
+
+▶ 预设 [ ]
+
+▶ 转生 [ ]
+
+▶ 技能护符 [ ]
+
+▶ 特殊 [ ]
+
+▶ 活动 [ ]
+"Have a fantastic holiday season and a bloody good new year!" —The Dead by Daylight Team
+
+▶ 藏书库 [ ]
+
+▶ 商城 [ ]
+
+▶ Alternate Character Models [ ]
+藝術家 has 1 alternate Character model available in the in-game Store:
+  • The Jabberwock
+
+────────────────────────────────────────
+【DLC [ ]】
+────────────────────────────────────────
+主要文章： DLC
+藝術家目前是 1 个 DLC 的一部份內容
+
+▶ 可购买的 DLC [ ]
+  • 章节22：谋杀画像
+
+────────────────────────────────────────
+【History [ ]】
+────────────────────────────────────────
+
+▶ Special Vulnerability [ ]
+Up to 补丁 6.7.0 , The Artist was affected by a unique mechanic when Survivors would use light-emitting Items against her Dire Crows :
+Light Vulnerability: Both Idle Dire Crows and Swarms were vulnerable to bright lights:
+  • Shining 手电筒 directly at them or detonating 鞭炮 or 闪光弹 near them would destroy them.
+
+────────────────────────────────────────
+【更新日志 [ ]】
+────────────────────────────────────────
+
+▶ 补丁 6.7.0 [ ]
+  • 增强 ：艺术家的恐鸦和鸦群不再受光线影响 removed the ability for Survivors to destroy Idle Dire Crows with 手电筒 , 鞭炮 , and 闪光弹 .
+
+────────────────────────────────────────
+【冷知识 [ ]】
+────────────────────────────────────────
+  • In early development, Carmina Mora was intended to collect her Crows in the environment in order to use her Power. This idea was later abandoned, as it was considered to be too heavily based on RNG.
+  • This idea was later abandoned, as it was considered to be too heavily based on RNG.
+  • Despite their near-worldwide distribution, crows are not native to South America. Their connection with The Entity may imply that Carmina was being "scouted" by them.
+  • 藝術家 is the first and to date only killer to break Pallets by kicking with her both feet, using her right foot at first then her left foot.
+  • Unlike most Killers that climb or step over 窗户 , 藝術家 completely jumps over the Window vault without ever touching it.
+  • 藝術家 is one of the few killers that is directly associated with an animal (a crow).
+
+▶ Audio Emitters [ ]
+  • Whenever The Artist launches Dire Crows , a global sound cue is played of her screeching. In order to achieve Map-wide coverage, the Developers place the audio emitters for that event in the corners of the Map. This is why as a Survivor, if one happens to be close to a Map's corner when The Artist uses her Power, the screech appears to originate from right next to one's self, which can be disorienting or even cause a jump-scare if one is unaware of this mechanic.
+
+▶ Dire Crows [ ]
+  • It is possible for a single Dire Crow to injure multiple Survivors, but this only occurs in rare situations in which the Survivors are very close together, essentially touching one another.
+
+▶ Falling from Height [ ]
+  • Whenever Carmina Mora falls from considerable height, one of five random sounds starts playing:
+https://deadbydaylight.gamepedia.com/File:Carmina_Jump_01.ogg https://deadbydaylight.gamepedia.com/File:Carmina_Jump_02.ogg https://deadbydaylight.gamepedia.com/File:Carmina_Jump_03.ogg https://deadbydaylight.gamepedia.com/File:Carmina_Jump_04.ogg https://deadbydaylight.gamepedia.com/File:Carmina_Jump_05.ogg
+
+────────────────────────────────────────
+【图库 [ ]】
+────────────────────────────────────────
+
+▶ 游戏内图片 [ ]
+  • 藝術家
+  • 藝術家（旧网站渲染图）
+  • 藝術家（人形肖像渲染图）
+  • 藝術家（背景画像）

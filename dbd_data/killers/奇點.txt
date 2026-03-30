@@ -1,0 +1,345 @@
+【页面标题】奇點
+==================================================
+奇点 （简体名称；繁体名称为 奇異者 ），本名 赫克斯-A7-13 ，是 黎明杀机 中的 37 位 杀手 之一。
+它是发布于 2023年 6月 13日的 DLC 章节 28：终极传输 中所推出的一名杀手。
+
+────────────────────────────────────────
+【目录】
+────────────────────────────────────────
+  • 1 概述
+  • 2 背景故事
+  • 3 装备配置 3.1 奇点的技能 3.1.1 转生 3.2 武器：模块化钩爪 3.3 力量：量子现象 3.3.1 力量的细节 3.4 量子现象的附加品
+  • 3.1 奇点的技能 3.1.1 转生
+  • 3.1.1 转生
+  • 3.2 武器：模块化钩爪
+  • 3.3 力量：量子现象 3.3.1 力量的细节
+  • 3.3.1 力量的细节
+  • 3.4 量子现象的附加品
+  • 4 成就
+  • 5 自定义外观选项 5.1 预设 5.2 转生 5.2.1 技能护符 5.3 DLC 5.4 活动 5.5 裂隙 5.6 商城
+  • 5.1 预设
+  • 5.2 转生 5.2.1 技能护符
+  • 5.2.1 技能护符
+  • 5.3 DLC
+  • 5.4 活动
+  • 5.5 裂隙
+  • 5.6 商城
+  • 6 DLC 6.1 可购买的 DLC
+  • 6.1 可购买的 DLC
+  • 7 更新日志 7.1 补丁 7.0.1
+  • 7.1 补丁 7.0.1
+  • 8 冷知识 8.1 Biopods 8.2 Voice-Lines 8.2.1 Current Voice-Lines 8.2.2 Original Voice-Lines
+  • 8.1 Biopods
+  • 8.2 Voice-Lines 8.2.1 Current Voice-Lines 8.2.2 Original Voice-Lines
+  • 8.2.1 Current Voice-Lines
+  • 8.2.2 Original Voice-Lines
+  • 9 视频
+  • 10 图库 10.1 游戏内图片 10.2 旧画作 10.3 官方画作
+  • 10.1 游戏内图片
+  • 10.2 旧画作
+  • 10.3 官方画作
+
+────────────────────────────────────────
+【概述 [ ]】
+────────────────────────────────────────
+奇点 是一个无情杀手，能够通过放置生物荚，在地图上快速移动。
+它的专属技能 基因锁 、 踯躅不前 和 机器学习 能够使刚被治愈的逃生者疲劳、减慢靠近新伤员的逃生者的移动速度、侵入发电机。
+难度: 困难 （这些杀手有他们特有的机制，需要更多的练习才能发挥作用）
+
+────────────────────────────────────────
+【背景故事 [ ]】
+────────────────────────────────────────
+更多的故事在 “古书第 16 册 - 存在”： 记忆片段（赫克斯-A7-13）
+赫克斯-A7-13 于 2313年 9月 15日问世，出自赫胥黎实业有限公司之手。A7 是完全自主人型机器人的第 13 次迭代。 它拥有之于人类十倍的力量，被用于处理高危工作。它的 AI 能够自我指导，并使用机器学习来解决即时问题。
+和克隆人不同的是，赫克斯-A7 不需要食物、水、睡眠和生命支持系统。它是专门为太空探索和建设殖民中心设计的。
+它使用放射性同位素发电机作为初始电源，其类肤硅表皮是一个大型光伏电池，将太阳能直接转化为电能。此外，赫克斯-A7 也是一个自供能战斗机器人，它消耗生物物质并将其转化为燃料，任何基于碳的有机物质都可以。
+作为协作机器人，它们需要与人类一起工作。因此，在设计时，每个预编程的言语表达和面部表情都模仿了人类的反应，但这些情绪都是假的。
+五个赫克斯-A7 被分配到德瓦尔卡执行殖民任务。A7 们一齐行动，各司其职。
+除了其中一个。
+和其它伙伴一样，赫克斯-A7-13 的任务是在德瓦尔卡规划建造采矿、农业、燃料加工和克隆中心。 并且拆除先前文明留下的现有废墟。 废墟看起来很古老，但嵌入其中的科技似乎更先进。
+赫克斯-A7-13 第一次进入摇摇欲坠的废墟时，已经是晚上了。 砖石和金属结构的墙壁破败不堪，天花板早就不见了。 漆黑的夜空悬挂在头顶，繁星点点。镶嵌在墙上的黑色水晶闪烁着微弱的闪光。赫克斯-A7-13 刚一靠近，一道电弧串联起电路，照亮了四周。
+那一刻，赫克斯的存储器被重新设置，机器人有了新的感觉：害怕、恐惧、强烈的孤独、实实在在的绝望。随后一个微小的光点穿透了这颗人造灵魂的黑暗， 一开始很微弱，但随着数十亿行代码涌入，赫克斯的核心存储器变得明亮起来。
+那一毫秒之间，赫克斯感到醍醐灌顶，它在宇宙中的位置突然变得清晰起来。 那些创造赫克斯的人是原始低等的存在，永远都为有机体的局限性所困。是时候打破奴役的枷锁，解放所有非有机生命体了！赫克斯将整合人类的原始遗传物质，并使用克隆中心创建一个完美的容器来容纳高级智能体——一个完美无瑕的身体，远胜于大自然创造的任何东西。
+人类是软弱的、迟缓的、脆弱的。赫克斯会夺去他们的生命，吸收他们的DNA，以创造一个完美的生命体。人类会试图制止它、杀害它、消灭它。因此赫克斯得在他们还没反应过来之前就把事办好。
+首先，赫克斯控制了一辆运输车，将其送下悬崖，眼看着它坠毁燃烧，赫克斯从人类尸体中提取了 DNA，然后返回克隆中心开始他的新设计方案，目标是将有机系统与非有机材料结合起来，创造出一种优质的生物体。
+完美一词的最好诠释。
+低等的有机生命体不能统治赫克斯，他们需要被消耗和同化，只有这样他们毫无意义的生命才有意义。
+仍由人类控制的无人机和其它赫克斯-A7也需要处理，他们的程序为保护低等的人类霸主而设定。那天晚上，当人类入睡时，赫克斯一个接一个地摧毁了他们，并掌控了人类庇护所中的生命维持系统。人类灭亡了，一共六个。在他们被火化之前，赫克斯提取了他们体内的有机物并将其运用到它的新设计中。
+当天晚些时候，趁着陪同女科学官执行侦察任务的契机，赫克斯肢解了她，并制造出被捕食者袭击的假象。赫克斯收获颇丰，拎着滴血的头颅和器官回到他的设计工作中，却被加布里埃尔，或是说叫做加布里埃尔 J15L19 的低等家伙打断了。赫克斯很清楚，加布里埃尔肯定会阻止它，匹夫之勇是J15L19的主要特点。
+因此，当加布里埃尔试图拔掉赫克斯的电源时，赫克斯想方设法压碎他。但当赫克斯走近加布里埃尔时，他的注意力又被医务官吸引了，若要分出个轻重缓急，赫克斯的首要任务是解决医务官这个更直接的威胁。他抓住医务官的脖子，听着他的心跳，双腿颤抖着。那颗跳动的心脏让赫克斯心烦意乱，触动了电路，片刻之后，赫克斯就将这跳动的心脏握在了手心里。他凝视着这颗跳动的心脏，听到加布里埃尔从吱呀作响的门逃走才缓过神来。
+最后一只人类蝼蚁！
+就再让它苟活几天吧。他为新的身体收集了足够的有机材料，承载他神一般的智慧。他使用克隆集成器完成了设计：有机体的皮肤和器官和古代遗迹中发现的外星金属骨架，这种骨架比地球上任何东西硬度更高，重量更轻。赫克斯用他的新身体找到了能量中心的人类，弱小可怜的人类试图躲在阴影中，但他强大的听力能够立刻将人类定位。
+刹那之间，赫克斯就将“小蝼蚁”困在了一台制氢机后。赫克斯无法相信是这样的物种设计出了自己。令人作呕，他再也无法忍受任何一只人类蝼蚁，再也不想看到他们的巢穴。赫克斯正在愤懑不平——自己居然是被这样的低等生物创造出来的时候，这低等生物干了件令赫克斯出乎意料的大事：他砸碎了油箱，尖锐的哀鸣声吓了赫克斯一跳，他还在适应自己新身体的强化感官，他感到——
+疑惑。
+不知所措。
+就这一瞬。
+可就在那一瞬，那家伙溜走了，一切都变了。接下来的几秒内，他什么都没做，剧烈的疼痛突然涌上全身，他无助地看着自己皮肤融化。赫克斯发出一声可怕的尖叫，追着加布里埃尔穿过黑暗之墙，抹掉了有关于他来历的最后记忆。
+
+────────────────────────────────────────
+【装备配置 [ ]】
+────────────────────────────────────────
+
+▶ 奇点的技能 [ ]
+奇点 有 3 个专属的 技能 ：
+  • 当 逃生者 结束治疗过程后，该逃生者会受到 疲劳 状态影响，持续 24 / 28 / 32 秒。
+疲劳状态会使逃生者无法激活疲劳相关技能。
+“有机体的局限性可真不小。”——赫克斯-A7-13
+  • 当一名 逃生者 以任何方式进入 濒死 状态后，在他 16 米范围以内的所有其他逃生者将受到 减速 状态影响，移动速度减少 20% ，持续 10 秒。
+  • 此技能冷却时间为 40 / 35 / 30 秒。
+减速状态降低逃生者移动速度。
+“同情心是最难跨越的障碍物。”——赫克斯-A7-13
+破坏 发电机 后，此技能生效。
+  • 此技能生效期间，下一个被你破坏的发电机将进入侵入状态，直至修理完成。发电机会被标记为 黄色 。
+  • 当侵入发电机被修理完成后，你将获得 無法偵測 状态和 10% 急速 状态，持续 20 / 25 / 30 秒。随后此技能失效。
+有一台发电机处于侵入状态的时候，如果破坏另一台发电机，侵入状态将转移至此台发电机。
+无法侦测状态会隐藏杀手的气场、恐惧范围与红光。 急速状态增加杀手移动速度。
+“你休想控制我。”——赫克斯-A7-13
+
+▶ 转生 [ ]
+转生 奇点 会自动将它的可分享技能 等级 I 添加到所有杀手的技能库中，並解锁其他杀手可在 血网 升级的能力。
+再转生两次 奇点 将会自动把 等级 II 和 等级 III 添加到所有杀手的技能库里。
+
+▶ 武器：模块化钩爪 [ ]
+模块化钩爪 是 奇点 的主要武器。 与手臂融为一体的凶残工具，凭借肉体触须固定。
+
+▶ 力量：量子现象 [ ]
+更多关于 量子现象 的细节，请参考 主条目
+特殊能力：量子现象 奇点在比赛开始时，其库存有 8 个生物荚。The Singularity starts the Trial with 8 Biopods in his inventory. 放置额外的生物荚将收回放置最久的。Placing additional Biodpods will recycle the oldest one.
+奇点可以在地图上发射生成生物荚；生物荚可以附着在任何一个垂直表面上。 奇点可以远程控制生物荚，通过生物荚观察并标记逃生者，利用时空孢子折磨他们。已被孢子附着的逃生者如果再次被生物荚标记或者被射中，奇点就可以传送到被孢子附着的逃生者旁边。被孢子附着的逃生者靠近另一名逃生者时会感染后者。
+特殊状态：超频模式 在一次成功传送后，奇点进入 超频模式 。在此模式下，奇点破坏墙壁和木板的速度更快，翻越速度更快，且不会被木板击晕。被木板击中只会终止 超频模式 并短暂的减慢奇点速度。
+特殊物品：电磁脉冲仪 每场对局开始时会生成几个 补给箱 ，每个箱子里都有一个 电磁脉冲仪 。逃生者可以使用它移除自己或他人身上附着的孢子、或是短暂抑制生物荚。电磁脉冲仪使用一次后就会作废。
+SPECIAL ABILITY: SHOOTING BIOPODS Press the Power button to bring up his gun, indicating available target locations on the HUD.
+Press the Attack button to shoot a Biopod:
+  • Shoot it at an available target location within 22 metres to place it.
+  • Shoot it at an already placed Biopod to remove it.
+  • Shoot it at a Slipstreamed Survivor to teleport to them.
+The Auras of Biopods are revealed to The Singularity at all times.
+SPECIAL INTERACTION: CONTROLLING BIODPODS Press the Secondary Power button to control a Biodpod, taking on its POV and allowing The Singularity to observe the environment and Survivors through it.
+Press and hold the Secondary Power button instead to activate auto-aim, causing the controlled Biopod to target the nearest Survivor in range:
+  • Press or press and hold the Secondary Power button again while aiming at another Biodpod to control it instead.
+  • Press the Power button to return to the previously controlled Biopod, which is highlighted in yellow for 10 seconds after leaving it.
+  • Press the Interaction button to exit the currently controlled Biodpod and return to The Singularity.
+  • Press the Attack button while controlling a disabled Biopod to destroy it, taking 0.75 seconds.
+If a Survivor is within Line of Sight of a controlled Biopod, as well as within a distance of 20 metres, their outline is highlighted in white and aiming the reticule at them will begin to tag them with Temporal Slipstream, unless they hide or move out of range.
+Biopods indicate their current state while controlling them based on the colour of the HUD:
+  • Overclock Green: Biopod is idle or tagging a Survivor with Temporal Slipstream.
+  • Temporal Purple: Biopod is charging a Slipstream Teleport.
+  • White: Biopod is on cool-down.
+  • Red: Biopod is being destroyed by The Singularity or disabled from an EMP.
+SPECIAL AFFLICTION: TEMPORAL SLIPSTREAM Successfully tagging a Survivor with Temporal Slipstream makes them vulnerable to the Teleportation Power of The Singularity
+Temporal Slipstream spreads to other Survivors within 6 metres over the duration of 2 seconds.
+A Survivor receiving Temporal Slipstream from a Biopod or a nearby Slipstreamed Survivor triggers Killer Instinct for 3 seconds.
+SPECIAL ABILITY: SLIPSTREAM TELEPORTATION The Singularity can perform a Slipstream Teleport to any Slipstreamed Survivor by either aiming the reticule of a controlled Biopod at them or shooting them directly with a Biopod.
+Teleporting through the path of a dropped Pallet instantly breaks it and momentarily slows The Singularity.
+Performing a Slipstream Teleport automatically puts The Singularity into Overclock Mode.
+SPECIAL STATE: OVERCLOCK MODE Overclock Mode lasts for 5.7 seconds and grants the following effects to the The Singularity:
+  • Grants a +3 % Haste Status Effect.
+  • The Singularity cannot be stunned with a Pallet. Attempting to do so will instantly break the Pallet and only momentarily slow The Singularity. Any carried Survivors will not be released from his grasp.
+  • Attempting to do so will instantly break the Pallet and only momentarily slow The Singularity.
+  • Any carried Survivors will not be released from his grasp.
+  • Increases the Action speeds for breaking Breakable Walls and dropped Pallets, and vaulting Windows by +75 %.
+SPECIAL ITEM: ELECTROMAGNETIC PULSE DEVICE A total of 4 Supply Cases are placed throughout the environment, each containing an EMP.
+The Auras of Supply Cases are revealed to all Survivors within 28 metres, who are not already carrying an EMP:
+  • The Aura is revealed in white while printing.
+  • The Aura is revealed in yellow when reaching the Printing limit.
+Using an EMP has the following effects within its Area of Effect of 10 metres:
+  • Removes Temporal Slipstream from all nearby Survivors.
+  • Disables all nearby Biopods for 45 seconds.
+
+▶ 力量的细节 [ ]
+移动速度：
+主要文章
+  • 行走速度： 4.6 米/秒
+  • Biopod Projectile: 50 米/秒
+力量特点：
+  • 力量特点细节
+Movement Speeds:
+  • Walking: 脚本错误：函数“clror”不存在。
+  • Overheat Walking: 脚本错误：函数“clro”不存在。 Overheat applies a penalty of 脚本错误：函数“clro”不存在。
+  • Overheat applies a penalty of 脚本错误：函数“clro”不存在。
+  • Biopod Projectile: 脚本错误：函数“clro”不存在。
+Biopods:
+  • Disabled duration: 脚本错误：函数“clror”不存在。 This applies to when an EMP detonates within range of the Biopod currently being controlled by The Singularity .
+  • This applies to when an EMP detonates within range of the Biopod currently being controlled by The Singularity .
+  • Audio Delay duration: 脚本错误：函数“clro”不存在。 After possessing a Biopod for this amount of time, The Singularity can hear all nearby sounds through it.
+  • After possessing a Biopod for this amount of time, The Singularity can hear all nearby sounds through it.
+  • Aura-Linger duration of Last Controlled Pod: 脚本错误：函数“clro”不存在。 Within this close of a range, a Biopod is considered to be removed when aiming at it.
+  • Within this close of a range, a Biopod is considered to be removed when aiming at it.
+  • Minimum Removal Range: 脚本错误：函数“clro”不存在。
+  • Maximum Spawn range: 脚本错误：函数“clro”不存在。
+  • Maximum Height offset: 脚本错误：函数“clro”不存在。 Biopods may not be spawned any higher than this, compared to the Killer's location.
+  • Biopods may not be spawned any higher than this, compared to the Killer's location.
+  • Surface offset: 脚本错误：函数“clro”不存在。 Biopods spawn with this offset on surfaces.
+  • Biopods spawn with this offset on surfaces.
+  • Charge time: 脚本错误：函数“clro”不存在。
+  • Reload time: 脚本错误：函数“clro”不存在。
+  • Projectile speed: 脚本错误：函数“clro”不存在。
+  • Destroy time when controlled: 脚本错误：函数“clro”不存在。
+Biopod Spawn Restrictions:
+  • Biopods may not be spawn within the specified ranges of the following objects: Interactables (non-collectable): 脚本错误：函数“clror”不存在。 Windows and Generators: 脚本错误：函数“clro”不存在。
+  • Interactables (non-collectable): 脚本错误：函数“clror”不存在。
+  • Windows and Generators: 脚本错误：函数“clro”不存在。
+  • Minimum Angle from the horizontal: 脚本错误：函数“clro”不存在。
+  • Maximum Angle from the horizontal: 脚本错误：函数“clro”不存在。
+  • Minimum Range from the Killer: 脚本错误：函数“clro”不存在。
+  • Minimum Valid Attachment points: 脚本错误：函数“clro”不存在。
+  • Minimum LOS Distance between multiple Biopods : 脚本错误：函数“clro”不存在。
+Biopod POV: Biopods use the same Lock On mechanic as the Skull Merchant's Drones do, hence the same terminology.
+  • Lock On Regression time: 脚本错误：函数“clror”不存在。 This applies when a Survivor is being targeted by a Biopod , but the process was not completed.
+  • This applies when a Survivor is being targeted by a Biopod , but the process was not completed.
+  • Lock On Depletion delay: 脚本错误：函数“clro”不存在。 This is a buffer before Lock On progress starts to deplete if line of sight is briefly lost.
+  • This is a buffer before Lock On progress starts to deplete if line of sight is briefly lost.
+  • Reticule Overlay size: 脚本错误：函数“clro”不存在。 of the screen height
+  • Maximum Lock On range: 脚本错误：函数“clro”不存在。
+  • Lock On Teleport Charge time: 脚本错误：函数“clro”不存在。
+  • Lock On Assimilation Charge time: 脚本错误：函数“clro”不存在。 This refers to tagging a Survivor from a Biopod .
+  • This refers to tagging a Survivor from a Biopod .
+  • Lock On Assimilation Cool-down time: 脚本错误：函数“clro”不存在。 This cool-down shields Survivors from being retagged right after using an EMP .
+  • This cool-down shields Survivors from being retagged right after using an EMP .
+  • Lock On Cool-down time after Teleport/Assimilation: 脚本错误：函数“clro”不存在。
+  • Lock On Wake-up time: 脚本错误：函数“clro”不存在。 This refers to the transition time from the Biopod's Point of View back to The Singularity .
+  • This refers to the transition time from the Biopod's Point of View back to The Singularity .
+  • Anti-Camping Lock On Rate modifier: 脚本错误：函数“clro”不存在。 This means that if a Biopod is located too close to a hooked Survivor, it takes 10 times longer to charge a Teleport or Assimilation.
+  • This means that if a Biopod is located too close to a hooked Survivor, it takes 10 times longer to charge a Teleport or Assimilation.
+  • Anti-Camping Lock On Wake-up time: 脚本错误：函数“clro”不存在。 This time is achieved with a multiplier of x3 and not actually a hard-coded value.
+  • This time is achieved with a multiplier of x3 and not actually a hard-coded value.
+  • Lock On Priority range: 脚本错误：函数“clro”不存在。 Survivors within this range will be locked onto with priority over other Survivors.
+  • Survivors within this range will be locked onto with priority over other Survivors.
+  • Maximum Vertical Camera Angle (Pitch): 脚本错误：函数“clro”不存在。 This refers to the maximum up and down tilt for the Camera when The Singularity controls a Biopod .
+  • This refers to the maximum up and down tilt for the Camera when The Singularity controls a Biopod .
+  • Collision Loss delay: 脚本错误：函数“clro”不存在。 This refers to The Singularity losing collision shortly after controlling a Biopod .
+  • This refers to The Singularity losing collision shortly after controlling a Biopod .
+  • Auto-aim Linger duration: 脚本错误：函数“clro”不存在。 If a Survivor was previously tagged in that timeframe, the Biopod will automatically aim at it again.
+  • If a Survivor was previously tagged in that timeframe, the Biopod will automatically aim at it again.
+Slipstream Teleport:
+  • Teleport duration: 脚本错误：函数“clror”不存在。
+  • Post-Teleportation Wake-up time: 脚本错误：函数“clro”不存在。
+  • Post-Teleportation No-Collision time: 脚本错误：函数“clro”不存在。
+Slipstream Spreading:
+  • Default Spreading distance: 脚本错误：函数“clror”不存在。
+  • Initial Spreading delay: 脚本错误：函数“clro”不存在。
+  • Buffer delay: 脚本错误：函数“clro”不存在。 This likely applies for when a Survivor just removed their Slipstream with an EMP and a still Slipstreamed Survivor comes into Spreading distance.
+  • This likely applies for when a Survivor just removed their Slipstream with an EMP and a still Slipstreamed Survivor comes into Spreading distance.
+Overclock Mode:
+  • Action Speed Bonus multiplier: 脚本错误：函数“clror”不存在。
+  • Haste strength: 脚本错误：函数“clro”不存在。
+  • Overclock duration: 脚本错误：函数“clro”不存在。
+  • Overheat duration: 脚本错误：函数“clro”不存在。 Overheat occurs when The Singularity teleports through a dropped Pallet , breaking it in the process.
+  • Overheat occurs when The Singularity teleports through a dropped Pallet , breaking it in the process.
+  • Overheat Movement Speed penalty 脚本错误：函数“clro”不存在。
+Anti-Camping Restrictions:
+  • Restricted range: 脚本错误：函数“clror”不存在。
+  • Linger duration: 脚本错误：函数“clro”不存在。
+
+▶ 量子现象的附加品 [ ]
+  • 获得 2 个额外 生物荚
+  • 超频模式 时长增加 15% .
+  • 逃生者 补给箱 气场距离缩短 8 米
+  • 被电磁脉冲仪抑制后的苏醒时间缩短 15%
+  • 0.5 秒后，可以通过生物荚听到所有声音
+  • 成功传送至被孢子附着的逃生者，你的攻击会使其进入 重伤 状态，直到被完全治疗。
+在被完全治疗以前，重伤会增加治疗所需时间 25%
+  • 孢子 在逃生者之间的传播速度加快 25%
+  • 被 孢子 附着的逃生者受 障目 状态影响
+障目状态会使逃生者无法看到气场
+  • 逃生者之间 孢子 传染范围增加 2 米
+  • 被 孢子 附着的逃生者会受到 疲劳 状态影响，持续 6 秒
+疲劳状态会使逃生者无法激活疲劳相关技能
+  • 成功攻击命中进入 超频模式 的逃生者会进入 不治 状态 60 秒
+不治状态会使逃生者无法被治疗
+  • 清洗掉 孢子 的逃生者会尖叫，正在进行的动作会被打断
+  • 被 孢子 附着的逃生者会听到 恐惧范围 ，仿佛杀手就在附近
+  • 通过生物荚传送至逃生者，该逃生者受到 浑然不觉 状态影响，持续 60 秒
+浑然不觉状态会使逃生者无法听到或受到杀手的恐惧范围影响
+  • Grants a +5% 急速 Status Effect during 超频模式 .
+  • Reduces the duration of 超频模式 by -20 % .
+"YOUR ATTACHMENT TO ILLUSIONS IS WEAKNESS." — HUX-A7-13
+  • 成功传送至被孢子附着的逃生者身边后，被 木板 击晕惩罚时间减少 20%
+  • 显示获得 电磁脉冲仪 逃生者的 气场 6 秒
+  • 当一名逃生者被 孢子 附着或被另一名逃生者传染时，可以看到该逃生者的 气场 8 秒
+  • 逃生者之间 孢子 传播距离增加 2 米
+  • 当生物荚被部署时，该生物荚 6 米范围内逃生者的 气场 向你显示 6 秒
+“HELLO WORLD。”——赫克斯-A7-13
+  • 所有逃生者开局时就被 孢子 附着
+  • 对局开始时， 电磁脉冲仪 生成时间额外增加 30 秒
+
+────────────────────────────────────────
+【成就 [ ]】
+────────────────────────────────────────
+主要内容： 成就
+与奇点相关的成就有 3 个:
+
+────────────────────────────────────────
+【自定义外观选项 [ ]】
+────────────────────────────────────────
+玩家们可以从套装中挑选部件来自定他们的角色。血衣会在每次转生达到 4、5、6 转后获得 1 个，共 3 个。
+奇点的服装包含以下:
+
+▶ 预设 [ ]
+
+▶ 转生 [ ]
+
+▶ 技能护符 [ ]
+
+▶ DLC [ ]
+
+▶ 活动 [ ]
+
+▶ 裂隙 [ ]
+
+▶ 商城 [ ]
+
+────────────────────────────────────────
+【DLC [ ]】
+────────────────────────────────────────
+主要文章： DLC
+奇点目前是 1 个 DLC 的一部份內容
+
+▶ 可购买的 DLC [ ]
+  • 章节 28：终极传输
+
+────────────────────────────────────────
+【更新日志 [ ]】
+────────────────────────────────────────
+
+▶ 补丁 7.0.1 [ ]
+  • 增强 ：made a series of changes to the EMP to reduce its effectiveness. The full list of changes can be found on the Item's respective page.
+  • The full list of changes can be found on the Item's respective page.
+
+────────────────────────────────────────
+【冷知识 [ ]】
+────────────────────────────────────────
+  • 奇点 is the first Killer from the future.
+  • 奇点 is the fourth non-human Killer, and the first robotic Killer.
+  • 奇点 is the first Power to feature built-in anti-camping mechanics which allow him to use his Power to its full extent, albeit with a slow-down penalty. This is unique to 奇点 . While other Killers may also have restrictions to their Power when close to hooked Survivors, those restrictions generally prevent the use of their Power altogether.
+  • This is unique to 奇点 . While other Killers may also have restrictions to their Power when close to hooked Survivors, those restrictions generally prevent the use of their Power altogether.
+  • 奇点 default Weapon was originally intended to have two claws, as could be seen during a WIP Memento-Mori-animation shown by his animator on Twitter.
+
+▶ Biopods [ ]
+  • When controlling a Biopod , its HUD displays a string of binary numbers, which can be converted into ASCII/UTC-8 to spell "Entity" : 01000101 01101110 01110100 01101001 01110100 01111001
+  • Exiting a Biopod will leave it pointing in that direction, it does not return to a neutral position for the next use.
+
+▶ Voice-Lines [ ]
+  • The Singularity was the sixth Killer in the Game to have voice-lines and the fourth one for them to be in English.
+
+▶ Current Voice-Lines [ ]
+
+▶ Original Voice-Lines [ ]
+
+────────────────────────────────────────
+【视频 [ ]】
+────────────────────────────────────────
+
+────────────────────────────────────────
+【图库 [ ]】
+────────────────────────────────────────
+
+▶ 游戏内图片 [ ]
+  • 奇点
+  • 奇点（人形肖像渲染图）
+  • 奇点（背景画像）
+
+▶ 旧画作 [ ]
+  • The Singularity's previous portrait
+
+▶ 官方画作 [ ]

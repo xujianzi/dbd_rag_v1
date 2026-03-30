@@ -1,0 +1,250 @@
+【页面标题】影魔
+==================================================
+Maude Théberge
+Vanessa Landry
+Misha Standjofski
+Philippe Langelier
+Sébastien Croteau (怪物工厂)
+影魔 是 黎明杀机 中的 37 位 杀手 之一。
+它是发布于 2022年 6月 7日的 DLC 章节24：恐惧之根 中所推出的一名杀手。
+
+────────────────────────────────────────
+【目录】
+────────────────────────────────────────
+  • 1 概述
+  • 2 背景故事
+  • 3 装备配置 3.1 影魔的技能 3.1.1 转生 3.2 武器：打结附肢 3.3 力量：黑暗统治 3.3.1 力量的细节 3.4 黑暗统治的附加品
+  • 3.1 影魔的技能 3.1.1 转生
+  • 3.1.1 转生
+  • 3.2 武器：打结附肢
+  • 3.3 力量：黑暗统治 3.3.1 力量的细节
+  • 3.3.1 力量的细节
+  • 3.4 黑暗统治的附加品
+  • 4 成就
+  • 5 自定义外观选项 5.1 预设 5.2 转生 5.2.1 技能护符 5.3 活动 5.4 藏书库 5.5 商城 5.5.1 替代角色
+  • 5.1 预设
+  • 5.2 转生 5.2.1 技能护符
+  • 5.2.1 技能护符
+  • 5.3 活动
+  • 5.4 藏书库
+  • 5.5 商城 5.5.1 替代角色
+  • 5.5.1 替代角色
+  • 6 DLC 6.1 可购买的 DLC
+  • 6.1 可购买的 DLC
+  • 7 更新日志 7.1 补丁 #.#.#
+  • 7.1 补丁 #.#.#
+  • 8 冷知识
+  • 9 视频
+  • 10 图库 10.1 游戏内图片
+  • 10.1 游戏内图片
+
+────────────────────────────────────────
+【概述 [ ]】
+────────────────────────────────────────
+影魔 是某个曾一度繁荣的社区中的黑暗思想的具现化产物，能在储物柜之间来回传送，并能召唤吞噬一切的黑暗。
+它的专属技能包括 烟消云散 、 黑暗启迪 与 感染之触 ，使其能摧毁木板，发现储物柜附近的逃生者，以及用障目和疲劳状态影响受治愈的逃生者。
+难度: 适中 （这些杀手要求玩家熟悉角色的基础知识，即使他们与简单的杀手有共同的机制）
+
+────────────────────────────────────────
+【背景故事 [ ]】
+────────────────────────────────────────
+“家園”組織於20世紀60年代由一群匿名的博愛主義者在美國的一個私人島嶼上成立。他們的目標是建立一個沒有黑暗思想和情緒的和平社會，吸引來自全國各地的沮喪、失意和幻滅的人。
+這個熱愛和平的社區多年來蓬勃發展，成員們自由地遵循其魅力領袖奧托·斯坦珀的指令，他通過快樂談話、冥想和無休止地背誦“善念”咒語，向他的追隨者傳授維持幸福的秘訣。
+然而“家園”中也存在著不那麼幸福的一面，而奧托迅速驅逐了任何承認有黑暗想法或說出黑暗話語的人。那些被他任命為“家園”守護者的人會迅速剷除不滿者，將任何有想法或表示反對他所建立的近乎完美社區的人驅逐出去。
+通過這種方式，奧托使奧托信徒眾相信黑暗思想是一切不滿的根源。他提到了某個名為德魯安尼的古神，告訴他們這位古神以黑暗的記憶和慾望為食，以及他們需要將所有黑暗的具現內容從他們的心中驅逐出去，以此避免從暗影之地召喚出這位恐怖存在。
+島上的生活就像一個烏托邦式的美夢，直到黑暗開始慢慢從他們精神大壩的裂縫中滲出，而組織成員開始神秘消失。
+沒過多久，恐懼的巨顎便深深攫住了這座島嶼不肯鬆口。
+曾經快樂的社區現在只能聚集在幾戶人家，一同念著各種“善念”咒語，絕望地試圖讓這種似乎在陰影中跟踪他們，在睡夢中吞噬他們的無形生物離開他們的生活。
+奧托試圖安撫自己的信徒，對他們說在他們的隊伍中存在著不滿者，就是這些人把德魯安尼召喚到了這片極樂園。
+在“家園”成員的恐懼中，奧托發起了更加歇斯底里的措施。奧托信徒眾被限制在家中，以防止謠言和黑暗言論的傳播，同時禁止睡眠，以防止任何人向現實世界釋放黑暗夢境。只要德魯安尼不再降臨，自由和睡眠就會回歸。
+但當奧托信徒眾繼續消失時，奧託在海灘附近召集了他的信徒們，那裡有一名尖叫著的女人被丟在木頭舞台上。在雨中，奧托向渾身濕透、彼此疏離、睡眠不足的眾人解釋說，這個女人是一個記者，來這裡破壞他們所創造的一切。
+當守護者抓住這個顫抖的女人時，她尖叫著說奧托並不是他聲稱的所謂救世主。他屬於一個古老的邪教組織，一個由億萬富翁組成的專屬俱樂部，以腐化並獻祭人民、城鎮甚至國家給某位古神為樂。記者說，奧託其實根本沒有放逐任何人！他只是折磨並獻祭了他們，而在場的人都可能是下一個。
+奧托毫不猶豫地在她繼續散佈謊言之前割斷了她的喉嚨。當她雙手摀著脖子跪倒在地時，他對台下困惑和驚恐的人群說，這些人中還有叛徒與她串通一氣，而他們需要在德魯安尼吞噬所有人之前先抓出內鬼。
+奥托的话语射向众人，伸向他们心中阴暗的角落，挖出了黑暗和恐惧的东西。
+多年压抑的情绪如同浓雾一般开始涌现，推动着他们不安的腿脚。窃窃私语开始出现，随后变成惊慌失措的咒语，又变成尖叫和诅咒，每个成员都在指责身边的人心怀不轨。
+在狂风骤雨中，尖叫和诅咒的声音越来越大，每个人都在拼命遏制体内的黑暗。但他们越是努力就越快失败，顷刻间大坝破裂，释放出地狱的洪流。
+奥托看着曾经幸福快乐的牧群突然爆发出他从未见过的暴力。“家园”成员开始相互指责，用手和牙齿把对方撕成碎片，期间完全没有抬头看到他们善良而有魅力的牧人正带着冷酷凄凉而没有怜悯的眼神向他们微笑。
+当一切都结束时，奥托感到吱吱作响的木质舞台在摇晃，一群乌鸦在上方盘旋。突然间地面上升，然后又沉入像糖浆般渗出的粘稠黑泥中。片刻后，某种无形的东西从淤泥中挤了出来，像直立起来的马驹，以蠕动的人类尸体为食。 它无处不在，同时又无处可寻。它慢慢在一片狼藉的屠杀现场前行，吸收黑暗，品味苦难，留下可怕的声音。尖叫声。哭喊声。呜咽声。砰然声。碎裂声。
+大快朵颐的声音。
+死亡的声音。
+黑暗的声音。
+奥托看着这个生物慢慢开始变化为他所想象的东西——他让他们的脑海中全部想象的东西。
+它慢慢转过身来看着奥托，沉默许久后，德鲁安尼在厚厚的黑泥中蹒跚而去，消失在了它来时的阴影里。
+
+────────────────────────────────────────
+【装备配置 [ ]】
+────────────────────────────────────────
+
+▶ 影魔的技能 [ ]
+影魔 有 3 个专属的 技能 ：
+伤害一名逃生者3秒后，烟消云散将生效，持续 12 / 16 / 20 秒
+  • 烟消云散生效时，如果有逃生者在你的 恐惧范围 内对 木板 执行快速翻越动作， 恶灵 会在翻越结束后摧毁该木板，烟消云散随即失效
+"The Garden shall be a place of perfect Joy; through Joy, nothing shall stand in our way." — Otto Stamper
+  • 你搜索 储物柜 时，任意储物柜 8 米范围内的所有逃生者 气场 将向你显 3 / 4 / 5 秒
+  • 此技能冷却时间为 30 秒
+"Stay in the light, my children. In darkness, your fear will expose you." — Otto Stamper
+  • 在你的 恐惧范围 内，有 逃生者 执行治疗动作时，该逃生者将受到 障目 与 疲劳 状态影响
+  • 此效果在治疗动作被打断后仍会持续 6 / 8 / 10 秒
+"Do not admit to fear, or pain, or doubt. These are the seeds from which darkness grows." — Otto Stamper
+
+▶ 转生 [ ]
+转生 影魔 会自动将它的可分享技能 等级 I 添加到所有杀手的技能库中，並解锁其他杀手可在 血网 升级的能力。
+再转生两次 影魔 将会自动把 等级 II 和 等级 III 添加到所有杀手的技能库里。
+
+▶ 武器：打结附肢 [ ]
+打结附肢 是 影魔 的主要武器。 一些身体部位形成了一把粗糙而可怕的武器。
+
+▶ 力量：黑暗统治 [ ]
+更多关于 黑暗统治 的细节，请参考 主条目
+Start the Trial with 3 Tokens. 长按力量键激活 日暮
+特殊能力：日暮 激活后，影魔会在原地留下一具遗骸。In this state, The Dredge is free to roam the Trial Grounds, albeit at a slower pace.
+瞄准储物柜并按下能力键可传送至该处，或按下攻击键返回遗骸。遗骸在影魔传送至储物柜或被逃生者触摸后会被摧毁。在储物柜中时，瞄准其他储物柜并按下能力键可再次传送。每次传送将消耗一枚力量印记。离开储物柜或返回遗骸会使日暮进入冷却，冷却 12 秒完成后所有力量印记会恢复。 逃生者可以对储物柜上锁以减缓影魔离开储物柜的速度。影魔可以通过离开上锁的储物柜或对柜锁发动 普通攻击 将锁破坏。每处储物柜只能上锁一次。
+特殊互动：GRABBING SURVIVORS If The Dredge teleports into a Locker that happens to have a Survivor hiding inside it or is in the process of entering it, The Dredge will automatically grab them and leave the Locker with the Survivor on its shoulder.
+特殊互动：LOCKING LOCKERS At the start of the Trial, every Locker spawns with an open latch on its doors.
+Survivors can walk up to any Locker and close that latch, locking it for The Dredge, but also for other Survivors.
+This can be done once per Trial for every Locker.
+The latch cannot be closed when another Survivor is hiding inside the Locker.
+When The Dredge teleports into a locked Locker, it will slow it down while exiting it.
+After breaking free, the lock breaks.
+The Dredge can break the latch of locked Lockers from the outside by walking up to it and performing a Basic Attack.
+Attempting to lock the Locker The Dredge is currently inside of will cause The Dredge to immediately grab the Survivor.
+The same applies when attempting to enter that Locker or generally interacting with it in any way.
+特殊能力：暗夜 每当有健康逃生者受伤、有逃生者被钩住或使用传送能力时，暗夜条都会增加累积。每名受伤逃生者也会使暗夜条累积速度增加。暗夜条积满后，暗夜就会开始。 暗夜生效时，逃生者将在完全黑暗中行动，影魔的传送速度更快，冷却时间更短，同时没有恐惧范围。暗夜会在 60 秒后结束。逃生者摧毁遗骸也会使正在生效的暗夜时间减少。
+During Nightfall, 影魔 benefits from the following effects:
+  • Grants the 无发侦测 状态
+  • Increases the Teleportation speed to and between Lockers.
+  • Reduces the Power cool-down to 4 秒
+  • Triggers 杀手本能 on all Survivors within 16 metres of the Locker currently occupied by The Dredge
+  • Triggers 杀手本能 on all Survivors within 16 metres of the Remnant when returning to it.
+
+▶ 力量的细节 [ ]
+行动速度：
+主要文章
+  • 行走速度：4.6 m/s
+  • Charging/Holding Reign of Darkness: 3.68 m/s
+  • Teleportation speed during Daytime: 12 m/s
+  • Teleportation speed during Nightfall: 38 m/s
+Gloaming Ability:
+  • Initial Charge time: 12 seconds This refers to how long it takes for the Power to become available after loading into a Trial.
+  • This refers to how long it takes for the Power to become available after loading into a Trial.
+  • Cool-down time during Daytime: 12 seconds
+  • Cool-down time during Nightfall: 4 seconds
+  • Activation time: 0.5 seconds
+  • Fade-in / Fade-out time for Remnant: 0.25 seconds
+  • Grabbing Survivor in teleported-to Locker: 3 seconds
+Restrictions:
+  • Minimum distance to hooked Survivors: 12 metres
+  • Minimum distance to Locker: 3 metres
+Lockers:
+  • Exit Locked Locker duration: 3 seconds
+  • Inside Locker FOV: 120 °
+  • Killer Instinct radius during Nightfall: 16 metres
+  • Killer Instinct Linger duration: 3 seconds
+  • Warning Sound threshold: 8 seconds This refers to how long The Dredge can hide in a Locker before the warning sound triggers.
+  • This refers to how long The Dredge can hide in a Locker before the warning sound triggers.
+  • Prevent Locker-Search cool-down: 1.25 seconds
+Nightfall Activation:
+  • Activation threshold: 300 Charges This refers to how many Charges must be accumulated for Nightfall to start.
+  • This refers to how many Charges must be accumulated for Nightfall to start.
+  • Automatic Charge rate: 0.25 c/s Nightfall automatically charges at this default rate during Daytime.
+  • Nightfall automatically charges at this default rate during Daytime.
+The value can be increased by The Dredge in various ways, accelerating the progression towards Nightfall:
+  • Hiding inside a Locker adds +6 c/s Each injured Survivors adds a stack-able +0.75 c/s each for a maximum of: +0.75 c/s for 1 injured Survivor. +1.5 c/s for 2 injured Survivors. +2.25 c/s for 3 injured Survivors. +3 c/s for 4 injured Survivors. Injuring a Survivor with a Basic Attack adds +20 Charges Hooking a Survivor adds +20 Charges Teleporting back to the Remnant adds +10 Charges
+  • Hiding inside a Locker adds +6 c/s Each injured Survivors adds a stack-able +0.75 c/s each for a maximum of: +0.75 c/s for 1 injured Survivor. +1.5 c/s for 2 injured Survivors. +2.25 c/s for 3 injured Survivors. +3 c/s for 4 injured Survivors. Injuring a Survivor with a Basic Attack adds +20 Charges Hooking a Survivor adds +20 Charges Teleporting back to the Remnant adds +10 Charges
+  • Hiding inside a Locker adds +6 c/s
+  • Each injured Survivors adds a stack-able +0.75 c/s each for a maximum of: +0.75 c/s for 1 injured Survivor. +1.5 c/s for 2 injured Survivors. +2.25 c/s for 3 injured Survivors. +3 c/s for 4 injured Survivors.
+  • +0.75 c/s for 1 injured Survivor.
+  • +1.5 c/s for 2 injured Survivors.
+  • +2.25 c/s for 3 injured Survivors.
+  • +3 c/s for 4 injured Survivors.
+  • Injuring a Survivor with a Basic Attack adds +20 Charges
+  • Hooking a Survivor adds +20 Charges
+  • Teleporting back to the Remnant adds +10 Charges
+  • Imminent Nightfall Warning threshold: 85 % charged This refers to the percentage Nightfall must be charged to when it gives a global sound cue warning to all Players that Nightfall is imminent.
+  • This refers to the percentage Nightfall must be charged to when it gives a global sound cue warning to all Players that Nightfall is imminent.
+  • Transition time from Daytime to Nightfall: 3 seconds
+Nightfall Discharging:
+  • Discharging threshold: 60 Charges This refers to how many Charges must be discharged in order for Nightfall to end.
+  • This refers to how many Charges must be discharged in order for Nightfall to end.
+  • Discharge rate: -1 c/s
+  • Transition time from Nightfall to Daytime: 1.5 seconds
+Nightfall VFX: During Nightfall, to counteract the darkness, the Survivors show special visual effects on their model, akin to an Aura, which cannot be read through objects, however.
+This effect has the following requirements for it to be seen:
+  • Survivor to other Survivor: up to 54 metres
+  • Killer to Survivors: up to 20 metres
+Locker Priorities When teleporting to a pair of Lockers, there is a distinct hierarchy The Dredge follows when choosing which of the two Lockers it will teleport into:
+  • The Locker a Survivor is either hiding in or interacting with (i.e. locking).
+  • The Locker that is locked (in case of just one of them being locked).
+  • Any of the two Lockers if both have the same state (i.e. both are either unlocked or locked).
+
+▶ 黑暗统治的附加品 [ ]
+
+────────────────────────────────────────
+【成就 [ ]】
+────────────────────────────────────────
+主要内容： 成就
+与影魔相关的成就有 2 个:
+
+────────────────────────────────────────
+【自定义外观选项 [ ]】
+────────────────────────────────────────
+玩家们可以从套装中挑选部件来自定他们的角色。血衣会在影魔每次转生达到 4、5、6 转后获得 1 个，共 3 个。
+影魔的服装包含以下:
+
+▶ 预设 [ ]
+
+▶ 转生 [ ]
+
+▶ 技能护符 [ ]
+
+▶ 活动 [ ]
+"Have an amazing Winter season 2022!" - The Dead by Daylight Team
+
+▶ 藏书库 [ ]
+
+▶ 商城 [ ]
+
+▶ 替代角色 [ ]
+影魔 有 1 个替代角色可从商城购买：
+  • 艾迪颂歌
+
+────────────────────────────────────────
+【DLC [ ]】
+────────────────────────────────────────
+主要文章： DLC
+影魔目前是 1 个 DLC 的一部份內容
+
+▶ 可购买的 DLC [ ]
+  • 章节24：恐惧之根
+
+────────────────────────────────────────
+【更新日志 [ ]】
+────────────────────────────────────────
+
+▶ 补丁 #.#.# [ ]
+  • 增强 ：Buff
+  • 削弱 ：Nerf
+  • 修改 ：Change
+  • 重制 ：Rework
+  • 体验质量 ：Quality of Life
+  • 反转 ：Reversal
+
+────────────────────────────────────────
+【冷知识 [ ]】
+────────────────────────────────────────
+  • 影魔 的冷知识 冷知识
+  • 冷知识
+
+────────────────────────────────────────
+【视频 [ ]】
+────────────────────────────────────────
+
+────────────────────────────────────────
+【图库 [ ]】
+────────────────────────────────────────
+
+▶ 游戏内图片 [ ]
+  • 影魔
+  • 影魔（人形肖像渲染图）
+  • 影魔（背景画像）
+  • 图片的描述 图片的描述

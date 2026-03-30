@@ -1,0 +1,244 @@
+【页面标题】医生
+==================================================
+医生 ，本名 赫尔曼·卡特 ，是 黎明杀机 中的 37 位 杀手 之一。
+他是发行于 2017年 5月 11日的 DLC 章节 4：疯狂火花 中所推出的一名杀手。
+
+────────────────────────────────────────
+【目录】
+────────────────────────────────────────
+  • 1 概述
+  • 2 背景故事
+  • 3 醫生的技能
+  • 4 裝備 4.1 武器：狼牙棒 4.2 力量：卡特的電火花 4.2.1 名詞解釋 4.2.2 力量細節 4.3 附加品-卡特的電火花
+  • 4.1 武器：狼牙棒
+  • 4.2 力量：卡特的電火花 4.2.1 名詞解釋 4.2.2 力量細節
+  • 4.2.1 名詞解釋
+  • 4.2.2 力量細節
+  • 4.3 附加品-卡特的電火花
+  • 5 成就
+  • 6 自定义外观选项 6.1 预设 6.2 转生 6.2.1 技能护符 6.3 DLC 6.4 活动 6.5 裂隙 6.6 商城 6.6.1 替代角色
+  • 6.1 预设
+  • 6.2 转生 6.2.1 技能护符
+  • 6.2.1 技能护符
+  • 6.3 DLC
+  • 6.4 活动
+  • 6.5 裂隙
+  • 6.6 商城 6.6.1 替代角色
+  • 6.6.1 替代角色
+  • 7 DLC 7.1 章节 DLC
+  • 7.1 章节 DLC
+  • 8 更新日誌 8.1 Hotfix 1.5.1b 8.2 Patch 1.6.2 (Doctor Cube) 8.3 Patch 2.0.0
+  • 8.1 Hotfix 1.5.1b
+  • 8.2 Patch 1.6.2 (Doctor Cube)
+  • 8.3 Patch 2.0.0
+  • 9 訣竅
+  • 10 雜項
+  • 11 畫廊
+
+────────────────────────────────────────
+【概述 [ ]】
+────────────────────────────────────────
+医生 ，一個令人精神失常的殺手，使用 卡特的電火花 可以製造靜電力場，摧殘逃生者，並導致逃生者出現幻覺，在恐懼中忍不住尖叫，暴露他們的位置。
+他的可傳授技能 壓迫性氣場 、 監控與打擊 以及 電量超載 加強了追蹤能力，影響逃生者的修理效率，混淆自身的位置。
+醫生的技能擅長於製造麻煩，妨礙逃生者。他的壓倒性氣勢給身邊的人帶來無比的恐懼。
+難度等級： 困難 （这些杀手要求玩家熟悉角色的基础知识，即使他们与简单的杀手有共同的机制）
+
+────────────────────────────────────────
+【背景故事 [ ]】
+────────────────────────────────────────
+从幼年开始，赫尔曼·卡特（Herman Carter）便执着于理解人类的心理。分析和解构大脑这种强大生理结构令他沉醉。他是一个聪慧的学生，万中挑一的天才，因此时刻受到老师们的关注。他的优秀在高中时期完全展现，他甚至在《Partisan》——一本心理学杂志上发表过多篇文章。天才永远不会被埋没，仅仅在高中就读了一年，卡特便被破格录取进入耶鲁大学并被编入高级神经科学计划，而这实际上是中央情报局（CIA）明面上的幌子。“当你准备征服世界并摧毁对岸的敌人时，智慧是必不可少的”——CIA深刻的明白这一点，因此审讯和情报收集成为了他们的首要任务。而他们所需要的，正是像卡特这样的天才。
+卡特和其他顶尖的新兵被转移到耶鲁校外的一个秘密黑色据点——位于伊利诺伊州的勒里纪念研究所（Léry’s Memorial Institute）。天才渴望导师，而奥托·斯坦珀博士（Dr. Otto Stamper）正符合这个身份。他曾教导卡特：“信息就是一切，知识就是力量”。卡特在这里得到了所有所需的工具、指导，以及几乎任何他想要的东西。他从未意识到，屋外的阳光淡去，黑暗不知不觉中已悄然笼罩了他。因为知识不仅赋予人力量，渴望知识的贪婪也会让人堕落。
+卡特的任务是提取信息，斯坦珀博士向来鼓励卡特走得更远，并告诫他不要将勒里纪念研究所视为一个普通的医疗机构——因为这里隐于迷雾，混沌无序。情报机构终究只为卡特指引方向，当他能够独当一面时，背后的推手便悄然退出。温顺的测试对象逐渐被替换成真正的间谍——那些参与外部世界动乱的人。卡特承担起这个新角色，《觉醒计划（Project Awakening）》由此成形。在文件中，卡特将其描述为“实验性审讯”。这一计划毫无悬念的得到了批准，而在接下来的几个月里，没有人再敢敲响他的门，只余下实验室外的走廊中经久回荡着的尖叫与呻吟。悲哀的是战争会扭曲人类的道德观，面对敌人，突破底线的恶行依旧能被妥协。实验室的荧光灯开始频繁闪烁，电击治疗（Electro-convulsive Treatment）成为了菜单上的标准项目。曾有谣言传，被关押在研究所的囚犯们苦苦哀求守卫，只要不是卡特的实验室，哪怕刀山火海他们都愿意一试。可起初，这些流言自然而然的被忽视了。
+随着岁月流逝，卡特化身为了“医生（The Doctor）”，然而却无人质疑他是否真正持有医学执照，也没有人过问那些囚犯在坦白后究竟发生了什么，又去向了何方。直到勒里的纪念研究所在某日突然被发现近一周都没有任何动静，意识到不对劲的人们才逐渐揭开了那里发生的骇人真相。
+卡特的“实验性信息提取”原来早已演变成可怕而离奇的酷刑。研究所内的囚犯和病患在后来被发现时，不是死亡多时，就是处于植物人状态，他们的头部皆有各种创伤。而在卡特的办公室内，人们发现了最骇人的景象，这位天才卡特的导师——斯坦珀博士本人，他的头颅被剥开，仍然运作的大脑插满了电极与感应器，但这显然无法让斯坦珀博士起死回生。而罪魁祸首的赫尔曼·“医生”·卡特早已消无影去无踪，他的研究论文中如此记述：为了寻找到完全控制人心的终极手段，他一直对囚犯执行着骇人的电击治疗实验，希望通过这种方法验证电击治疗的绝对可行性。
+即便众多证据指向赫尔曼·“医生”·卡特是一个不折不扣的战争疯子兼杀人魔，但一手造就这个结果的政府显然不愿过多过问此事。这座黑色据点被永久性封锁，所有关于勒里纪念研究所的记录也将被永远抹除。无人知晓赫尔曼·“医生”·卡特去向何方，又在何处完善着他的电击理论......
+
+────────────────────────────────────────
+【醫生的技能 [ ]】
+────────────────────────────────────────
+這些技能一開始只會出現在醫生的 血網 裡。在到達30等後, 可遺傳的版本會在以下等級出現在血網:
+  • 壓迫性氣場 - 30等
+  • 監控與打擊 - 35等
+  • 電量超載 - 40等
+解鎖後，所有殺手將可以在各自的 血網 裡找到醫生的技能。
+你的存在本身就能引起極大的恐懼。處於你 恐懼範圍 內的逃生者的效率降低。
+受影響的逃生者的 物品 消耗速度增加 80 / 90 / 100 %。
+“見鬼！我把紗布丟地上了！”
+追獵時心思縝密，殺戮時手法可怕。
+當你在追獵時，你的 恐懼範圍 會擴大 8米 。在其他時候，你的恐懼範圍會縮小 8米 ，而你的視野會拓展 3 / 5 / 10 度。
+視野增益不重疊。
+“治療時間到了！” — 醫生
+憎恨是你前進的推動力。
+通過執行 破壞發電機 來使一台 發電機 電量超載。
+下一個使用該發電機的逃生者將面臨 極大 難度的 技能檢驗 。未通過技能檢驗會導致額外 3 / 4 / 5 %發電機退化。
+技能檢驗成功則將防止發電機爆炸，但不會賦予玩家任何進度。
+“這是一個陷阱，但是這個陷阱無法避開……”——醫生
+
+────────────────────────────────────────
+【裝備 [ ]】
+────────────────────────────────────────
+
+▶ 武器：狼牙棒 [ ]
+當所有其他治療失敗，這就成為了懲罰工具。
+
+▶ 力量：卡特的電火花 [ ]
+卡特的電火花： 成功使用 醫生 的特殊能力，如 電擊療法 與 靜電爆炸 擊中逃生者後，會提高逃生者的 神經紊亂 等級，最終導致其承受 神經紊亂狀態 並觸發逐漸提升的潛在效果。
+神經紊亂 I：
+  • 導致逃生者發出一聲尖叫，並將其位置暴露給醫生。
+  • 小幅 影響技能檢驗位置 ( 33 % )。
+神經紊亂 II：
+  • 導致逃生者發出一聲尖叫，並會看到 醫生幻象 出現。
+  • 中幅 影響技能檢驗位置 ( 66 % )。
+神經紊亂 III：
+  • 導致逃生者發出間歇性尖叫，並會看到 醫生幻象 出現。
+  • 逃生者無法進行治療、修理、破壞、搜索或淨化等動作直至其成功 擺脫控制 。
+  • 巨幅 影響在 擺脫控制 時的技能檢驗位置( 100 % )。
+  • 當逃生者完成 擺脫控制 後，其將會回到 神經紊亂 I 。
+特殊能力：電擊療法 長按 力量鍵 (右鍵)發動 電擊療法 ，對你面的地面釋放一道遠程電擊。
+  • 被 電擊療法 命中的逃生者將提升 神經紊亂 ，且其正在進行的動作將被立刻打斷。
+  • 釋放完後你會有 2.5秒 的冷卻時間。
+  • 電擊療法 會立刻消除 渾然不覺狀態 。
+特殊能力：靜電爆炸 長按 主動能力鍵 (左Ctrl)發動 靜電爆炸 ，使醫生 恐懼範圍 內的所有逃生者尖叫。
+  • 被 靜電爆炸 命中的逃生者將提升 神經紊亂 ，且其正在進行的動作將被立刻打斷。
+  • 靜電爆炸 僅在未處於冷卻時可激活( 60秒 )。
+  • 靜電爆炸 會立刻消除 渾然不覺狀態 。
+
+▶ 名詞解釋 [ ]
+  • 影響技能檢驗位置：進入神經紊亂狀態後，有機會出現位置隨機的技能檢驗，位置與平時正中央的不同。
+  • 醫生幻象：進入神經紊亂狀態後，逃生者身邊有機會出現虛擬的幻象醫生，會將所在位置暴露給醫生。
+  • 擺脫控制：當逃生者進入 神經紊亂 III 後將會無法進行一些互動，直到成功擺脫控制。 進行擺脫控制時會出現大量的技能檢驗，此時的技能檢驗的成功區域是全白的，且一旦失敗進度就會歸零。
+  • 進行擺脫控制時會出現大量的技能檢驗，此時的技能檢驗的成功區域是全白的，且一旦失敗進度就會歸零。
+
+▶ 力量細節 [ ]
+Additional information can be found in the Madness Article
+  • The Shock Therapy attack has a default range of 10.7 metres .
+  • The Shock Therapy attack has a default charge time of 1 second .
+  • The Doctor is slowed to 3.08 m/s while charging the Shock Therapy attack.
+  • The Shock Therapy attack has a default delay of 1 second in-between spawning the visual effects and affecting the Survivors.
+  • After a successful Shock Therapy attack, there is a Power and Attack cool-down of 1.5 seconds .
+  • Madness declines at a rate of 0.5 Madness Points per second outside of the Terror Radius .
+
+▶ 附加品-卡特的電火花 [ ]
+  • 小幅提升 電擊療法的有效距離。
+  • 小幅增加 電擊療法所需充能時間。
+  • 顯示出 電擊療法 特殊攻擊的有效範圍。
+  • 小幅提升 靜電爆炸 特殊能力造成神經紊亂等級的累積速度。
+處於 神經紊亂 III 的逃生者會受到以下效果：
+  • 幻象板子 可能會出現在 被破壞的板子 處，直到玩家足夠接近時，幻象才會消失。
+  • 每隔 20秒 會有一個 幻象板子 生成在距離醫生 32米 範圍內的 被破壞的板子 處。
+  • 醫生 會看到 醫生幻象 的氣場。
+  • 同樣的效果將不會疊加。
+  • 大幅提升 電擊療法的距離。
+  • 大幅增加 電擊療法所需充能時間。
+  • 所有被 電擊療法 或 靜電爆炸 特殊能力擊中的逃生者會獲得持續的 靜電蓄能 。 靜電蓄能 會留在逃生者體內直至發散。
+  • 如有多名逃生者在彼此相距 4米 內被同一 電擊療法 或 靜電爆炸 特殊能力擊中則不會獲得 靜電蓄能 。
+  • 當任意時間有逃生者未於其他處於 靜電蓄能 的逃生者 4米 內時，前者將受到等同於 電擊療法 特殊能力的效果，同時 靜電蓄能 效果立刻發散。
+"等我們建立好有效療程之後，就可以集中研究運送方式了。" —— H•卡特
+
+────────────────────────────────────────
+【成就 [ ]】
+────────────────────────────────────────
+主要内容： 成就
+与医生相关的成就有 3 个:
+
+────────────────────────────────────────
+【自定义外观选项 [ ]】
+────────────────────────────────────────
+玩家们可以从套装中挑选部件来自定他们的角色。血衣会在医生每次转生达到 4、5、6 转后获得 1 个，共 3 个。
+医生的服装包含以下:
+
+▶ 预设 [ ]
+
+▶ 转生 [ ]
+
+▶ 技能护符 [ ]
+
+▶ DLC [ ]
+
+▶ 活动 [ ]
+
+▶ 裂隙 [ ]
+
+▶ 商城 [ ]
+
+▶ 替代角色 [ ]
+医生 有 2 个替代角色可从商城购买：
+  • 惊魂一瞥
+  • Pharaoh Eddie
+
+────────────────────────────────────────
+【DLC [ ]】
+────────────────────────────────────────
+主要文章： DLC
+医生目前是 1 个 DLC 的一部份內容：
+
+▶ 章节 DLC [ ]
+  • 章节 4：疯狂火花
+
+────────────────────────────────────────
+【更新日誌 [ ]】
+────────────────────────────────────────
+
+▶ Hotfix 1.5.1b [ ]
+  • Increased Treatment Mode Movement speed from 4.3 m/s to 4.4 m/s .
+  • Increased the default Shock Therapy range by 20 % to 9 metres . Adjusted the Area of Effect to also hit Survivors slightly above and below The Doctor .
+  • Adjusted the Area of Effect to also hit Survivors slightly above and below The Doctor .
+  • Changed Hallucination Aura colour from "Notice Me!" Hot Pink to "I Indicate An Ally" Yellow .
+  • The Doctor can see the Aura of Illusionary Doctors when the afflicted Survivor is in Madness III .
+  • Increased Snap Out of It duration by 4 seconds to 12 seconds .
+
+▶ Patch 1.6.2 (Doctor Cube) [ ]
+  • Snap Out of It classified as a Healing action, allowing it to be afflicted by (at the time) Botany Knowledge and A Nurse's Calling .
+  • Snap Out of It may trigger Skill Checks. Failing them will interrupt the action and reveal the Survivor's location.
+  • Added the Illusionary Pallets effect to "Order" Add-ons and made the increasing chances to trigger Madness Skill Checks part of his base-kit.
+  • Adjusted the Fake Stain effect on "Discipline" Add-ons, removing it from The Doctor and attaching it to the afflicted Survivor instead of it having a chance to follow the Survivor for a couple of seconds.
+  • Removed the speed penalty during switching Stances, The Doctor now moves at Treatment Mode speed.
+  • Added an interaction cool-down of 2.5 seconds to Survivors hit by the Shock Therapy Attack.
+  • Madness III disables a Survivor's ability to use their Item and perform most interactions.
+
+▶ Patch 2.0.0 [ ]
+  • Illusionary Doctors now wear the same cosmetic outfit as The Doctor .
+
+────────────────────────────────────────
+【訣竅 [ ]】
+────────────────────────────────────────
+  • Illusionary Doctors can be seen as an Aura by The Doctor if the afflicted Survivor is in Madness III (or already Madness II when using "Restraint" Add-ons). This betrays a Survivors general location and should be kept in mind when attempting to hide.
+  • This betrays a Survivors general location and should be kept in mind when attempting to hide.
+  • When using "Order" Add-ons, spawning an Illusionary Pallet or having one dismissed by a Survivor will notify The Doctor with flickering static around the edges of his screen. This can be used to guess a Survivor's location in some situations, but is tricky and not nearly as reliable as Illusionary Doctors .
+  • This can be used to guess a Survivor's location in some situations, but is tricky and not nearly as reliable as Illusionary Doctors .
+
+────────────────────────────────────────
+【雜項 [ ]】
+────────────────────────────────────────
+  • "Herman" was a widely popular name in the US in the 19th century and remained so throughout the first half of the 20th.
+  • "Carter" is a surname common among African Americans capable of tracing their roots back to the southern United States or Caribbean from the early 20th century onward.
+  • File logs reveal that he was to be called "Mu Yi" at some point during development. The Japanese and Korean term " mu" (無 or 무 respectively; "wú" (无) in Chinese) means "not have; without" and is a key word in Buddhism, especially Zen traditions. In Confucianism, the term Yi (義) means "justice, righteousness, meaning", a moral disposition to do good When taken together, Carter's original name literally translates to "without justice" or "without meaning."
+  • The Japanese and Korean term " mu" (無 or 무 respectively; "wú" (无) in Chinese) means "not have; without" and is a key word in Buddhism, especially Zen traditions.
+  • In Confucianism, the term Yi (義) means "justice, righteousness, meaning", a moral disposition to do good
+  • When taken together, Carter's original name literally translates to "without justice" or "without meaning."
+  • Other file logs and WIP names of his Add-ons also reveal, that The Doctor was generally supposed to be more Chinese-themed at an early point in development. This was later changed to his current name and ancestral descent. Some of the early Add-on names are: Jade Charm instead of Scrapped Tape Nanmu Catapult instead of Maple Knight Tiger Fang Charm instead of Interview Tape
+  • Some of the early Add-on names are: Jade Charm instead of Scrapped Tape Nanmu Catapult instead of Maple Knight Tiger Fang Charm instead of Interview Tape
+  • Jade Charm instead of Scrapped Tape
+  • Nanmu Catapult instead of Maple Knight
+  • Tiger Fang Charm instead of Interview Tape
+  • The Doctor introduced Madness , a new Game Mechanic unique to him.
+  • The Doctor was the first Killer to have had two different stances, Punishment Mode for regular attacks and Treatment Mode to use his Power. Treatment Mode allowed The Doctor to perform grabs, but prohibited any attacks with his primary Weapon. Since so-called Treatment grabs were virtually guaranteed to succeed, it made it extremely dangerous to go for an unhook against a Doctor in attack range.
+  • Treatment Mode allowed The Doctor to perform grabs, but prohibited any attacks with his primary Weapon. Since so-called Treatment grabs were virtually guaranteed to succeed, it made it extremely dangerous to go for an unhook against a Doctor in attack range.
+  • Since so-called Treatment grabs were virtually guaranteed to succeed, it made it extremely dangerous to go for an unhook against a Doctor in attack range.
+  • The Doctor's facial equipment is a reference to the 1971 Movie A Clockwork Orange where the protagonist undergoes brutal psychotherapy treatment in an attempt to cure his mania and bloodlust.
+  • The Doctor's background story may be a reference to MK ULTRA , a CIA research project that officially ran from 1951 to 1973 and experimented with unethical methods of interrogation and mind control.
+  • The Doctor's Memento Mori animation was the first one in which saw part of the animation from the Killer's perspective.
+  • When a Survivor has gained Madness, it is possible for them to hear Entity whispers, that are usually only heard by Killers using the Perk Whispers .
+  • The Doctor is one of few Killers with naturally glowing eyes.
+  • Due to technical limitations, Illusionary Doctors , used to always wear the default customisation option of The Doctor. This was changed with Patch 2.0.0 , the Illusions now always wear the same customisation option as The Doctor.
+  • This was changed with Patch 2.0.0 , the Illusions now always wear the same customisation option as The Doctor.
+  • The Doctor laughs menacingly whenever he hits a Survivor with his Shock Therapy Attack. This laugh is also heard, albeit just by the Survivor, when they get fooled by an Illusionary Pallet .
+  • This laugh is also heard, albeit just by the Survivor, when they get fooled by an Illusionary Pallet .
+  • After receiving a Rework with Patch 3.5.0 , The Doctor received his own Main Menu Theme and unique Chase Music.
+  • Using the perk Dark Devotion will make the Static Blast special attack affect Survivors in your Obsession 's Terror Radius rather than your own.
+
+────────────────────────────────────────
+【畫廊 [ ]】
+────────────────────────────────────────
+For more go to the Doctor's Gallery
+  • The Doctor's Teaser

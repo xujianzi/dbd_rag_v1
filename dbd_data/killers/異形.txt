@@ -1,0 +1,260 @@
+【页面标题】異形
+==================================================
+异形 是 黎明杀机 中的 37 位 杀手 之一。
+它是发布于 2023年 8月 29日的 DLC 章节 29：异形 中所推出的一名杀手。
+它来源于 1979年的科幻恐怖电影 《异形》。
+
+────────────────────────────────────────
+【目录】
+────────────────────────────────────────
+  • 1 概述
+  • 2 背景故事
+  • 3 装备配置 3.1 异形的技能 3.1.1 转生 3.2 武器：刃尾 3.3 力量：隐秘追踪 3.3.1 力量的细节 3.4 隐秘追踪的附加品
+  • 3.1 异形的技能 3.1.1 转生
+  • 3.1.1 转生
+  • 3.2 武器：刃尾
+  • 3.3 力量：隐秘追踪 3.3.1 力量的细节
+  • 3.3.1 力量的细节
+  • 3.4 隐秘追踪的附加品
+  • 4 成就
+  • 5 自定义外观选项 5.1 预设 5.2 转生 5.2.1 技能护符 5.3 商城
+  • 5.1 预设
+  • 5.2 转生 5.2.1 技能护符
+  • 5.2.1 技能护符
+  • 5.3 商城
+  • 6 DLC 6.1 可购买的 DLC
+  • 6.1 可购买的 DLC
+  • 7 冷知识 7.1 配音员
+  • 7.1 配音员
+  • 8 视频
+
+────────────────────────────────────────
+【概述 [ ]】
+────────────────────────────────────────
+异形 是来自遥远星球的无情生物，邪恶，敏捷，且狡猾。
+它的专属技能 终极武器 ， 疾速残暴 和 异形本能 使其能够引起附近逃生者尖叫，在普通攻击后获得急速状态，并且看到远处逃生者的气场。
+难度: 适中 （这些杀手要求玩家熟悉角色的基础知识，即使他们与简单的杀手有共同的机制）
+
+────────────────────────────────────────
+【背景故事 [ ]】
+────────────────────────────────────────
+一个完美的有机体，生于暴力，专为杀戮而设计。
+异形从一个名叫凯恩的宿主胸腔中破胸而出，并在诺斯特罗莫的阴影中寻找掩护。 当它蜕去皮肤时，异形开始了解周围的环境。 它利用船上的通风管道将猎物一一杀死，直到只剩下人类雷普莉。
+为了生存，雷普莉摧毁了诺斯特罗莫号，并在一艘逃生舱上寻求庇护。但异形的本能让它占据了上风，当逃生船漂浮在太空中时，异形静静等待着，观察着它的猎物。
+正当它准备捕杀时，飞船的气闸突然打开，异形被喷射到寒冷的太空真空中。
+一切都付诸东流。异形已经濒死之际消失在了一团黑雾之中。
+
+────────────────────────────────────────
+【装备配置 [ ]】
+────────────────────────────────────────
+
+▶ 异形的技能 [ ]
+异形 有 3 个专属的 技能 ：
+当你打开一处 储物柜 后，储物柜 32 米范围内 逃生者 尖叫，其 气场 向你显示，并受到 30 秒 障目 状态影响。
+此技能的冷却时间为 80 / 70 / 60 秒。
+障目状态会使逃生者无法看到气场。
+“老实说，你们没有生存机会，不过……我会同情你们的。”——艾希
+  • 你无法获得 杀戮欲望 。
+  • 使用普通攻击伤害一名 逃生者 ，可获得 5% 急速 状态，持续 8 / 9 / 10 秒。
+“抓住它后就把它丢进气闸舱，射出去。”——达拉斯
+钩住 逃生者 后，此技能生效。
+  • 距离最远的受伤逃生者 气场 向你显示 5 秒。
+  • 且该逃生者受到 浑然不觉 状态影响，持续 16 / 18 / 20 秒。
+浑然不觉状态会使逃生者无法听到或受到杀手的恐惧范围影响。
+“黄光是我眼睛的专属。”——达拉斯
+
+▶ 转生 [ ]
+转生 异形 会自动将它的可分享技能 等级 I 添加到所有杀手的技能库中，並解锁其他杀手可在 血网 升级的能力。
+再转生两次 异形 将会自动把 等级 II 和 等级 III 添加到所有杀手的技能库里。
+
+▶ 武器：刃尾 [ ]
+刃尾 是 异形 的主要武器。 用于切割或突刺的理想武器。
+
+▶ 力量：隐秘追踪 [ ]
+更多关于 隐秘追踪 的细节，请参考 主条目
+特殊能力：隐秘追踪 对局中，异形拥有一个庞大的巢洞网络，它可以通过控制台进入其中，从而在地图上快速移动，感知附近的 逃生者 ，加快潜伏形态冷却时间。离开控制台，附近逃生者会被 杀手本能 标记。
+The Xenomorph has a set of intertwining Tunnels available to it beneath the environment that it can access from any of the 7 Control Stations spawning in the environment.
+特殊能力：潜伏形态 非冷却期间，异形自动进入潜伏形态，用四条腿行进，更加隐秘，缩小恐惧范围。潜伏形态时，异形可以使用尾刺攻击。
+The Xenomorph passively charges Crawler Mode at a rate of +1 c/s when outside of the Tunnels. Once the Power Gauge is full at 35 Charges, it automatically enters it:
+  • Causes The Xenomorph to walk on all fours.
+  • Reduces its Terror Radius to 24 metres.
+  • Grants the ability to perform a Tail Strike Attack.
+There are only two ways for The Xenomorph to exit this mode:
+  • It picks up and carries a downed Survivor.
+  • It receives too much fire damage from Remote Flame Turrets.
+特殊攻击：尾刺攻击 在潜伏形态时，按力量键进行尾刺攻击，同时拥有更大的攻击范围。
+特殊地图功能：控制台 地图上分布着 7 个控制台， 逃生者 可以与之交互，从而获得远程喷火炮台，异形可以进出控制台下方的巢洞。异形可随时看见控制台 白色 的 气场 而逃生者只能在 12 米范围内看见。
+特殊互动：高亮控制台 Press the Secondary Power button while aiming at any Control Station to highlight it in yellow:
+  • This reveals the shortest path to that Control Station when navigating through the Tunnels.
+When near an Exit Gate, the nearest Control Station is automatically highlighted.
+特殊LOCOMOTION：巢洞网络 Press the Interaction button at a Control Station to enter the Tunnels:
+  • Grants the Undetectable Status Effect.
+  • Increases 移动速度 to 18 m/s.
+  • Increases the Charge speed of Crawler Mode to +8 c/s.
+Press it again while beneath the same or another Control Station to exit the Tunnels, which triggers the following effects within 12 metres of the Control Station:
+  • Triggers Killer Instinct for 3 seconds.
+  • Deactivates any deployed Turrets for 2.5 seconds.
+SPECIAL ABILITY: TRACKING FOOTSTEPS While inside the Tunnels, The Xenomorph can detect the movement of Survivors walking or running above it within 16 metres of its location, indicated by reddish footsteps spawning on the ceiling. Survivors can avoid being detected by crouching or standing still.
+特殊物品：远程喷火炮台 可在地图上放置 喷火炮台 以对抗异形。当异形进入喷火炮台射程和视野后，喷火炮台会攻击异形，使异形感到震颤，并终止潜伏形态。成功终止异形的潜伏形态，或是开火时间过长，就会发生过热情况，需要逃生者对其进行维护修理。异形可以攻击以摧毁喷火炮台。异形进入巢洞时，携带炮台可以使你免疫其侦测。
+Survivors can interact with a Control Station to retrieve up to 4 Remote Flame Turrets in total and deploy them in the environment to counteract The Xenomorph Turrets can also be undeployed, carried to a new location, and be redeployed.
+While carrying a Turret, Survivors experience the following effects:
+  • Causes them to suffer from a -35 % Hindered Status Effect and the Exhausted and Incapacitated Status Effects.
+  • Grants immunity from being detected by The Xenomorph when it is inside the Tunnels.
+  • Reveals their Aura and that of the Turret to other Survivors.
+Whenever The Xenomorph comes within 10 metres of a Turret while in Crawler Mode and has Line of Sight with it, the Turret attacks, staggering The Xenomorph and inflicting fire damage, indicated by the Power gauge filling in red. Once the Power gauge is full at 100 Charges, The Xenomorph is stunned and knocked out of Crawler Mode.
+The Xenomorph can destroy deployed Turrets by attacking them, causing them to return to Control Stations after 60 seconds.
+Control Stations have a Cool-down of 30 seconds, before another Turret can be retrieved from the same one.
+“它极强的攻击性，只有它那完美的身体结构能与之匹配。”——艾希，科学家
+
+▶ 力量的细节 [ ]
+移动速度：
+主要文章
+  • Tail Attack Cool-down: 2 m/s
+  • Walking (outside the Tunnels): 4.6 m/s
+  • Walking (inside the Tunnels): 18 m/s
+特殊能力：奔袭形态 The Xenomorph cannot voluntarily exit this mode, it must be forced out of it by Survivors using Remote Flame Turrets .
+In Crawler Mode, The Xenomorph walks on all four legs and becomes stealthier, reducing its Terror RadiusIconHelp terrorRadius to 24 metres.
+Crawler Mode :
+  • Activation threshold: 35 Charges
+  • Charge rate outside of Tunnels: +1 c/s
+  • Charge rate inside of Tunnels: +8 c/s
+  • De-Charge rate through Turret attack: -1.5 c/s
+  • Maximum remaining Charge after picking up a Survivor: 75 %
+特殊攻击：尾刺攻击 While in Crawler Mode , The Xenomorph has access to a brutal Tail Attack , which has an increased reach of 4.8 metres .
+Tail Attack :
+  • Charge time: 0.2 seconds
+  • 攻击范围： 4.8 米
+  • Hitting time: 0.4 seconds
+  • Cool-down on missed attacks: 3 seconds
+  • Cool-down on successful attacks: 3 seconds
+  • Speed Penalty duration upon cancellation: 1 second
+SPECIAL LOCOMOTION: 巢洞网络 By walking up to and accessing a Control Station , The Xenomorph can enter a tunnel system located beneath the Map and use it to quickly traverse it to emerge at any Control Station .
+While inside the tunnels, The Xenomorph can detect the movement of any Survivor within 16 metres of its current location, indicated by reddish footsteps seen on the ceiling of the tunnel. Being inside the tunnels also accelerate the Cool-down timer of its Crawler Mode .
+While also inside the tunnels, being in proximity of an 逃生大门 will highlight the nearest Control Station to it for The Xenomorph .
+Exiting the tunnels from a Control Station will momentarily deactivate any deployed Remote Flame Turrets and tag any Survivors within 12 metres from that Control Station with Killer Instinct .
+Tunnel System :
+  • Time to enter a tunnel: 0.3 seconds
+  • Transition time: 0.25 seconds This refers to the time it takes for the normal Map to transition to the Tunnel System after finishing the interaction of entering the tunnels.
+  • This refers to the time it takes for the normal Map to transition to the Tunnel System after finishing the interaction of entering the tunnels.
+  • Maximum acceleration: x100.0
+  • Maximum detection distance: 16 metres This is the maximum range at which The Xenomorph can detect Survivors moving when in a tunnel.
+  • This is the maximum range at which The Xenomorph can detect Survivors moving when in a tunnel.
+  • Detection linger time: 1.5 seconds This is the time when a Survivor can still be detected by The Xenomorph when in a tunnel after having left the detection range.
+  • This is the time when a Survivor can still be detected by The Xenomorph when in a tunnel after having left the detection range.
+  • Time to exit a tunnel: 2.25 seconds This can be broken down into two separate animations, the first lasting 0.5 seconds and the second 1.75 seconds .
+  • This can be broken down into two separate animations, the first lasting 0.5 seconds and the second 1.75 seconds .
+  • Time penalty when exiting a tunnel close to a hooked Survivor: -200%
+  • Minimum range for time penalty: 16 metres This is the minimum distance between a hooked Survivor and a Control Station for the time penalty for exiting tunnels to be triggered.
+  • This is the minimum distance between a hooked Survivor and a Control Station for the time penalty for exiting tunnels to be triggered.
+  • Footstep delay: 0.35 seconds This is the delay between each footstep spawning when a Survivor is detected from a tunnel.
+  • This is the delay between each footstep spawning when a Survivor is detected from a tunnel.
+  • Exit block duration when entering a tunnel: 2.5 seconds
+  • Detection downtime duration when entering a tunnel: 2.5 seconds
+特殊物品：喷火炮台 Turrets can be undeployed, carried to a new location, and redeployed there.
+While carrying a Turret a Survivor suffers from a -35 % 减速 Status Effect , as well as the 疲劳 and 无法行动 Status Effects , but are immune to being detected by The Xenomorph , when it is roaming about down in the tunnels.
+If a Survivor drops a Turret from their inventory, it will be destroyed automatically after being left on the ground for 30 seconds . This timer is paused if a Survivor remains within 6 metres of its drop location.
+Destroyed Turrets only return to the pool after 60 seconds .
+Turrets :
+  • Maximum number in pool: 4 Turrets
+  • Spawn time: 1 second This refers to the time it takes for Turrets to manifest inside a Control Station .
+  • This refers to the time it takes for Turrets to manifest inside a Control Station .
+  • Pickup time: 1.5 seconds
+  • Hindered strength when carrying: -35 %
+  • Auto-destroy timer when dropped: 30 seconds This timer is paused if a Survivor remains within 6 metres of the dropped Turret .
+  • This timer is paused if a Survivor remains within 6 metres of the dropped Turret .
+  • Respawn timer after destruction: 60 seconds
+  • Deploy/Un-deploy time: 2 seconds
+  • Aura Linger duration: 3 seconds
+  • Detection radius for firing: 10 metres
+Flame Damage :
+  • Crawler Mode Deactivation threshold: 100 Charges This refers to how much damage Turrets must apply to The Xenomorph to knock him out of Crawler Mode .
+  • This refers to how much damage Turrets must apply to The Xenomorph to knock him out of Crawler Mode .
+  • Damage Charge rate: +66 c/s
+  • Damage De-Charge rate: -25 c/s
+  • Damage De-Charge delay: 1 second
+  • Full Damage Stun timer: 1 second
+Turret Overheating :
+  • Heat Accumulation rate: +25 % per second firing
+  • Heat Dissipation rate: -25 % per second not firing
+  • Malfunction duration: 3.5 seconds
+  • Motion Tracker range: 41 metres
+  • Repair time: 3 seconds
+特殊地图功能：控制台
+The 气场 of 控制台 are highlighted to The Xenomorph in 白色 at all times.
+The Xenomorph can select any Control Station , highlighted in red and mark it, turning its Aura yellow . When inside the tunnel system, a yellow trail will then show the shortest path through the system to the selected Control Station .
+Survivors can interact with any Control Station to receive a Remote Flame Turret , but Control Stations have a cool-down of 30 seconds before another Turret can be retrieved from the same station, given there are still Turrets left in the pool.
+Control Stations :
+  • Availability Cool-down for Turrets from the same station: 30 seconds
+  • Aura-reveal range: 12 metres
+  • Killer Instinct Linger duration: 3 seconds
+
+▶ 隐秘追踪的附加品 [ ]
+  • 喷火炮台 终止 潜伏形态 后，它将会自动被摧毁。
+  • 巢洞外 潜伏形态 冷却时间加快 25% 。
+  • 离开巢洞以后， 杀手本能 增加 2 秒。
+  • 在巢洞中时和出巢洞后 3 秒内， 喷火炮台 气场 可见。
+  • 离开巢洞后， 喷火炮台 的冷却时间增加 1 秒。
+  • 喷火炮台 检测距离减少 2 米。
+  • 摧毁 喷火炮台 会使 16 米内 逃生者 受到 障目 影响，持续 25 秒。
+  • 巢洞中，脚步感知范围增加 6 米。
+  • 喷火炮台 被毁后重新生成的时间增加 10 秒。
+  • 离开巢洞后，获得 5% 急速 状态，持续 3 秒。
+  • 被尾刺击中的 逃生者 会遭受 出血 状态。
+出血状态会使治疗进度在中断治疗后回退，并使受伤逃生者留下的血迹增加。
+  • 逃生者 部署 喷火炮台 后，会受到 减速 和 疲劳 状态影响，持续 3 秒。
+  • After deploying a Remote Flame Turret , Survivors suffer from a -3% Hindered Status Effect and the Exhausted Status Effect for 3 seconds.
+  • 被尾刺击中的 逃生者 会受到 重伤 状态影响，持续 70 秒。
+重伤状态会使治疗所需时间增加25%，直至被完全治疗
+  • 增强对 喷火炮台 所造成的震额的抵抗力 35% 。
+  • 喷火炮台 16 米内的 发电机 的修理进度会通过其 气场 强度显示。
+  • 在 潜伏形态 下，翻越速度提高 30% 。
+  • 离开巢洞并在 10 秒内击中 逃生者 ，会让所有距离你 24 米以外的逃生者尖叫并暴露位置。
+  • 由于 喷火炮台 攻击而退出奔跑模式后，可获得 30 秒 無法偵測 状态。
+  • 每当 发电机 修理完成后的 15 秒内，任何一个进入控制台 10 米以内的 逃生者 气场 将会显示 15 秒。
+“应该不会伤到这个小混蛋，除非它的皮比我们薄。”——布雷特
+  • 在 潜伏形态 下离开巢洞时，任意 逃生者 使用 木板 击量杀手，该逃生者会在接下来的 20 秒内受伤。
+  • 已经 受伤 的逃生者使用木板击晕杀手，该逃生者会进入 深度伤口 状态。
+“我们得谈谈分红情况吧。”——帕克
+
+────────────────────────────────────────
+【成就 [ ]】
+────────────────────────────────────────
+主要内容： 成就
+与异形相关的成就有 2 个:
+
+────────────────────────────────────────
+【自定义外观选项 [ ]】
+────────────────────────────────────────
+玩家们可以从套装中挑选部件来自定他们的角色。血衣会在每次转生达到 4、5、6 转后獲获得 1 个，共 3 个。
+异形的服装包含以下:
+
+▶ 预设 [ ]
+
+▶ 转生 [ ]
+
+▶ 技能护符 [ ]
+
+▶ 商城 [ ]
+
+────────────────────────────────────────
+【DLC [ ]】
+────────────────────────────────────────
+主要文章： DLC
+异形目前是 1 个 DLC 的一部份內容
+
+▶ 可购买的 DLC [ ]
+  • 章节 29：异形
+
+────────────────────────────────────────
+【冷知识 [ ]】
+────────────────────────────────────────
+  • 异形 is the first Killer to carry Survivors by holding onto their necks, rather than carrying them on its shoulder.
+  • Its four-legged mode of locomotion was originally called "奔袭形态" during the Public Test Build . It was renamed to its current "潜伏形态" for release due to some Players reasonably believing "Runner Mode" to refer to its two-legged gait instead.
+  • 异形 is unable to hear the 地道 when inside the tunnels, so Players should not attempt searching for it that way.
+
+▶ 配音员 [ ]
+  • 异形 is voiced by Sébastien Croteau, who previously voiced Nemesis and also provided his vocals for the many wailing human voices surrounding the sound design of 影魔 .
+
+────────────────────────────────────────
+【视频 [ ]】
+────────────────────────────────────────

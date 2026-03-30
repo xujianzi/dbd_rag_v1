@@ -1,0 +1,186 @@
+【页面标题】电锯杀手
+==================================================
+电锯杀手 是 黎明杀机 37位 杀手 之一。
+
+────────────────────────────────────────
+【目录】
+────────────────────────────────────────
+  • 1 概述
+  • 2 背景故事
+  • 3 可传授技能
+  • 4 装备 4.1 凶残牲畜宰杀锤 4.2 电锯 4.3 电锯附加品
+  • 4.1 凶残牲畜宰杀锤
+  • 4.2 电锯
+  • 4.3 电锯附加品
+  • 5 成就
+  • 6 自定义皮肤
+  • 7 转生
+  • 8 DLC 8.1 可购买的DLC
+  • 8.1 可购买的DLC
+  • 9 杂项
+  • 10 提示
+  • 11 图库
+
+────────────────────────────────────────
+【概述 [ ]】
+────────────────────────────────────────
+电锯杀手 是一位高机动性杀手，能够在很短的时间内跨越很远的距离，并使用他的 电锯 迅速击倒逃生者。
+他的可传授技能 耐力持久 、 光明之眼 以及 工匠 增强了他的力量，让他在追捕时更难丢失目标。
+电锯杀手专注于持久性和韧性。这让逃生者难以击败他。
+难度等级： 困难 （基于适当掌握和有效使用其能力所耗费的时间和精力）
+
+────────────────────────────────────────
+【背景故事 [ ]】
+────────────────────────────────────────
+土豪地主马克思 与 伊芙琳·汤普森 的儿子，一个没有姓名的孩子。他的暴发户父母对他的存在只有厌恶。因为出生时就长着一张面目全非的丑脸，他被社会隔绝。父母把他当做耻辱，他们用砖砌了一个房间专门把他关在里面，通过墙壁行的一个小开口给他送饭。终有一天他逃了出去，开始了残忍的复仇，宰杀了折磨他的父母。
+夙愿得偿后，他继续生活在农场里，奔跑在玉米地里疯狂屠杀那些能够自由奔跑的家畜和一切他能看到的东西。人们没有找到马克思和汤普森的尸体，只找到了被开膛破肚的动物尸体，遍布整个农场。很快冷风农场的土地开始分割变卖，但从来没有一个买主愿意出面购买。或许是因为夏日闷热的晚上农场里总会传出的奇怪的电锯声吧。
+
+────────────────────────────────────────
+【可传授技能 [ ]】
+────────────────────────────────────────
+以下技能起初只会出现在电锯杀手的 血网 中。在 血网 解锁可传授版之后才会出现在其他杀手角色的 血网 中：
+  • 耐力持久 —— 30级解锁
+  • 光明之眼 —— 35级解锁
+  • 工匠 —— 40级解锁
+你對疼痛具有抵抗力。你被木板砸暈的持續時間縮短 40 / 45 / 50 %。
+“他一往直前，永不停息。”
+试图使你障目的逃生者会暴露其气场 6秒/8秒/10秒 。
+你对 手电筒 和 鞭炮 的障目状态免疫。
+“这些怪物……他们适应了!他们有了奇怪的新能力。”——维戈的日记
+當發電機進度達到85%時將發出聲音提示，同時你將獲得 無法偵測狀態 ，持續8秒。
+“邪惡的殺手能化腐朽為神奇。製作出的工具用來以新奇的方式凌虐我們。” — 筆記本
+
+────────────────────────────────────────
+【装备 [ ]】
+────────────────────────────────────────
+
+▶ 凶残牲畜宰杀锤 [ ]
+牲畜宰杀锤是农场主的主要武器。作为最有效的屠宰方式，牲畜宰杀锤对头骨进行猛烈的打击。
+  • 当他成功命中时，乡巴佬将锤子扭向空中，确保他在下一次命中时使用锤子的另一边，这样血就可以从锤子上滴下来.
+
+▶ 电锯 [ ]
+長按力量鍵即可發動 電鋸衝刺 。被 電鋸衝刺 命中的逃生者將陷入瀕死狀態。
+农场主使用电锯时，会产生热量。当热量条积满后，电锯可以继续使用，还会在接下来的20秒里处于过载状态，获得以下效果：
+  • 电锯蓄力速度增加5%
+  • 电锯冲刺速度提升至13米/秒
+  • 电锯冲刺冷却时间缩短10%
+
+▶ 电锯附加品 [ ]
+  • 小幅减少 使用电锯的冷却时间。
+  • 效果可以被叠加。
+  • 小幅降低 电锯的充电时间。
+  • 效果可以被叠加。
+  • 小幅降低 电锯的噪音。
+  • 效果可以被叠加。
+  • 在使用电锯的时候， 中幅增加 转向速度。
+  • 效果可以被叠加。
+  • 电锯将无法一击触发濒死状态。
+  • 额外获得 25% 电锯得分项的血点。
+  • 中幅降低 电锯的冷却时间。
+  • 效果可以被叠加。
+  • 中幅降低 电锯的充电时间。
+  • 效果可以被叠加。
+  • 小幅增加 电锯的攻击范围。
+  • 中幅减少 电锯的噪音。
+  • 效果可以被叠加。
+  • 中幅降低 被电锯伤害到的逃生者的修理速度。
+  • 效果可以被叠加。
+  • 中幅降低 撞上物品的惩罚时间。
+  • 效果可以被叠加。
+  • 小幅增加 电锯的移动速度。
+  • 小幅增加 充电时间。
+  • 效果可以被叠加。
+  • 大幅减少 电锯的冷却时间。
+  • 小幅减少 电锯的充电时间。
+  • 效果可以被叠加。
+  • 被锯过的逃生者 中幅 受到重伤状态影响，并持续120秒。
+  • 效果可以被叠加。
+  • 大幅减少 撞到障碍物的冷却时间。
+  • 效果可以被叠加。
+  • 中幅增加 电锯的移动速度。
+  • 小幅增加 充电时间。
+  • 效果可以被叠加。
+  • 中幅减少 电锯的充电时间。
+  • 小幅减少 电锯的冷却时间。
+  • 小幅减少 撞击到障碍物的冷却时间。
+  • 小幅降低 电锯的噪音。
+  • 效果可以被叠加。
+  • 在使用电锯的时候， 巨幅增加 转向速度。
+  • 大幅增加 撞击到障碍物的冷却时间。
+  • 效果可以被叠加。
+  • 中幅降低 被锯过的逃生者的发电机修理速度。
+  • 被锯过的逃生者 大幅 受到重伤状态影响，并持续120秒。
+  • 效果可以被叠加。
+
+────────────────────────────────────────
+【成就 [ ]】
+────────────────────────────────────────
+主要内容： 成就
+与电锯杀手相关的成就有2个：
+
+────────────────────────────────────────
+【自定义皮肤 [ ]】
+────────────────────────────────────────
+玩家可以通过自由组合不同部位的不同皮肤来个性化定制自己的角色。
+部分皮肤需要拥有相关的 DLC 后才会出现在库存中供玩家选择。
+电锯杀手的所有皮肤如下：
+
+────────────────────────────────────────
+【转生 [ ]】
+────────────────────────────────────────
+  • 一转—— 血淋林牲畜宰杀锤（武器）
+  • 二转—— 屠宰场临时工（头部）
+  • 三转—— 血污农场服（身体）
+
+────────────────────────────────────────
+【DLC [ ]】
+────────────────────────────────────────
+主要内容： DLC
+与电锯杀手相关的DLC有1个：
+
+▶ 可购买的DLC [ ]
+  • 血腥麻袋
+
+────────────────────────────────────────
+【杂项 [ ]】
+────────────────────────────────────────
+  • In the lore, the Hillbilly is described as an unnamed child, the Artbook however revealed his first name being the same as his father's. His full name is thus Max Thompson Jr.
+  • His full name is thus Max Thompson Jr.
+  • In the game files, the Hillbilly's avatar image is called iconChar_theCrooked.png .
+  • Character reveal for the Hillbilly.
+  • Affiliated with the maps of Coldwind Farm in the mythos.
+  • Possibly based off Leatherface , with both having similarly disfigured faces and wielding Hammers and Chainsaws. The Hillbilly may also be based on Victor Crowley from the movie Hatchet as they were both born with deformities and were hidden by a parent however Victor's father actually cared for him whereas The Hillbilly's parents did not. As of the LEATHERFACE™ DLC , having added that very Killer he is based on, there are now two very similar, but still quite different Killers in the game.
+  • As of the LEATHERFACE™ DLC , having added that very Killer he is based on, there are now two very similar, but still quite different Killers in the game.
+  • According to the Manual , this character killed his parents - but the site contradicts itself on whether or not their bodies were found. In the "Coldwind Farm" Lore , it says: "...remains were discovered in the basement. Both from Mr. and Mrs. Adams together with livestock." But in Hillbilly's description, it reads: "they never found the bodies of Max and Evelyn, but they did find tortured and disemboweled animals, all over the farm."
+  • Benedict Baker's journal entry makes little sense as the first handheld chainsaw was invented in 1918 [ 1 ] and thus a man from 1896 should not know what it is.
+  • The Hillbilly was the first Killer with an ability that allowed him to instantly put a survivor into the dying state.
+  • The Hillbilly limps when he walks and hunches over when he stands. However, when breaking a pallet, his posture is completely straight.
+  • The Hillbilly's breathing, like that of The Wraith , is very congested but more muffled and less sharp.
+  • The Hillbilly is one of three Killers that can instantly put Survivors into the Dying State without any Perks or Add-ons . The other two Killers being The Shape and The Cannibal .
+  • The Hillbilly is one of 0 Killer with glowing eyes, the others being The Wraith and The Doctor .
+
+────────────────────────────────────────
+【提示 [ ]】
+────────────────────────────────────────
+Main article: Hints
+  • Your secondary action sends you into a sprinting rage. Any successful hit instantly sends the victim into the dying state.
+  • You can tap the secondary action to keep it almost full and use it exactly when you need to.
+  • If you stop revving your chainsaw, it will keep making sound while the amount of rev gets depleted back to 0%.
+  • Every time you rev your chainsaw, you audibly give away your position on the whole map. Use your secondary wisely.
+  • Your secondary action may also mask the sounds of survivors, (breathing, injured, footsteps,) and generally revving it up constantly should be kept for catching survivors around corners or windows.
+  • Your secondary action causes you to sprint much faster than walking if you hold the secondary action button down, and when you release, you launch the chainsaw's attack.
+  • The sprint can be used as long as you hold down the secondary action button until you run into a wall or object.
+  • Remember to use the chainsaw sprint to move around maps quickly, or to gain distance on a survivor before using the chainsaw's attack. Keep in mind the chainsaw is loud and gives away your position while you use it.
+  • The chainsaw is capable to destroying dropped barricades in half the normal time of destroying them. However, the chainsaw will not destroy it when right next to the barricade, and a few meters of distance is necessary.
+  • Although using the chainsaw to destroy barricades is much faster, the time it takes to rev up the chainsaw and the brief stun on destroying a barricade will take longer than simply breaking it by hand. This method of destruction is preferable in tight chase, where time spent looking at the ground is crucial and the quicker barricade destruction will benefit you.
+  • In the first few seconds of charging with the chainsaw, you are slightly slower but you have far more control over your turning. As you keep going, however, your movement becomes less responsive.
+  • You don't necessarily have to use the chainsaw charge to hit survivors. It's a great way to travel quickly through the map, patrolling many generators far away from each other.
+  • You'd be surprised as to how the chainsaw's sound alone can make survivors nervous, causing them to fail skill checks and generate noise.
+  • You can cancel the chainsaw's sprint by prematurely "attacking." This ensures that you won't run into an obstacle and stun yourself, or to stop right next to a survivor who has turned the other way.
+  • The longer your sprint, the longer your stun will be.
+
+────────────────────────────────────────
+【图库 [ ]】
+────────────────────────────────────────
+更多： 电锯杀手相关图库
+  • ↑ https://en.wikipedia.org/wiki/Chainsaw

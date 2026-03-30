@@ -1,0 +1,203 @@
+【页面标题】妖巫
+==================================================
+妖巫 ，本名 丽莎·谢伍德 ，是 黎明杀机 中的 37 位 杀手 之一。
+她是发行于 2016年 12月 8日的 DLC 章节 3：秽土幻境 中所推出的一名杀手。
+
+────────────────────────────────────────
+【目录】
+────────────────────────────────────────
+  • 1 概述
+  • 2 背景故事
+  • 3 装备配置 3.1 妖巫的技能 3.1.1 技能转生 3.2 武器：灰烬利爪 3.3 力量：鬼灵陷阱 3.3.1 力量細節 3.4 鬼灵陷阱附加品
+  • 3.1 妖巫的技能 3.1.1 技能转生
+  • 3.1.1 技能转生
+  • 3.2 武器：灰烬利爪
+  • 3.3 力量：鬼灵陷阱 3.3.1 力量細節
+  • 3.3.1 力量細節
+  • 3.4 鬼灵陷阱附加品
+  • 4 成就
+  • 5 自定义外观选项 5.1 预设 5.2 转生 5.2.1 技能护符 5.3 特殊 5.4 活动 5.5 裂隙 5.6 商城 5.6.1 替代角色
+  • 5.1 预设
+  • 5.2 转生 5.2.1 技能护符
+  • 5.2.1 技能护符
+  • 5.3 特殊
+  • 5.4 活动
+  • 5.5 裂隙
+  • 5.6 商城 5.6.1 替代角色
+  • 5.6.1 替代角色
+  • 6 DLC 6.1 章节 DLC
+  • 6.1 章节 DLC
+  • 7 杂项
+  • 8 提示
+  • 9 相册
+
+────────────────────────────────────────
+【概述 [ ]】
+────────────────────────────────────────
+妖巫 一个被诅咒的杀手，可以设置鬼灵陷阱，当陷阱被触发时传送至陷阱处。
+她的专属技能 厄咒：第三封印 、 厄咒：毀滅 和 厄咒：吞噬希望 在厄咒图腾还未被清除的情况下会对逃生者施加巨大的负面效果。
+难度: 非常困难 （这些杀手需要大量的练习和理解，没有经验的玩家在使用它们时可能会发现成功的机会很小）
+
+────────────────────────────────────────
+【背景故事 [ ]】
+────────────────────────────────────────
+丽莎·谢伍德出生在一个宁静的小镇。当地的村民们都十分友善，小镇里出现争执时老一辈的村民总会出面化解，并保持了旧传统风俗的延续。丽莎很喜欢长辈们教他画的象征安宁和好运的符号。某天晚上丽莎穿过树林回家时，一场可怕的风暴毫无征兆的席卷而来。在潮湿又黑暗的树林中，她迷失了方向并撞到了头。她滑到在地上，意识逐渐模糊时看到几个黑影在树丛间迅速靠近。几张诡异的面孔很快出现在了丽莎的眼前。
+他们把丽莎绑在一个潮湿地窖的墙壁上。黑暗中，她发现这儿还有其他人，身上裸露着的伤口任凭蝇虫叮咬。食人族用生锈的刀片在他们身上雕刻咬痕，不久后他们就死了。但丽莎坚强的活了下来，饥饿的身体已经残缺不堪。手铐已经很难铐住她消瘦的手腕。她奋力挣扎着，金属撕裂了她的皮肤和肌肉，丽莎重获自由了。她的肉体渗出黄色粘稠的脓液，她的骨头裸露在腐烂的伤口上。她步履蹒跚，发了疯的想家，想镇上的长辈们；她一路跟随着长辈们教会她的符号。一种强烈的饥饿感搅动着她的心智，激发了她对鲜血的渴求。丽莎选择了复仇。
+警方的严密搜查终于让他们找到了在沼泽里的老房子。这里的居民已经被肢解食用。地板上涂抹着用血迹画出的象征安宁与好运的符号。丽莎的尸体从未被找到。
+
+────────────────────────────────────────
+【装备配置 [ ]】
+────────────────────────────────────────
+
+▶ 妖巫的技能 [ ]
+妖巫 有 3 个专属的 技能 ：
+一個可以阻礙 氣場 解讀能力的厄咒。在厄咒圖騰激活時用普通攻擊擊中逃生者會引起障目狀態效果。此效果在命中最後 2 / 3 / 4 逃生者逃生者時生效。
+只要相關的 厄咒圖騰 存在，厄咒效果就會持續存在。
+“她已經碰過你了，你身上有女巫的印記！”
+會影響所有逃生者修理 發電機 進度的厄咒。所有發電機均會受厄咒：毀滅影響。當發電機未被逃生者修理時，其修理進度將會立刻回退，且回退速度為正常速度的 100 / 150 / 200 %。
+只要 厄咒圖騰 未被摧毀，厄咒效果就會持續。
+“厄咒降於你身，那是你的毀滅。”
+厄咒的力量根植於希望。逃生者的癡心妄想引發了你的飢餓感。當逃生者從至少 24 米 外的吊鉤中被救出時， 吞噬希望 會收到一個代幣。
+  • 2個代幣 : 勾住逃生者 10秒 後，獲得 3 / 4 / 5 % 急速狀態 效果持續 10秒 。
+  • 3個代幣 : 逃生者遭受 暴露狀態 效果。
+  • 5個代幣 : 賦予你親手殺死逃生者的能力。
+只要相關的 厄咒圖騰 存在，厄咒效果就會持續存在。
+“如果你什麼都不做，那麼你手上就沾有他們的鮮血。如果你拯救他們，她的飢餓感就會增長。”
+
+▶ 技能转生 [ ]
+转生 妖巫 会自动将她的可分享技能 等级 I 添加到所有杀手的技能库中，並解锁其他杀手可在 血网 升级的能力。
+再转生两次 妖巫 将会自动把 等级 II 和 等级 III 添加到所有杀手的技能库里。
+
+▶ 武器：灰烬利爪 [ ]
+灰烬利爪 是 妖巫 的主要武器。 长得变形的恐怖利爪，可穿透血肉。
+  • 不同于大部分的杀手擦拭武器上血迹的方式，她会直接让血滴进嘴里。
+
+▶ 力量：鬼灵陷阱 [ ]
+妖巫力量之源，阴狞的利爪是其恐怖力量的导体。妖巫可以随心所欲地将泥土捏成她想要的形状。在祭祀般的仪式上对之勾画，便可将腐烂之物和泥土创造出和她一模一样的傀儡。这一傀儡可供其驱策使用。
+  • 赋予创造并维持10个鬼灵陷阱的能力。
+  • 赋予其立即传送至40米范围内已触发的鬼灵的能力。
+
+▶ 力量細節 [ ]
+  • 当逃生者靠近鬼灵陷阱时，鬼灵陷阱会被触发。 触发的鬼灵陷阱会跳出一个 污泥鬼灵 。 触发的鬼灵陷阱会发出妖巫的尖叫，同时逃生者会发出恐惧的声音且視角會被拉向 污泥鬼灵 。 蹲下的逃生者不会触发鬼灵陷阱。
+  • 触发的鬼灵陷阱会跳出一个 污泥鬼灵 。
+  • 触发的鬼灵陷阱会发出妖巫的尖叫，同时逃生者会发出恐惧的声音且視角會被拉向 污泥鬼灵 。
+  • 蹲下的逃生者不会触发鬼灵陷阱。
+  • 用手电筒照射鬼灵陷阱可以使其失效。
+
+▶ 鬼灵陷阱附加品 [ ]
+  • 小幅减少 鬼灵陷阱的设置时间。
+  • 小幅增加 陷入鬼灵陷阱的持续时间。
+  • 小幅增加 妖巫可传送至其所设陷阱的距离。
+  • 小幅增加 鬼灵陷阱的触发范围。
+  • 当逃生者陷入鬼灵陷阱时，显现其气场 3秒 。
+  • 中幅增加 陷入鬼灵陷阱的持续时间。
+  • 小幅减少 妖巫可传送至其所设陷阱的距离。
+  • 中幅增加 妖巫可传送至其所设陷阱的距离。
+  • 小幅增加 鬼灵陷阱的设置时间。
+  • 中幅减少 鬼灵陷阱的设置时间。
+  • 中幅增加 鬼灵陷阱的触发范围。
+  • 当逃生者陷入鬼灵陷阱时，显现其气场 4秒 。
+  • 中幅减少 鬼灵陷阱的触发范围。
+  • 大幅减少 鬼灵陷阱的设置时间。
+  • 大幅增加 妖巫可传送至其所设陷阱的距离。
+  • 大幅增加 陷入鬼灵陷阱的持续时间。
+  • 中幅减少 妖巫可传送至其所设陷阱的距离。
+  • 大幅增加 鬼灵陷阱的触发范围。
+  • 小幅减少 陷入鬼灵陷阱的持续时间。
+  • 污泥鬼灵将拥有物理碰撞体积。
+  • 移除妖巫传送至陷阱的能力。
+  • 赋予300%血点奖励来自 阴险 得分项。
+  • 胜过所有其它附加品。
+“……”——屠夫
+  • 陷入鬼灵陷阱的逃生者将不会获得任何陷阱触发提示。
+  • 陷阱不会生成一个妖巫鬼灵。
+  • 当逃生者触发一个鬼灵陷阱时，将妖巫的心跳幅度减至 0米 。
+  • 将污泥鬼灵的心跳辐射半径增加 16米 。
+“把那女孩的肉再给我割点下来。” ——老奶奶
+  • 陷入鬼灵陷阱的逃生者变聋 6秒 。
+  • 大幅增加 陷入鬼灵陷阱的持续时间。
+  • 鬼灵陷阱在有效陷阱范围内拖慢逃生者的行进速度。
+  • 移除妖巫传送至陷阱的能力。
+  • 妖巫将可以传送至关卡中的任何一个鬼灵陷阱。
+  • 鬼灵陷阱传送再次使用的冷却时间为 15秒 。
+
+────────────────────────────────────────
+【成就 [ ]】
+────────────────────────────────────────
+主要内容： 成就
+与妖巫相关的成就有 3 个:
+
+────────────────────────────────────────
+【自定义外观选项 [ ]】
+────────────────────────────────────────
+玩家们可以从套装中挑选部件来自定他们的角色。血衣会在妖巫每次转生达到 4、5、6 转后获得 1 个，共 3 个。
+妖巫的服装包含以下:
+
+▶ 预设 [ ]
+
+▶ 转生 [ ]
+
+▶ 技能护符 [ ]
+
+▶ 特殊 [ ]
+
+▶ 活动 [ ]
+
+▶ 裂隙 [ ]
+
+▶ 商城 [ ]
+
+▶ 替代角色 [ ]
+妖巫 有 1 个替代角色可从商城购买：
+  • 桦木女巫
+
+────────────────────────────────────────
+【DLC [ ]】
+────────────────────────────────────────
+主要文章： DLC
+妖巫目前是 1 个 DLC 的一部份內容：
+
+▶ 章节 DLC [ ]
+  • 章节 3：秽土幻境
+
+────────────────────────────────────────
+【杂项 [ ]】
+────────────────────────────────────────
+  • The Hag is the first Killer whose Memento Mori animation takes place in third person rather than from her own perspective.
+  • The Hag is the first Killer that doesn't attack with an actual weapon, instead using her massive claw.
+  • The Hag's profile is smaller than the other Killers, making it much harder for survivors to spot her, but also making it harder for her to see survivors past objects.
+  • The Hag's movement speed is the second slowest for Killers (110% of Survivor running speed), only a little faster than the Nurse. This is by now shared by The Huntress and The Doctor (Treatment mode).
+  • This is by now shared by The Huntress and The Doctor (Treatment mode).
+  • The Hag is the first Killer whose perks are directly associated with a destructible item on the map, Totems . Cleansing these totems will effectively disable her perks.
+  • The Hag is the second Killer who is able to place traps, but unlike the Trapper , she doesn't need to collect them from the map and instead can have up to 10 traps placed at any one time.
+  • The Hag is also the second Killer who can teleport, but unlike the Nurse , survivors have to come within range of her traps and she needs to be close enough to a triggered trap before it expires in order to teleport.
+  • Unlike all other Killers, the Hag doesn't step through windows, but rather jumps through them.
+  • The Hag seems to be heavily based on the Wendigo , an Algonquian myth that says those who commit cannibalism will become possessed by spirits, deformed and eventually turn insane. This is suggested by The Hag's appearance, Memento Mori, backstory, and a few Hag-related items in the game which talk about cannibalism.
+  • The Hag is the shortest Killer
+  • The Hag and the Nurse are the only two Killers to not break Pallets /damage Generators with their foot, but with their hand instead.
+  • The Hag is one of Template:NonGlowyKiller Killers without glowing eyes, the others being The Trapper , The Nurse , The Shape , The Huntress , The Cannibal and The Nightmare .
+  • The Hag does not have a standard 32 meter Terror Radius size, instead having one of only 28 meters.
+  • Due to technical limitations, the Phantasms , like the Doctor Illusions spawned by the Doctor , always wear the default customization.
+  • The Hag was leaked a couple of weeks prior to her release due to the new Daily Rituals already having been assigned to some players.
+  • Since The Hag's "weapon" is her right hand, it is attached to her model, unlike the other killers, whose weapons are entirely separate. Due to that fact, the main menu intro, instead of showing her right hand, shows her less deformed left hand.
+  • Due to that fact, the main menu intro, instead of showing her right hand, shows her less deformed left hand.
+
+────────────────────────────────────────
+【提示 [ ]】
+────────────────────────────────────────
+  • The Hag's perks are tied to only one totem each. Totems with a Hag perk tied to them have a lit candle, and they can also be seen like a generator.
+  • The Hag's profile is low to the ground, which you can use to your advantage if you are in areas with tall obstacles that Survivors can't see past.
+  • The Hag's traps can be destroyed by the use of a Flashlight.
+  • The Hag's traps will not trigger if Survivors сrouch. Traps placed using the Scarred Hand will still have collision.
+  • Traps placed using the Scarred Hand will still have collision.
+  • Guard objectives by placing traps around generators, totems, gates, etc.
+  • You can also use the Hag's traps more aggressively, by placing traps near pallets and windows near objectives, so if you do chase someone, you have the advantage of travelling through obstacles instantly.
+  • Like the Trapper , the Hag's traps can be seen if they are out on the open, especially under bright light or on a clean surface. It is recommended that you place traps in grass or behind line of sight.
+  • You can play mind games with Survivors: A Survivor may run from a triggered trap, but instead of teleporting to it, you can attack the Survivor normally as they run from the Phantasm.
+  • Traps will create a false Terror Radius when triggered, even without The Granma's Heart Add-on. You can use this to approach the area of a triggered trap without Survivors knowing you are doing so. The Granma's Heart Add-on will fully mask your Terror Radius, however, making this much easier to do.
+  • The Granma's Heart Add-on will fully mask your Terror Radius, however, making this much easier to do.
+
+────────────────────────────────────────
+【相册 [ ]】
+────────────────────────────────────────
+更多： 妖巫相关图库

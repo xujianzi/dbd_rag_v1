@@ -1,0 +1,267 @@
+【页面标题】好孩子
+==================================================
+好孩子 （简体名称；繁体名称为 好孩子娃娃 ），本名 查尔斯·李·雷 ，是 黎明杀机 中的 37 位 杀手 之一。
+他是发行于 2023 年 11 月 29 日的 DLC 章节 30： 恰吉 中所推出的一名杀手。
+他源自 1990 年的超自然砍杀电影《鬼娃回魂 2》，这是《鬼娃回魂》系列的第二部。
+
+────────────────────────────────────────
+【目录】
+────────────────────────────────────────
+  • 1 概述
+  • 2 背景故事
+  • 3 装备配置 3.1 好孩子的技能 3.1.1 转生 3.2 武器：厨师刀 3.3 力量：游戏时间结束 3.3.1 力量的细节 3.4 游戏时间结束的附加品
+  • 3.1 好孩子的技能 3.1.1 转生
+  • 3.1.1 转生
+  • 3.2 武器：厨师刀
+  • 3.3 力量：游戏时间结束 3.3.1 力量的细节
+  • 3.3.1 力量的细节
+  • 3.4 游戏时间结束的附加品
+  • 4 成就
+  • 5 自定义外观选项 5.1 预设 5.2 转生 5.2.1 技能护符 5.3 商城 5.3.1 替代角色
+  • 5.1 预设
+  • 5.2 转生 5.2.1 技能护符
+  • 5.2.1 技能护符
+  • 5.3 商城 5.3.1 替代角色
+  • 5.3.1 替代角色
+  • 6 DLC 6.1 可购买的 DLC
+  • 6.1 可购买的 DLC
+  • 7 更新日志 7.1 Patch 7.4.1 7.2 Patch 8.0.0 7.3 Patch 8.1.0
+  • 7.1 Patch 7.4.1
+  • 7.2 Patch 8.0.0
+  • 7.3 Patch 8.1.0
+  • 8 冷知识 8.1 Lore 8.2 Mori 8.3 Voice Actors 8.4 Voice Lines 8.4.1 Voice Line References
+  • 8.1 Lore
+  • 8.2 Mori
+  • 8.3 Voice Actors
+  • 8.4 Voice Lines 8.4.1 Voice Line References
+  • 8.4.1 Voice Line References
+  • 9 图库 9.1 游戏内图片 9.2 Promotional art
+  • 9.1 游戏内图片
+  • 9.2 Promotional art
+
+────────────────────────────────────────
+【概述 [ ]】
+────────────────────────────────────────
+好孩子是一个难以捉摸的杀手，他利用他的虚幻足迹和 大卸八块 来迷惑逃生者。
+他的专属技能包括 厄咒：以牙还牙 、 友谊地久天长 和 配套电池 ，能够致盲那些致盲他的逃生者、无情的猎捕血祭品，在修理完成发电机周围更快的移动。
+难度: 适中 （这些杀手要求玩家熟悉角色的基础知识，即使他们与简单的杀手有共同的机制）
+
+────────────────────────────────────────
+【背景故事 [ ]】
+────────────────────────────────────────
+臭名昭著的湖岸杀手查尔斯·李·雷在一次凶残的暴行之后被追杀，身中枪伤走投无路之时，他念出咒语将自己的灵魂附到旁边的一个名叫恰吉的好孩子玩偶身上，从而成功逃脱追捕。
+恰吉不想当一辈子玩偶，他知道只有唯一一个方法可以实现他的愿望：夺走安迪·巴克利的身体，这是第一个知道他秘密的人。 第一次尝试失败后，恰吉等了两年，才再次找到了安迪。
+就他们两个人的时候，恰吉带他来到了好孩子工厂，准备偷走安迪的身体。 但安迪的姐姐凯尔感觉不太对劲，所以跟着安迪来到了工厂。
+在工厂里，恰吉将安迪按倒在地，并说出古老的咒语准备占据他的身体。 但一切并没有按计划进行，凯尔急中生智，手忙脚乱的把一堆玩具盒子推倒，压在恰吉身上。
+恰吉推开盒子，绝望的尖叫起来。 他回过神来，看向灯火通明的过道，发现安迪跑进了一团迷雾之中。 一开始他以为是幻觉，后来发现这迷雾是真实的，并且是来帮助他的。 他的咒语并没取得预期的效果，而是召唤出了别的东西，一些意料之外，令他难以理解的东西。
+为了不失去这唯一一次可以获得真身的机会，他尖叫着冲进迷雾，追逐安迪。
+
+────────────────────────────────────────
+【装备配置 [ ]】
+────────────────────────────────────────
+
+▶ 好孩子的技能 [ ]
+好孩子 有 3 个专属的 技能 ：
+每当你被逃生者击晕或致盲 4 / 3 / 2 次时，如果没有与厄咒：以牙还牙相关联的厄咒图腾存在，一个晦暗图腾会变为厄咒 图腾 。 击晕或致盲你的逃生者会被致盲 1.5 秒。被搬运的逃生者不会受此影响。
+只要相关的厄咒图腾存在，厄咒效果就会持续。
+“从现在开始，不会再有好孩子。”——恰吉
+你将一名逃生者视为 血祭品 。 当你将非血祭品逃生者挂上钩子时，
+  • 你的血祭品逃生者将受到 危险 状态影响，持续 20 秒，
+  • 其 气场 会对你可见，持续 6 / 8 / 10 秒。
+当你将血祭品逃生者挂上钩子时，
+  • 随机一名非血祭品逃生者会尖叫、暴露位置
+  • 并成为新的血祭品。
+杀手一次只能将一名逃生者视为血祭品。 危险状态会使逃生者受到普通攻击时直接陷入濒死状态。
+“我为刀俎，人为鱼肉，这次绝不会让你坏了我的好事！”——恰吉
+在修理完成 发电机 12 米范围内，你将获得 5% 急速 状态。 离开此区域后，移动速度加成还可以持续 1 / 3 / 5 秒。
+急速状态提高杀手移动速度。
+“惊喜！想我没，安迪？”—— 恰吉
+
+▶ 转生 [ ]
+转生 好孩子 会自动将他的可分享技能 等级 I 添加到所有杀手的技能库中，並解锁其他杀手可在 血网 升级的能力。
+再转生两次 好孩子 将会自动把 等级 II 和 等级 III 添加到所有杀手的技能库里。
+
+▶ 武器：厨师刀 [ ]
+厨师刀 是 好孩子 的主要武器。 实用又方便的武器，每个厨房里都有。
+
+▶ 力量：游戏时间结束 [ ]
+更多关于 游戏时间结束 的细节，请参考 主条目
+特殊能力：偷袭模式 只要冷却时间结束，恰吉可以随时进入 偷袭模式 。进入 偷袭模式 后，恰吉获得 無法偵測 状态，会在全地图生成足迹，用来自四面八方的声音和足迹迷惑逃生者。
+特殊能力：大卸八块 偷袭模式 中，恰吉可以使用 大卸八块 能力，冲向毫无防备的逃生者，然后助跑跳起，进行 大卸八块 攻击。此外，恰吉在使用 大卸八块 时，可以进行连贯穿越。
+特殊能力：穿越 偷袭模式 下，恰吉可以跳过 窗户 或钻过 木板 ，靠近毫无戒备的猎物。
+特殊攻击 / 能力 / 状态 / 互动 / 敌人：
+SPECIAL ABILITY: HIDEY-HO MODE Press the Secondary Power button to enter Hidey-Ho Mode for 14 seconds:
+  • Grants the Undetectable Status Effect.
+  • Creates Illusionary Footfalls.
+Press it again to exit the mode prematurely.
+Hidey-Ho Mode has a cool-down of 10 seconds.
+SPECIAL ABILITY: ILLUSIONARY FOOTFALLS Illusionary Footfalls generate within 16 metres of any Survivor and aim to disorient them with sounds and footsteps coming from different directions, hiding the true whereabouts of The Good Guy.
+SPECIAL LOCOMOTION: SLICE & DICE While in Hidey-Ho Mode, press the Power button to launch a Slice & Dice Attack:
+  • Increases his Movement speed by +50 % for 1.2 seconds.
+  • Increases his Lunge duration to 0.6 seconds.
+SPECIAL INTERACTION: SCAMPER During a Slice & Dice Attack, collide with a dropped Pallet or a Window to perform a Scamper under/over it, which takes 1.3 seconds to complete.
+“我是历史上最恶名昭著的杀人魔之一。我可不会放弃这个头衔。我就是杀手娃娃恰吉！我爱这个身份！”——恰吉
+
+▶ 力量的细节 [ ]
+Movement Speeds:
+Main Article
+  • Walking (both Modes): 4.4 m/s
+  • Slice & Dice Attack Speed multiplier: 脚本错误：函数“clro”不存在。
+Footsteps:
+  • Spawn interval: 脚本错误：函数“clror”不存在。
+  • Lifetime: 脚本错误：函数“clro”不存在。 This refers to the time how long an individual footstep remains visible for.
+  • This refers to the time how long an individual footstep remains visible for.
+  • Maximum Visibility range: 脚本错误：函数“clro”不存在。
+Illusory Footfalls:
+  • Distraction Lifetime: 脚本错误：函数“clror”不存在。
+  • Maximum simultaneous distractions per Survivor: 脚本错误：函数“clro”不存在。
+  • Maximum idle timer: 脚本错误：函数“clro”不存在。
+  • Chance to randomly turn back on path (mind-game): 脚本错误：函数“clro”不存在。
+  • Chance to randomly change direction: 脚本错误：函数“clro”不存在。
+  • Chance to randomly stop for the maximum idle timer: 脚本错误：函数“clro”不存在。
+Hidey-Ho Mode:
+  • Duration: 脚本错误：函数“clror”不存在。
+  • Cool-down: 脚本错误：函数“clro”不存在。
+  • Transition time between modes: 脚本错误：函数“clro”不存在。
+  • Duration penalty per Attack attempt: 脚本错误：函数“clro”不存在。 This only applies while in Hidey-Ho Mode .
+  • This only applies while in Hidey-Ho Mode .
+  • Warning threshold: 脚本错误：函数“clro”不存在。 before exiting the Mode
+Camera:
+  • Spring Arm length: 脚本错误：函数“clror”不存在。
+  • Spring Arm length in Hidey-Ho Mode : 脚本错误：函数“clro”不存在。
+  • Height: 脚本错误：函数“clro”不存在。
+  • Height in Hidey-Ho Mode : 脚本错误：函数“clro”不存在。
+Slice & Dice + Scamper:
+  • Scamper Charge-up duration: 脚本错误：函数“clror”不存在。
+  • Scamper Crawl duration: 脚本错误：函数“clro”不存在。
+  • Scamper Acceleration multiplier: 脚本错误：函数“clro”不存在。
+  • S&D Acceleration multiplier: 脚本错误：函数“clro”不存在。
+  • S&D duration: 脚本错误：函数“clro”不存在。 S&D Attack phase duration: 脚本错误：函数“clro”不存在。
+  • S&D Attack phase duration: 脚本错误：函数“clro”不存在。
+  • S&D Cool-down duration (successful hit): 脚本错误：函数“clro”不存在。
+  • S&D Cool-down duration (missed/obstructed hit): 脚本错误：函数“clro”不存在。
+  • S&D Turn Rate limit: 脚本错误：函数“clro”不存在。 to the left or to the right.
+
+▶ 游戏时间结束的附加品 [ ]
+  • 偷袭模式 下，显示 20 米范围内，所有 窗户 和被放倒的 木板 气场 。
+  • 大卸八块 攻击冷却时间缩短 7% 。
+  • 偷袭模式 冷却期间， 恐惧范围 减少 8 米。
+  • 偷袭模式 期间， 血泊 会更加明显。
+  • 大卸八块 攻击落空后 偷袭模式 冷却时间缩短 8% 。
+  • 大卸八块 攻击落空后冷却时间缩短 5% 。
+  • 普通攻击导致的 偷袭模式 时间损失减少 20% 。
+  • 使用 大卸八块 攻击命中逃生者后 偷袭模式 的冷却时间缩短 10% 。
+  • 大卸八块 持续时间延长 8% 。
+  • 出口大门 通电后， 大卸八块 持续时间延长 70% 。
+  • 使用 大卸八块 时， 12 米范围内逃生者 气场 对你可见，持续 5 秒。
+  • 完成一次穿越后移动速度增加 2% ，持续 5 秒。
+  • 恐惧范围 减少 6 米，但 大卸八块 充能时间延长 50% 。
+  • 穿越会显示 12 米范围内逃生者 气场 3 秒。
+  • 好孩子 可以看到逃生者周围的虚幻足迹。
+  • 手动退出 偷袭模式 后， 恰吉 無法偵測 状态继续维持 3 秒。
+无法侦测状态会隐藏杀手的气场、恐惧范围与红光。
+  • 逃生者走过虚幻足迹后，会受到 疲劳 状态影响，持续 15 秒。
+疲劳状态会使逃生者无法激活其它会引起疲劳的技能。
+  • 大卸八块 攻击会施加 出血 和 重伤 状态，持续 80 秒。
+出血状态会使治疗进度在中断治疗后回退，并使受伤逃生者留下的血迹增加。该效果会持续一段时间，或直至被完全治疗。 重伤状态会使治疗所需时间增加25%，该效果会持续一段时间，或直至被完全治疗。
+  • 在 木板 之下完成穿越会立即摧毁该木板。
+“经典永不过时。”——恰吉
+  • 偷袭模式 持续时间延长 50% 。普通攻击会立即结束 偷袭模式 。
+“如果不尽快摆脱这副躯壳，我就完蛋了。“——恰吉
+
+────────────────────────────────────────
+【成就 [ ]】
+────────────────────────────────────────
+主要内容： 成就
+与好孩子相关的成就有 2 个:
+
+────────────────────────────────────────
+【自定义外观选项 [ ]】
+────────────────────────────────────────
+玩家们可以从套装中挑选部件来自定他们的角色。血衣会在每次转生达到 4、5、6 转后获得 1 个，共 3 个。
+好孩子的服装包含以下:
+
+▶ 预设 [ ]
+
+▶ 转生 [ ]
+
+▶ 技能护符 [ ]
+
+▶ 商城 [ ]
+
+▶ 替代角色 [ ]
+好孩子 有 1 个替代角色可从商城购买：
+  • 好孩子新娘
+
+────────────────────────────────────────
+【DLC [ ]】
+────────────────────────────────────────
+主要文章： DLC
+好孩子目前是 1 个 DLC 的一部份內容
+
+▶ 可购买的 DLC [ ]
+  • 章节 30： 恰吉
+
+────────────────────────────────────────
+【更新日志 [ ]】
+────────────────────────────────────────
+
+▶ Patch 7.4.1 [ ]
+  • 体验质量 ：added a short buffer after entering Hidey-Ho Mode before it can be cancelled again to prevent accidental double-tapping cancelling it prematurely.
+
+▶ Patch 8.0.0 [ ]
+  • 增强 ： reduced the Cool-down of Hidey-Ho Mode from 脚本错误：函数“clror”不存在。 to 脚本错误：函数“clro”不存在。 .
+  • 增强 ： reduced the time it takes to Scamper from 脚本错误：函数“clro”不存在。 to 脚本错误：函数“clro”不存在。 .
+  • 削弱 ： Scamper can now only be performed during a Slice & Dice Attack .
+
+▶ Patch 8.1.0 [ ]
+  • 增强 ： reduced the Cool-down of Hidey-Ho Mode from 脚本错误：函数“clror”不存在。 to 脚本错误：函数“clro”不存在。 .
+  • 削弱 ： the Cool-down of Hidey-Ho Mode now starts at the end of a Slice & Dice Attack .
+
+────────────────────────────────────────
+【冷知识 [ ]】
+────────────────────────────────────────
+  • Chucky is the first Killer to have a fixed third person camera, due to being so short. However, due to the way the camera is positioned and how it turns with Chucky , it feels no different to playing the other short Killers.
+  • However, due to the way the camera is positioned and how it turns with Chucky , it feels no different to playing the other short Killers.
+  • Chucky is carried by the ghostly apparition of Charles Lee Ray in the Lobby. It is also Charles who carries around dying Survivors, during which he will also carry Chucky on his other arm. During the carrying animation, if The Killer decides to move their camera, both Charles' and Chucky's heads will move along.
+  • It is also Charles who carries around dying Survivors, during which he will also carry Chucky on his other arm. During the carrying animation, if The Killer decides to move their camera, both Charles' and Chucky's heads will move along.
+  • During the carrying animation, if The Killer decides to move their camera, both Charles' and Chucky's heads will move along.
+  • Chucky occasionally flicks the bird during the Tally Screen .
+  • He is the second Killer, after The Legion , to receive an Ugly Sweater cosmetic.
+
+▶ Lore [ ]
+  • Chucky was taken by The Entity during the events of Child's Play 2 .
+  • Charles appears to be wearing the same pinstriped suit he died in shortly after transferring his soul into the Good Guy Doll in the opening scene of Child's Play .
+
+▶ Mori [ ]
+  • Chucky's Mori references three scenes from the first two Child's Play movies: The hammer references how he killed Andy's aunt, throwing a hammer at her, which caused her to stumble backwards and falling out of a window. The baseball bat references how he attacked the injured Detective towards the end of the first movie. The yardstick references how he killed Andy's school teacher in the second movie.
+  • The hammer references how he killed Andy's aunt, throwing a hammer at her, which caused her to stumble backwards and falling out of a window.
+  • The baseball bat references how he attacked the injured Detective towards the end of the first movie.
+  • The yardstick references how he killed Andy's school teacher in the second movie.
+
+▶ Voice Actors [ ]
+  • Chucky is voiced by Brad Dourif . Dourif is the original actor who portrayed Charles Lee Ray and voiced the Chucky doll in the Child's Play movies.
+  • When playing as Tiffany , she has her own voice lines and is voiced by Jennifer Tilly . Tilly is the original actress who portrayed Tiffany Valentine and voiced the Tiffany doll in the later Child's Play movies.
+
+▶ Voice Lines [ ]
+  • Chucky was the fifth Killer to actively speak during Trials.
+  • Chucky is aware of and recognises both package.lua第80行Lua错误：module 'Module:Datatable/Icons' not found and package.lua第80行Lua错误：module 'Module:Datatable/Icons' not found , and will have unique voice lines for when either Character is present in the Lobby. Voice Line Menu C5 05 , which is one of those that plays when those Characters are present, makes a size joke.
+  • Voice Line Menu C5 05 , which is one of those that plays when those Characters are present, makes a size joke.
+
+▶ Voice Line References [ ]
+  • Voice Line Menu C1 08 is a reference to one of the few pre-programmed sentences the Good Guy dolls can say. After possessing the doll, Charles Lee Ray changes the doll's name to his own nickname, but otherwise adopts the phrase verbatim and in the same voice in order to hide his true identity from the adults around Andy .
+  • After possessing the doll, Charles Lee Ray changes the doll's name to his own nickname, but otherwise adopts the phrase verbatim and in the same voice in order to hide his true identity from the adults around Andy .
+
+────────────────────────────────────────
+【图库 [ ]】
+────────────────────────────────────────
+
+▶ 游戏内图片 [ ]
+  • 好孩子
+  • 好孩子（人形肖像渲染图）
+  • 好孩子（背景画像）
+
+▶ Promotional art [ ]
+  • 好孩子娃娃造型
+  • 起死回生的恰吉
+  • 《鬼娃新娘》的好孩子新娘娃娃造型

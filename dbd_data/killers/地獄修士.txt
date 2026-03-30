@@ -1,0 +1,282 @@
+【页面标题】地獄修士
+==================================================
+地獄修士 ，本名 艾略特・斯賓塞 ，又称 钉子头 ，是 黎明杀机 中的 37 位 杀手 之一。
+他是发行于 2021年 9月 7日的 DLC 章节 21：猛鬼追魂™ 中所推出的一名杀手。
+他来源于 1987年的恐怖电影系列《猛鬼追魂》。
+
+────────────────────────────────────────
+【目录】
+────────────────────────────────────────
+  • 1 概述
+  • 2 背景故事
+  • 3 装备配置 3.1 地獄修士的技能 3.1.1 技能转生 3.2 武器：钩子 & 锁链 3.3 力量：痛苦召唤 3.3.1 能力音效 3.3.2 力量音效 3.3.3 力量的细节 3.4 痛苦召唤的附加品
+  • 3.1 地獄修士的技能 3.1.1 技能转生
+  • 3.1.1 技能转生
+  • 3.2 武器：钩子 & 锁链
+  • 3.3 力量：痛苦召唤 3.3.1 能力音效 3.3.2 力量音效 3.3.3 力量的细节
+  • 3.3.1 能力音效
+  • 3.3.2 力量音效
+  • 3.3.3 力量的细节
+  • 3.4 痛苦召唤的附加品
+  • 4 成就
+  • 5 自定义外观选项 5.1 预设 5.2 转生 5.2.1 技能护符 5.3 商城 5.3.1 替代角色
+  • 5.1 预设
+  • 5.2 转生 5.2.1 技能护符
+  • 5.2.1 技能护符
+  • 5.3 商城 5.3.1 替代角色
+  • 5.3.1 替代角色
+  • 6 DLC 6.1 章节 DLC
+  • 6.1 章节 DLC
+  • 7 細項 7.1 語音細項 7.1.1 舊語音 7.1.2 Current Voice-Lines
+  • 7.1 語音細項 7.1.1 舊語音 7.1.2 Current Voice-Lines
+  • 7.1.1 舊語音
+  • 7.1.2 Current Voice-Lines
+  • 8 畫廊
+
+────────────────────────────────────────
+【概述 [ ]】
+────────────────────────────────────────
+地獄修士 是一名擅长召唤的杀手，可召唤魔鬼锁链并使用哀痛之盒同时折磨所有逃生者。
+他的专属技能包括 死锁 、 厄咒：玩物 与 天灾钩子：痛苦礼物 ，能使他减缓发电机修理进度，同时继续折磨那些经历过他的甜蜜苦难的逃生者。
+难度: 非常困难 （这些杀手需要大量的练习和理解，没有经验的玩家在使用它们时可能会发现成功的机会很小）
+
+────────────────────────────────────────
+【背景故事 [ ]】
+────────────────────────────────────────
+对有些人而言是恶魔，对另一些人而言则是天使。钉子头是更广阔的体验区域的探索者，沉浸在快乐和痛苦的无限快感中。但被称为 “哀痛之盒” 的迷匣——通往另一个空间的钥匙——在恶灵的世界被发现时，它落入好奇者手中只是时间问题。一旦被打开后，他便会降临。随之而来的就是溢满整个世界的甜蜜苦难。
+
+────────────────────────────────────────
+【装备配置 [ ]】
+────────────────────────────────────────
+
+▶ 地獄修士的技能 [ ]
+地獄修士 有 3 个专属的 技能 ：
+技能的细节：请用 图标 ， 第一层 / 第二层 / 第三层 来讲解。
+详细说明
+“引文/引言”—发言人
+技能的细节：请用 图标 ， 第一层 / 第二层 / 第三层 来讲解。
+详细说明
+“引文/引言”——发言人
+技能的细节：请用 图标 ， 第一层 / 第二层 / 第三层 来讲解。
+详细说明
+“引文/引言”——发言人
+
+▶ 技能转生 [ ]
+转生 地獄修士 会自动将他的可分享技能 等级 I 添加到所有杀手的技能库中，並解锁其他杀手可在 血网 升级的能力。
+再转生两次 地獄修士 将会自动把 等级 II 和 等级 III 添加到所有杀手的技能库里。
+
+▶ 武器：钩子 & 锁链 [ ]
+钩子 & 锁链 是 地獄修士 的主要武器。 他带着激动挥舞的残忍钩子和锁链。
+
+▶ 力量：痛苦召唤 [ ]
+更多关于 痛苦召唤 的细节，请参考 主条目
+
+▶ 能力音效 [ ]
+
+▶ 力量音效 [ ]
+
+▶ 力量的细节 [ ]
+移动速度：
+主要文章
+  • Chain Strike: 3.68 m/s
+  • Uncontrolled Projectile: 10 m/s
+  • Controlled Projectile (initially): 10 m/s
+  • Controlled Projectile (intermittently; after 0.4 seconds): 15 m/s
+  • Controlled Projectile (intermittently, after 0.7 seconds): 37.5 m/s
+  • Controlled Projectile (eventually, after 4 seconds): 40 m/s
+Gateway:
+The Gateway works the same as The Nurse's Blink indicator when using Plaid Flannel
+  • Minimum Placement distance: 1.5 metres
+  • Maximum Placement distance: 16 metres
+  • Placement speed: 8 m/s This refers to the speed at which the Gateway is moving away from The Cenobite during the Placement phase.
+  • This refers to the speed at which the Gateway is moving away from The Cenobite during the Placement phase.
+  • Placement Cancellation cool-down time: 1.5 seconds
+Gateway Possession:
+  • Camera Pan time: 0.5 seconds
+  • Field of View Change time: 0.75 seconds
+  • Possession Cancellation cool-down time: 3 seconds
+  • Killer Repossession Fade-in time: 0.25 seconds
+  • Maximum Possession duration: 6 seconds After this time elapses, control will revert back to The Cenobite .
+  • After this time elapses, control will revert back to The Cenobite .
+Gateway Pitch Angles:
+  • Maximum/Minimum Pitch Angle: ±45 ° This refers to how high/low The Cenobite can look while possessing the Gateway from an imagined horizon.
+  • This refers to how high/low The Cenobite can look while possessing the Gateway from an imagined horizon.
+Lament Configuration (Chain Hunt):
+  • Chain Hunt Charge time: 90 seconds After spawning the Lament Configuration .
+  • After spawning the Lament Configuration .
+  • Minimum Chain Hunt Attack delay: 9 seconds
+  • Maximum Chain Hunt Attack delay: 12 seconds
+  • Chain Targeting Cool-down: 4 seconds This applies to the Survivor holding the Lament Configuration
+  • This applies to the Survivor holding the Lament Configuration
+  • Number of Chains targeting Survivors after Cenobite pick-up: 3 Chains
+  • Loud Noise Notification duration: 3 seconds
+  • Escape Grasp charge time: 2 seconds
+Lament Configuration (Respawn Times):
+  • Picked-up by The Cenobite : 10 seconds
+  • Solved by a Survivor: 45 seconds
+  • Removed from a Survivor's grasp: 45 seconds
+  • Removed from a Survivor's grasp by The Cenobite attacking: 30 seconds
+Lament Configuration (Spawn Location): The Lament Configuration has the following behaviour in regards to choosing its spawn and respawn location:
+  • When running the Spawn Routine, the Lament Configuration first maps all possible Spawn locations in the Trial Grounds and checks their distance to Survivors and The Cenobite : if a spawn location is within 16 metres of any Survivor, its chances decrease by -5,000 points . if a spawn location is within 40 metres of The Cenobite , its chances decrease by -15,000 points . any spawn locations outside of these radii have an equal chance to be picked as the Lament Configuration' s spawn location.
+  • if a spawn location is within 16 metres of any Survivor, its chances decrease by -5,000 points .
+  • if a spawn location is within 40 metres of The Cenobite , its chances decrease by -15,000 points .
+  • any spawn locations outside of these radii have an equal chance to be picked as the Lament Configuration' s spawn location.
+Lament Configuration (Solving):
+  • Interaction time: 6 seconds
+  • Interaction cool-down: 1 second
+  • Skill Check: Penalty time: 1 second Duration: 1.1 seconds Trigger chance: 100 % Good Success Zone length: 15 % Good Success bonus: 0 % Great Success Zone length: 2.5 % Great Success bonus: 2 %
+  • Penalty time: 1 second
+  • Duration: 1.1 seconds
+  • Trigger chance: 100 %
+  • Good Success Zone length: 15 %
+  • Good Success bonus: 0 %
+  • Great Success Zone length: 2.5 %
+  • Great Success bonus: 2 %
+Teleportation:
+  • Charge time: 3.25 seconds
+  • Slow-down duration post-teleport: 1.25 seconds
+  • Minimum Teleportation distance: to within 10 metres of the Survivor
+  • Maximum Teleportation distance: to within 12 metres of the Survivor
+Chains:
+  • Exit Blocker Linger time: 5 seconds This refers to how long the Exit Gate Blocker lingers after a Survivor is downed while Chained.
+  • This refers to how long the Exit Gate Blocker lingers after a Survivor is downed while Chained.
+  • Removal duration for Survivors: 1 second per Chain
+  • Maximum number of attached Chains: 3 Chains
+  • Maximum Length before breaking off: 18 metres
+  • Post-Unhook Immunity duration: 3 seconds This is so Survivors are not immediately targeted by Chains after being unhooked.
+  • This is so Survivors are not immediately targeted by Chains after being unhooked.
+  • While chained; Survivors are unable to run and each additional Chain further reduces their Movement speed: 1 Chain : 2.26 m/s 2 Chains : 1.695 m/s 3 Chains : 1.13 m/s
+  • 1 Chain : 2.26 m/s
+  • 2 Chains : 1.695 m/s
+  • 3 Chains : 1.13 m/s
+Deep Wound:
+  • The Deep Wound timer is paused while a Survivor is performing the Remove Chains interaction.
+Chain Projectiles (General):
+  • Field of View Change time: 0.75 seconds
+  • Shot Cool-down time: 5 seconds
+  • Reel-Back speed: 20 m/s
+Chain Projectiles (Controlled):
+  • Initial Projectile speed: 10 m/s
+  • Maximum Yaw Turn rate: 125 ° per Server Tick
+  • Maximum Pitch Turn Rate: 100 ° per Server Tick
+  • Maximum Travel distance: 24 metres
+  • Roll Angle speed: 3.5 °
+  • Roll Angle Reset speed: 10 °
+  • Maximum Roll Angle: 25 °
+  • Bonus Chains on Hit: +2 Chains Additional Chains that will instantly grab the Survivor hit by a controlled Chain .
+  • Additional Chains that will instantly grab the Survivor hit by a controlled Chain .
+Chain Projectiles (Uncontrolled):
+  • Launch delay: 1.5 seconds This refers to how long the Game waits before launching an uncontrolled Chain after its spawn location is revealed.
+  • This refers to how long the Game waits before launching an uncontrolled Chain after its spawn location is revealed.
+  • Spawn buffer: 3 seconds This refers to how long the Game waits before launching another uncontrolled Chain .
+  • This refers to how long the Game waits before launching another uncontrolled Chain .
+  • Minimum Spawn distance to Survivor: 2.5 metres
+  • Maximum Spawn distance to Survivor: 6 metres
+  • Projectile Speed: 10 m/s
+  • Maximum Travel distance: 16 metres
+  • Reel-Back Speed: 20 m/s Only applies to Chains that did not hit a Survivor.
+  • Only applies to Chains that did not hit a Survivor.
+  • Maximum length until Break-off: 18 metres .
+
+▶ 痛苦召唤的附加品 [ ]
+  • 魔鬼锁链 转向速度增加 10% 。
+  • 发动 魔鬼锁链 后的痛苦召唤冷却时间减少 3% 。
+  • 锁链猎捕激活所需时间减少 3 秒。
+  • 魔鬼锁链 绑定 逃生者 时，获得 100% 额外 血点 。
+  • 魔鬼锁链 命中 逃生者 时，只会生成 1 条额外锁链。
+  • 魔鬼锁链 最大移动距离增加 2 米。
+  • 门扉最大施放距离增加 4 米。
+  • 魔鬼锁链 转向速度增加 15% 。
+  • 逃生者解开 哀痛之盒 所需时间增加 1 秒。
+  • 发动 魔鬼锁链 后的痛苦召唤冷却时间减少 9% 。
+  • 魔鬼锁链 最大移动距离增加 4 米。
+  • 逃生者 解开 哀痛之盒 所需时间增加 2 秒。
+“把这件事的始作俑者交给我们。”——钉子头
+  • 锁链猎捕激活所需时间减少 6 秒。
+“这不是你的眼睛该看的东西。”——钉子头
+  • 门扉最大施放距离增加 8 米。
+“无人能逃出我们的掌心。”——钉子头
+  • 携带 哀痛之盒 的 逃生者 会受到 疲劳 状态影响。
+疲劳状态会使逃生者无法激活疲劳相关技能。
+“地狱修士给了我一种超越极限的体验。痛苦和快感，不可分割。”——弗兰克·科顿
+  • 显示 哀痛之盒 。
+  • 拾取 哀痛之盒 后，锁链猎捕失效。
+  • 拾取 哀痛之盒 后获得 無法偵測 状态，持续 25 秒。
+无法侦测状态会隐藏杀手的气场、恐惧范围与红光。
+  • 逃生者 利用环境挣脱锁链后，会被 1 条额外锁链作为目标。
+  • 被 魔鬼锁链 命中的 逃生者 将向你显示 6 秒。
+  • 挣脱锁链的受伤 逃生者 会受到 深度伤口 状态影响。
+如果深度伤口状态计时器结束前未缝合，逃生者就会陷入濒死状态。
+“请不要哭。这是对美好苦难的浪费。”——钉子头
+  • 锁链猎捕未生效时， 哀痛之盒 24 米范围外的 逃生者 无法看到其 气场 。
+“你打开了它。我们便来了。”——钉子头
+  • 魔鬼锁链 会伤害健康 逃生者 ，但不会与其绑定或生成额外锁链。
+  • 魔鬼锁链 命中健康 逃生者 后关闭门扉所需时间增加 50% 。
+  • 魔鬼锁链 命中受伤 逃生者 时，只会生成 1 条额外锁链。
+“我们有这样一幅景象要给你看。”——钉子头
+
+────────────────────────────────────────
+【成就 [ ]】
+────────────────────────────────────────
+主要内容： 成就
+与地獄修士相关的成就有 2 个:
+
+────────────────────────────────────────
+【自定义外观选项 [ ]】
+────────────────────────────────────────
+玩家们可以从套装中挑选部件来自定他们的角色。血衣会在每次转生达到 4、5、6 转后获得 1 个，共 3 个。
+地獄修士的服装包含以下:
+
+▶ 预设 [ ]
+
+▶ 转生 [ ]
+
+▶ 技能护符 [ ]
+
+▶ 商城 [ ]
+
+▶ 替代角色 [ ]
+地獄修士 有 1 个替代角色可从商城购买：
+  • 颤齿
+
+────────────────────────────────────────
+【DLC [ ]】
+────────────────────────────────────────
+主要文章： DLC
+地獄修士目前是 1 个 DLC 的一部份內容：
+
+▶ 章节 DLC [ ]
+  • 章节 21：猛鬼追魂™
+
+────────────────────────────────────────
+【細項 [ ]】
+────────────────────────────────────────
+
+▶ 語音細項 [ ]
+  • The Cenobite is the fourth Killer in the Game to speak. He is the second Killer to speak English. All of his voicelines are based on quotes from the first 猛鬼追魂 film.
+  • He is the second Killer to speak English.
+  • All of his voicelines are based on quotes from the first 猛鬼追魂 film.
+  • While 顫齒 Legendary Outfit is equipped, no voicelines are played, instead 顫齒 will make a chattering noise.
+
+▶ 舊語音 [ ]
+  • In the Public Test Build of Patch 5.2.0 , The Cenobite had voice-lines spoken by an unknown voice actor, which were removed for the live release without much explanation other than "they weren't quite ready yet".
+  • 當他傳送到正在解 哀痛之盒 逃生者時:
+"你打開了迷匣, 我來了!" (1)
+"你打開了迷匣, 我來了!" (2)
+"迷匣, 你打開了它! 我來了!"
+"迷匣, 你打開了它! 然後我來了!"
+  • 當他執行斬殺時:
+"I shall tear your soul apart!"
+
+▶ Current Voice-Lines [ ]
+  • In the Public Test Build for Patch 5.5.0 , The Cenobite's voice-lines were reinstated and expanded upon. To the Community's great surprise, it was revealed that Pinhead's original actor from the first eight live-action Hellraiser movies, Doug Bradley himself, had reprised his role for Dead by Daylight and voiced the new voice-lines. In a tweet, Steph Sciullo (Doug Bradley's wife) confirmed that the voice-lines were recorded at a professional studio in Pittsburgh and digitally altered to mimic the pitch and ethereal sound of Pinhead's voice in Hellraiser .
+  • In a tweet, Steph Sciullo (Doug Bradley's wife) confirmed that the voice-lines were recorded at a professional studio in Pittsburgh and digitally altered to mimic the pitch and ethereal sound of Pinhead's voice in Hellraiser .
+
+────────────────────────────────────────
+【畫廊 [ ]】
+────────────────────────────────────────
+  • Felix being assaulted by a barrage of Chains .
+  • ditto
+  • ditto
+  • ditto
+  • ditto

@@ -1,0 +1,277 @@
+【页面标题】军团
+==================================================
+军团 ，本名分别为 弗兰克 、 朱莉 、 苏西 和 乔伊 ，是 黎明杀机 中的 37 位 杀手 之一。
+他们是 章节10：黑暗渗透 中所推出的一名杀手，此 DLC 发布于 2018年 12月 11日。
+
+────────────────────────────────────────
+【目录】
+────────────────────────────────────────
+  • 1 概述
+  • 2 背景故事
+  • 3 装备配置 3.1 军团的技能 3.1.1 转生 3.2 武器：猎刀
+  • 3.1 军团的技能 3.1.1 转生
+  • 3.1.1 转生
+  • 3.2 武器：猎刀
+  • 4 力量: 野性狂暴 4.1 附加品-野性狂暴 4.2 附加品瑣事
+  • 4.1 附加品-野性狂暴
+  • 4.2 附加品瑣事
+  • 5 成就
+  • 6 自定义外观选项 6.1 预设 6.2 转生 6.2.1 技能护符 6.3 特殊 6.4 活动 6.5 藏书库 6.6 商城 6.6.1 替代角色
+  • 6.1 预设
+  • 6.2 转生 6.2.1 技能护符
+  • 6.2.1 技能护符
+  • 6.3 特殊
+  • 6.4 活动
+  • 6.5 藏书库
+  • 6.6 商城 6.6.1 替代角色
+  • 6.6.1 替代角色
+  • 7 DLC 7.1 可购买的 DLC
+  • 7.1 可购买的 DLC
+  • 8 更新日志 8.1 Patch 2.5.0 8.2 Patch 2.7.0 8.3 Patch 3.4.0 8.4 Patch 3.7.0 8.5 Patch 4.5.0 8.6 Patch 5.7.0 8.7 Patch 6.4.0
+  • 8.1 Patch 2.5.0
+  • 8.2 Patch 2.7.0
+  • 8.3 Patch 3.4.0
+  • 8.4 Patch 3.7.0
+  • 8.5 Patch 4.5.0
+  • 8.6 Patch 5.7.0
+  • 8.7 Patch 6.4.0
+  • 9 Trivia 9.1 Lore 9.2 Chapter Logo 9.3 Voices 9.4 Member Names 9.5 Sexuality 9.6 Portrait
+  • 9.1 Lore
+  • 9.2 Chapter Logo
+  • 9.3 Voices
+  • 9.4 Member Names
+  • 9.5 Sexuality
+  • 9.6 Portrait
+  • 10 Gallery 10.1 In-game assets 10.2 Official artwork 10.3 Old assets 10.4 Concept arts 10.5 Toys
+  • 10.1 In-game assets
+  • 10.2 Official artwork
+  • 10.3 Old assets
+  • 10.4 Concept arts
+  • 10.5 Toys
+
+────────────────────────────────────────
+【概述 [ ]】
+────────────────────────────────────────
+军团 是一群冷血无情的杀手，能利用其力量 野性狂暴 武力碾压无助的逃生者。狂暴期间发动攻击将造成持续內伤，并击倒所有未能快速反应的逃生者。
+他们的专属技能包括 配合失谐 、 疯狂勇气 和 铁处女 使他们能夠定位猎物的位置，发起野蛮攻击，同时将逃生者挂上挂钩。
+难度: 简单 （这些杀手对于新手玩家来说是最简单的）
+
+────────────────────────────────────────
+【背景故事 [ ]】
+────────────────────────────────────────
+法蘭克 · 莫里森是個十九歲的青年，儘管他看起來一點都不像這個年紀的人。自從因爲將裁判推至看臺而被踢出籃球隊後，他便就此不再上學。然而法蘭克是一個很有潛力的人，儘管童年過得淒涼，他仍然奮發向上。六歲的時候，他被人從卡爾加里帶走，從此開始了寄養家庭的生活。無論他如何花錢如流水、大發脾氣、打架鬥毆，他們仍然將他帶到新的家庭。
+最近一次是三年前，最後一位養父克里夫 · 安德魯從收養所將其帶走。他們路上走了 7 個小時才到了奧蒙德的一間小平房。這是他們一起度過的最長時光。克里夫的工作是以家庭式服務的支票去酒吧換取酒水。
+奧蒙德是一個很小的陳舊之地，一個僅有 600 居民的偏遠小鎮，一年中大部分時間都是灰蒙蒙的冬天。爲了換收養家庭，法蘭克想盡了一切辦法，直到當他注意到一位美麗的女孩後，方纔改變了主意。朱莉是一個很受歡迎的女孩，她相信她值得擁有比在奧蒙德生活更好的東西，而法蘭克作爲外來者，是她通往外面世界的途徑。法蘭克參加了她舉辦的聚會，來到聚會上的每個人都比他年輕，很容易對他產生印象，他很喜歡這點。在此，他遇到了衝動且喜歡炫耀的喬伊和靦腆單純的蘇西--朱莉最好的朋友。
+他們常一起到奧蒙德山上的一間廢棄的小屋玩耍。他們在一起的時間讓他們能暫時從這渺小的、單調乏味的日常生活抽身。法蘭克覺得這是個很好的機會，這些涉世不深的人應該變得更加強大。連續多個晚上的放蕩享樂和橫衝直撞測試著他們的極限。欺凌弱小、蓄意破壞和偷竊基本上是他們每個週末必不可少的計劃。漸漸地，他們對他唯命是從。當他們戴上面具時，沒有什麽是不能做的。
+一天晚上，法蘭克叫喬伊去打劫最近開除他的那家商店。他們很輕易的溜了進去，因爲營業時間結束以後裏面應該沒人。但是一位沒有離開的清潔工在朱莉經過的時候一把抓住她。聽見她窒息的哭聲，一股來自黑暗的衝動掌控了法蘭克。他毫不猶豫，拿出救援刀就衝向他，將刀插入清潔工的後背。一群人震驚地看著法蘭克，他要求他們把事情處理完。喬伊咬緊牙關，抓起刀，捅向那個正在流血的人的肋骨處；蘇西不想這麽做。法蘭克朝著他尖聲喊叫，說他們必須收拾他們造成的局面，朱莉閉上了眼睛，持刀刺向了那個人的胸部。她將血淋林的刀遞給蘇西：現在他們全都甩不開這事了。蘇西不敢置信地盯著朱莉，這時法蘭克抓住她顫抖的手，將刀重重地刺入那人的喉嚨。法蘭克叫他們動作快點兒：他們擦去地上的血跡，將屍體藏進喬伊車的後備箱，開車向奧蒙德山上駛去。
+四個人正在泥濘的雪地上挖坑，準備處理屍體時，法蘭克發現樹林裏有什麽東西穿過。他抓起刀，離開團隊，去探查究竟。霧氣在法蘭克身邊變得越來越濃，很快的，他已經無法看清前方的路。他反身折回，無意之中發現了一條不詳的小徑。他循著這條怪異的路徑，猶如受到黑暗之神的召喚。朱莉、蘇西和喬伊挖好坑時，法蘭克卻不見蹤影，於是他們三人沿著法蘭克遺留的腳印，一直走向森林深處。
+當晚，朱莉、蘇西和喬伊沒有回家，他們的父母以爲他們跟著法蘭克跑了。每個家庭都想出了一個不同的原因。然而，當有人在奧蒙德山廢棄的小屋中發現屍體時，小鎮上的氣氛頓時變得詭譎……
+
+────────────────────────────────────────
+【装备配置 [ ]】
+────────────────────────────────────────
+
+▶ 军团的技能 [ ]
+军团 有 3 个专属的 技能 ：
+（技能描述未加入 Template:Perk desc ）
+搬运逃生者时，未命中敌人不会有冷却限制。命中其它逃生者则会使当前搬运的逃生者的挣扎即使器暂停 2 / 3 / 4 秒。
+"There's no getting out of this now. We're too good at it." — The Legion
+你的開 櫃子 速度增加（参数未加入 Template:Pl )。 逃生者每次從櫃子中出來時進入 暴露 狀態 30秒 ，並且暴露自己的位置 4秒 。 “這裡不是懦夫待的地方。” ——軍團
+
+▶ 转生 [ ]
+转生 军团 会自动将他们的可分享技能 等级 I 添加到所有杀手的技能库中，並解锁其他杀手可在 血网 升级的能力。
+再转生两次 军团 将会自动把 等级 II 和 等级 III 添加到所有杀手的技能库里。
+
+▶ 武器：猎刀 [ ]
+猎刀 是 军团 的主要武器。 刀刃锋利，带有锯齿，其握把纹路清晰。
+擊中倖存者後，軍團會在他們的袖子上擦拭他們的刀。
+
+────────────────────────────────────────
+【力量: 野性狂暴 [ ]】
+────────────────────────────────────────
+更多關於 野性狂暴 的細節，請參考 主條目 。
+他們曾是一群普通朋友，直到弗蘭克把他們變成了軍團。現在，他們從無惡不作、我行我素的自由中汲取自由。 野性狂暴 觸發 野性狂暴 以高速奔跑並在多名逃生者之間進行連鎖攻擊。當力量槽全滿時，按 力量鍵 發動 野性狂暴 。 野性狂暴 生效期間， 軍團 移動速度加快且獲得額外能力： 翻越木板 和 野性斬擊 。 特殊能力：翻越木板 在 野性狂暴 生效期間按 互動鍵 可在掉落的 木板 處發動 翻越木板 。 特殊攻擊：野性斬擊 在 野性狂暴 生效期間按 攻擊鍵 可發動 野性斬擊 。用 野性斬擊 命中逃生者可使其陷入受傷狀態並施加 深度傷口狀態 效果。軍團的力量槽恢復全滿，且 殺手本能 會顯示出 恐懼範圍 內的所有無 深度傷口狀態 效果的逃生者。若逃生者已有 深度傷口 狀態效果，則 野性狂暴 不產生任何效果並立刻結束。
+
+▶ 附加品-野性狂暴 [ ]
+Template:附加品：野性狂暴(軍團)
+
+▶ 附加品瑣事 [ ]
+筆記 : 各種混音帶之間的組合可以在各自的附加頁面上找到。 此外， 軍團 的每個成員都會在他們的恐怖半徑/追逐音樂中自動使用與其個人混音帶關聯的層 像他們一樣玩的時候。
+混音帶附加品通過在最近或在追逐中解鎖額外的層來改 軍團 的 恐懼範圍 ：
+
+────────────────────────────────────────
+【成就 [ ]】
+────────────────────────────────────────
+主要内容： 成就
+与军团相关的成就有 2 个:
+
+────────────────────────────────────────
+【自定义外观选项 [ ]】
+────────────────────────────────────────
+玩家们可以从套装中挑选部件来自定他们的角色。血衣会在军团每次转生达到 4、5、6 转后获得 1 个，共 3 个。
+军团的服装包含以下:
+
+▶ 预设 [ ]
+
+▶ 转生 [ ]
+
+▶ 技能护符 [ ]
+
+▶ 特殊 [ ]
+
+▶ 活动 [ ]
+
+▶ 藏书库 [ ]
+
+▶ 商城 [ ]
+
+▶ 替代角色 [ ]
+军团 有 1 个替代角色可从商城购买：
+  • 汉克
+
+────────────────────────────────────────
+【DLC [ ]】
+────────────────────────────────────────
+主要文章： DLC
+军团目前是 2 个 DLC 的一部份內容
+
+▶ 可购买的 DLC [ ]
+  • 章节10：黑暗渗透
+  • 杀手扩张包
+
+────────────────────────────────────────
+【更新日志 [ ]】
+────────────────────────────────────────
+
+▶ Patch 2.5.0 [ ]
+  • 增强 ：manually cancelling Feral Frenzy no longer depletes the Power gauge.
+  • 体验质量 ：reduced the intensity of the blurred visual effects during Feral Frenzy .
+
+▶ Patch 2.7.0 [ ]
+  • 重制 ：reworked The Legion to reduce their oppressiveness and remove the abusive sides of the old Deep Wound mechanics. 增强 ： The Legion can now search Lockers during Feral Frenzy . 增强 ' ：increased The Legion's Movement speed from 4.4 m/s to 4.6 m/s . 增强 ：successful attacks outside of Feral Frenzy no longer fully deplete the Power gauge, but rather reduce its Charge by 50 % of the total. 增强 ：increased Feral Frenzy duration from 6 seconds to 10 seconds . 削弱 ：increased The Legion's Terror Radius from 24 metres to 32 metres . 削弱 ： The Legion can no longer see Pools of Blood while in Feral Frenzy . 削弱 ：reduced The Legion's Feral Frenzy Movement speed from 5.28 m/s to 5.0 m/s . 削弱 ：reduced The Legion's Feral Frenzy Vaulting speed from 0.9 seconds for both Windows and Pallets to 1.1 seconds for Windows and 1.35 seconds for Pallets. 削弱 ：missed attacks during Feral Frenzy now cancel it automatically and fully deplete the Power gauge. 削弱 ：increased Feral Frenzy Recharge time from 15 seconds to 20 seconds . 削弱 ：increased Feral Frenzy Fatigue duration from 3 seconds to 4 seconds . 削弱 ：disabled the ability to use Feral Frenzy when the Power gauge is only partially recharged. 削弱 ：the Deep Wound timer no longer decreases while a Survivor is inside the Terror Radius . 削弱 ：removed the base-kit ability to reduce a Survivor's Deep Wound timer with additional Feral Frenzy hits (originally -10 seconds per Hit ). This ability was available when using the Add-on Frank's Mix Tape up until their next rework in Patch 5.7.0 .
+  • 增强 ： The Legion can now search Lockers during Feral Frenzy .
+  • 增强 ' ：increased The Legion's Movement speed from 4.4 m/s to 4.6 m/s .
+  • 增强 ：successful attacks outside of Feral Frenzy no longer fully deplete the Power gauge, but rather reduce its Charge by 50 % of the total.
+  • 增强 ：increased Feral Frenzy duration from 6 seconds to 10 seconds .
+  • 削弱 ：increased The Legion's Terror Radius from 24 metres to 32 metres .
+  • 削弱 ： The Legion can no longer see Pools of Blood while in Feral Frenzy .
+  • 削弱 ：reduced The Legion's Feral Frenzy Movement speed from 5.28 m/s to 5.0 m/s .
+  • 削弱 ：reduced The Legion's Feral Frenzy Vaulting speed from 0.9 seconds for both Windows and Pallets to 1.1 seconds for Windows and 1.35 seconds for Pallets.
+  • 削弱 ：missed attacks during Feral Frenzy now cancel it automatically and fully deplete the Power gauge.
+  • 削弱 ：increased Feral Frenzy Recharge time from 15 seconds to 20 seconds .
+  • 削弱 ：increased Feral Frenzy Fatigue duration from 3 seconds to 4 seconds .
+  • 削弱 ：disabled the ability to use Feral Frenzy when the Power gauge is only partially recharged.
+  • 削弱 ：the Deep Wound timer no longer decreases while a Survivor is inside the Terror Radius .
+  • 削弱 ：removed the base-kit ability to reduce a Survivor's Deep Wound timer with additional Feral Frenzy hits (originally -10 seconds per Hit ). This ability was available when using the Add-on Frank's Mix Tape up until their next rework in Patch 5.7.0 .
+  • This ability was available when using the Add-on Frank's Mix Tape up until their next rework in Patch 5.7.0 .
+
+▶ Patch 3.4.0 [ ]
+  • 增强 ：increased The Legion's Feral Frenzy Movement speed from 5.0 m/s to 5.2 m/s .
+  • 增强 ：increased The Legion's Feral Frenzy Vaulting speed from 1.1/1.35 seconds to 0.9 seconds for both Windows and Pallets.
+  • 体验质量 ：the Deep Wound timer will no longer deplete if a Survivor is either Sprinting or Mending .
+  • 削弱 ：attacks during Feral Frenzy is no longer considered a Basic Attack .
+  • 削弱 ：reduced the Mending times of Survivors from an unknown amount (~15 seconds) to 12 seconds for Self- Mending and 8 seconds for Altruistic Mending .
+
+▶ Patch 3.7.0 [ ]
+  • 体验质量 ：added the ability to see Scratch Marks and Pools of Blood during the Fatigue state.
+  • 修改 ：polished the animation of The Legion's vaults during Feral Frenzy .
+
+▶ Patch 4.5.0 [ ]
+  • 增强 ：reduced the Deep Wound timer from 30 seconds to 20 seconds .
+
+▶ Patch 5.7.0 [ ]
+  • 重制 ：reworked The Legion to lean into their signature - running really fast with a knife! 增强 ： The Legion now gains an additional +0.2 m/s to their Frenzy speed with each successful Frenzy Hit , up to +0.8 m/s . 增强 ：after 4 successful Feral Slashes , the next Feral Slash will put the Survivor into the Dying State and end Feral Frenzy . 增强 ：when Feral Frenzy ends, the Power gauge starts recharging immediately, rather than after Fatigue elapses. 增强 ：reduced the Fatigue duration from 4 seconds to 3 seconds , effectively reverting the previous change made in Patch 2.7.0 . 增强 ：removed the Penalty that caused Basic Attacks outside of Feral Frenzy to drain the Power Gauge by -50 % .
+  • 增强 ： The Legion now gains an additional +0.2 m/s to their Frenzy speed with each successful Frenzy Hit , up to +0.8 m/s .
+  • 增强 ：after 4 successful Feral Slashes , the next Feral Slash will put the Survivor into the Dying State and end Feral Frenzy .
+  • 增强 ：when Feral Frenzy ends, the Power gauge starts recharging immediately, rather than after Fatigue elapses.
+  • 增强 ：reduced the Fatigue duration from 4 seconds to 3 seconds , effectively reverting the previous change made in Patch 2.7.0 .
+  • 增强 ：removed the Penalty that caused Basic Attacks outside of Feral Frenzy to drain the Power Gauge by -50 % .
+  • 修改 ： The Legion now features a unique Terror Radius and Chase Music. Using Mix Tape Add-ons unlocks additional unique layers to the Terror Radius and the Chase Music.
+  • Using Mix Tape Add-ons unlocks additional unique layers to the Terror Radius and the Chase Music.
+  • 修改 ：received an Add-on pass, reworking most of their Add-ons and introducing two new ones.
+
+▶ Patch 6.4.0 [ ]
+  • 削弱 (undocumented) ： Feral Vaults over Pallets and Windows no longer benefit from effects that increase Vaulting speed.
+  • 削弱 (undocumented) ：downing Survivors with the fifth Feral Slash now depletes the Power gauge.
+
+────────────────────────────────────────
+【Trivia [ ]】
+────────────────────────────────────────
+  • The Legion is the only Killer to date to be made up of multiple members, two of which come with purchasing the DLC itself (Frank and Julie) and two additional ones can be unlocked through Cosmetic Outfits (Joey and Susie).
+  • The Legion was the first Character in Dead by Daylight to come with two sets of Prestige Cosmetics, and remains so to date.
+  • The Legion was the sixth Killer to wear a Mask.
+  • The Legion was the second Killer added to the Game with an ability that allows them to vault faster than most other Killers by default.
+  • The Legion was the first Killer added to the Game with an ability that allows them to vault pulled-down Pallets .
+  • The Legion is to date the only Killer whose Chase music can be modified by another factor within the Game, namely their Mix Tape Add-ons.
+  • The Legion was the first Killer to have their base Movement Speed changed during a Rework: from 4.4 m/s to 4.6 m/s .
+
+▶ Lore [ ]
+  • Susie is likely the youngest member of The Legion , as Cosmetics hint at her having been a Sophomore when The Entity originally took her and the other members of the gang.
+  • Joey shaves his head because he pulls his hair out when stressed.
+
+▶ Chapter Logo [ ]
+  • The silhouettes of the four members of The Legion can be found in the Chapter's Logo: Frank is the vertical line of the 'D'. Julie is the vertical line of the 'K'. Joey is the second vertical line of the 'M'. Susie is the vertical curve of the 'G'.
+  • Frank is the vertical line of the 'D'.
+  • Julie is the vertical line of the 'K'.
+  • Joey is the second vertical line of the 'M'.
+  • Susie is the vertical curve of the 'G'.
+
+▶ Voices [ ]
+  • The Legion has a male voice when used with Frank or Joey's cosmetics and a female voice when used with Julie or Susie's cosmetics. While wearing the Atlas Flint Mask or Covert Hoodie, The Legion possesses a robotic voice.
+  • While wearing the Atlas Flint Mask or Covert Hoodie, The Legion possesses a robotic voice.
+  • The Legion are voiced by Nicolas Brassard (Frank/Joey) and Emilie Deschamps (Julie/Susie), who at that time worked as a Quality Assurance Tester and the Lead Game Programmer on the Game respectively.
+
+▶ Member Names [ ]
+  • Frank's surname, Morrison, is the only surname that was known from the beginning. "Morrison" is an ancient Anglo-Norman surname, originating in 11th century England.
+  • "Morrison" is an ancient Anglo-Norman surname, originating in 11th century England.
+  • Julie's surname, Kostenko, was revealed in Tome 3 - Escalation , as the story Soldiers of Mayhem is centred on her. "Kostenko" is a common Ukrainian surname, designating one's origin as a child of Kost.
+  • "Kostenko" is a common Ukrainian surname, designating one's origin as a child of Kost.
+  • Susie's surname, Lavoie, was revealed in Tome 11 - Devotion , with a Charm depicting her ID card from Fairview High School. "Lavoie" is a topographic name of French origin, designating someone who lived by a roadway. It is a common surname in Canada.
+  • "Lavoie" is a topographic name of French origin, designating someone who lived by a roadway. It is a common surname in Canada.
+  • To date, Joey remains the only member of The Legion with an unknown surname.
+
+▶ Sexuality [ ]
+  • The fourth issue of the Legion Comic series confirmed that Susie is queer. While the comic does not elaborate on her orientation, it does show her kissing fellow Legion-member Julie in a dream, likely a case of a crush and unrequited love, as Julie is canonically interested in Frank .
+  • While the comic does not elaborate on her orientation, it does show her kissing fellow Legion-member Julie in a dream, likely a case of a crush and unrequited love, as Julie is canonically interested in Frank .
+
+▶ Portrait [ ]
+  • Like all Killers, The Legion received a new Character Portrait with Patch 7.1.0 . However, the current version, released with Patch 7.2.0 , was already the third iteration of that Portrait due to some grievances the Community had had with the previous two iterations: The first iteration only featured Frank , unlike the original Portrait, which featured the other three members of The Legion , standing behind Frank . The second iteration did again feature all members of The Legion , but had the error of displaying Frank twice, as the mask visible on the second member belonged to him ( Dropout Outfit). The third iteration changed the mask of the second Frank to be one of Julie's from the Suspended Outfit. However, looking very closely at the Character's neck tattoo, one can see that the body is still Frank's , not Julie's .
+  • The first iteration only featured Frank , unlike the original Portrait, which featured the other three members of The Legion , standing behind Frank .
+  • The second iteration did again feature all members of The Legion , but had the error of displaying Frank twice, as the mask visible on the second member belonged to him ( Dropout Outfit).
+  • The third iteration changed the mask of the second Frank to be one of Julie's from the Suspended Outfit. However, looking very closely at the Character's neck tattoo, one can see that the body is still Frank's , not Julie's .
+  • However, looking very closely at the Character's neck tattoo, one can see that the body is still Frank's , not Julie's .
+
+────────────────────────────────────────
+【Gallery [ ]】
+────────────────────────────────────────
+For more go to The [[ package.lua第80行Lua错误：module 'Module:Datatable' not found Gallery]]
+
+▶ In-game assets [ ]
+  • The Legion
+  • The Legion (Portrait render)
+  • The Legion (Background image)
+
+▶ Official artwork [ ]
+
+▶ Old assets [ ]
+  • The Legion (Old Portrait render)
+  • The Legion (7.1.0 PTB Portrait)
+  • The Legion (7.1.0 Live Portrait)
+
+▶ Concept arts [ ]
+  • 'Dropout + Suspended' Concept Arts
+  • 'Volunteering + Extracurricular' Concept Arts
+  • 'Devil May Care' Concept Art
+  • 'High Vis Horror' Concept Art
+  • 'Party Crasher (Frank)' Concept Art
+  • 'Party Crasher (Julie)' Concept Art
+  • 'New Year Shoplifter' Concept Art
+  • 'Never Stop Slashing' Concept Art (Designed by Amacky.)
+  • 'Lethal Kitten Dress' Concept Art
+  • 'Burglar Gear' Concept Art
+  • 'Bad Obsession' Concept Art
+  • 'School Gang' Concept Art (Designed by Ikumi Nakamura.)
+  • 'Slam Dunk' Concept Art
+  • 'Visit Day' Concept Art
+
+▶ Toys [ ]

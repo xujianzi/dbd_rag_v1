@@ -1,0 +1,316 @@
+【页面标题】惡騎士
+==================================================
+惡騎士 （简体名称；繁体名称为 騎士‎ ），本名 塔尔霍斯·科瓦克斯 ，是 黎明杀机 中的 37 位 杀手 之一。
+他是 章节26：雾铸重生 中所推出的一名杀手，此 DLC 发布于 2022年 11月 22日。
+
+────────────────────────────────────────
+【目录】
+────────────────────────────────────────
+  • 1 概述
+  • 2 背景故事
+  • 3 装备配置 3.1 惡騎士的技能 3.1.1 转生 3.2 武器：威慑双刃砍刀 3.3 力量：国家卫队 3.3.1 特殊能力：守衛召喚 3.3.2 守衛特殊能力：巡邏 3.3.3 守衛特殊能力：命令 3.3.4 守衛特殊能力：獵捕 3.3.5 力量的细节 3.4 国家卫队的附加品
+  • 3.1 惡騎士的技能 3.1.1 转生
+  • 3.1.1 转生
+  • 3.2 武器：威慑双刃砍刀
+  • 3.3 力量：国家卫队 3.3.1 特殊能力：守衛召喚 3.3.2 守衛特殊能力：巡邏 3.3.3 守衛特殊能力：命令 3.3.4 守衛特殊能力：獵捕 3.3.5 力量的细节
+  • 3.3.1 特殊能力：守衛召喚
+  • 3.3.2 守衛特殊能力：巡邏
+  • 3.3.3 守衛特殊能力：命令
+  • 3.3.4 守衛特殊能力：獵捕
+  • 3.3.5 力量的细节
+  • 3.4 国家卫队的附加品
+  • 4 成就
+  • 5 自定义外观选项 5.1 预设 5.2 转生 5.2.1 技能护符 5.3 特殊 5.4 活动 5.5 藏书库 5.6 商城 5.6.1 替代角色
+  • 5.1 预设
+  • 5.2 转生 5.2.1 技能护符
+  • 5.2.1 技能护符
+  • 5.3 特殊
+  • 5.4 活动
+  • 5.5 藏书库
+  • 5.6 商城 5.6.1 替代角色
+  • 5.6.1 替代角色
+  • 6 DLC 6.1 可购买的 DLC
+  • 6.1 可购买的 DLC
+  • 7 更新日志 7.1 补丁 6.4.2 7.2 补丁 6.5.0
+  • 7.1 补丁 6.4.2
+  • 7.2 补丁 6.5.0
+  • 8 冷知识 8.1 配音员 8.2 Patrol Path 8.3 Guards 8.4 武器 8.5 Standard 8.6 The Faithful Three 8.7 名字
+  • 8.1 配音员
+  • 8.2 Patrol Path
+  • 8.3 Guards
+  • 8.4 武器
+  • 8.5 Standard
+  • 8.6 The Faithful Three
+  • 8.7 名字
+  • 9 视频
+  • 10 图库 10.1 游戏内图片
+  • 10.1 游戏内图片
+
+────────────────────────────────────────
+【概述 [ ]】
+────────────────────────────────────────
+惡騎士 是一个战略性杀手，派他的忠实守卫去捕猎逃生者、破坏战场。
+专属技能包括 無處可藏 ， 厄咒：直面黑暗 和 驕傲自大 ，能发现发电机附近的逃生者；对逃生者施厄咒，恐惧时逃生者发出尖叫；被逃生者击晕后，逃生者进入危险状态。
+难度: 适中 （这些杀手要求玩家熟悉角色的基础知识，即使他们与简单的杀手有共同的机制）
+
+────────────────────────────────────────
+【背景故事 [ ]】
+────────────────────────────────────────
+Additional Lore can be found in 古书第14册 - 背叛 : 只有黑暗
+塔尔霍斯 科瓦克斯对童年没什么记忆，但他所记得的些许片段，他会用尽一生去探求。他记得村子里的哭喊与尖叫；他记得妈妈给他灌下了一种浓稠的黑色液体；他记得自己倒在坚硬的地板上，醒来时发现自己躺在万人坑里，被压在一堆尸体下面，耳边回荡着村庄的声音；他记得费尽九牛二虎之力爬到了血淋淋的尸堆之上，却又被死亡、毁灭和寂静吞没了。一声尖利的哀鸣划破寂静，他的汗毛都立起来了，他所看到的一切太奇怪了，虽然他不清楚自己正在经历的是什么感受，但他知道那不是痛苦、悲伤或恐惧，是一些什么别的东西。 这种感受更像是——敬畏。
+当塔尔霍斯正琢磨的时候，他没有注意到身后有人正在接近。当他们把他抬上马车，把他和其他奴隶关在一个小木笼里时，他甚至都没有反应。他只是呆呆地盯着眼前的景象，像着了魔。就在他们告诉他他要去意大利的时候，塔尔霍斯还是睁大了眼睛，透过木头的缝隙发呆，琢磨着这些他怎么也弄不明白的事情。
+从那天起，塔尔霍斯就加入了国家卫队，在卡迪尔·哈卡姆手下接受训练。在那里，他学会了使用武器，锻造盔甲，背诵骑士守则，一心为雇主服务。几年过去，塔尔霍斯在敌军和友军中几乎都没有朋友。但他的技巧、力量和智慧吸引了一小群追随者，他们相信他的勇气会给他们在战斗中带来好运，跟着他或许能获得真正的自由和解放，其中有三个追随者曾宣誓会永远忠于塔尔霍斯，塔尔霍斯也把他们三个看作最值得信赖的亲信。
+亚历杭德罗·圣地亚哥在守卫连的盔甲师那里当学徒。
+杜尔科思· 马列克有很好的追踪和暗杀天赋。
+桑德尔·罗特在体型和力量上和塔尔霍斯不相上下，武器是一把巨大的战斧。
+塔尔霍斯在远方的战场上消灭了无数的敌人。此去经年，血流成河，但这些都不足以和他的童年经历相提并论。由于他在战斗中的英勇表现，塔尔霍斯被授予了骑士身份，并可以获得自由。他的残暴给他带来了自由的回报，但他内心仍然有一种难以名状的渴望。塔尔霍斯厌倦了听命于不如自己的人，于是他离开了国家卫队，开始自己创业。然而，卫队却拒绝释放他的追随者们。
+为了筹集足够的黄金给他的追随者们赎身，塔尔霍斯开始为一位富有的意大利勋爵工作。维托里奥·托斯卡纳是文森佐的公爵，他还是一个学者、旅行家、收藏家，热衷于探索未知秘密。塔尔霍斯参与了维托里奥最新的探险，寻找一块古代学校建筑物残骸。维托里奥将其称为天堂之石，他相信它蕴含着通往完美世界的秘密。他们在法国搜寻了罗马遗迹，穿过比利牛斯山进入西班牙，借道那里的小路走进葡萄牙城市辛特拉的地下墓穴。那里的居民认为地下墓穴是神圣的。塔尔霍斯必须杀死守卫入口的村民才能取到天堂之石。维托里奥不想流血，命令塔尔霍斯另寻他法。但塔尔霍斯拒绝听从这伪善的指令，他见到过太多伪善的圣人犯下暴戾的罪行。等维托里奥回营地后，他一声令下，在黑暗中杀出一条血路，直取天堂之石。
+一回到文森佐镇，塔尔霍斯就把维托里奥囚禁在地牢里，要他说出石头所刻符号背后的含义。当维托里奥拒绝开口时，塔尔霍斯残忍地折磨他的朋友和亲戚，并将他们的尸体游街示众。但无论他做什么，都无法撬开维托里奥的嘴。愤怒之下，塔尔霍斯控制了维托里奥的财富，并组建了一支小型军队。几个月后，塔尔霍斯无畏地向国民卫队进军，摧毁了他们的兵营，释放了他的追随者们，像砍树枝一样砍掉他们代表“正义”的脑袋，以示自己的“英勇”。
+有一段时间，邻镇的领主都认为塔尔霍斯是邪恶的化身。他们联合起来组建了一支“正义道德军”，想要清除文森佐镇的邪恶势力。塔尔霍斯无视他们的威胁，他认为领主们是一群用法律、法典和腐朽的道德规范掩盖自己贪婪和野心的懦夫。法律、法典和腐朽的道德规范都是为了逃避塔霍斯真心接纳的黑暗。
+不过，由于大战在即，塔尔霍斯不得不赶紧解决维托里奥，掐灭他最后的希望。他走进那座小监狱，七拐八拐的走向地下深处，穿过一条燃着火把的走廊。他犹豫了一会儿，意识到他永远也知道不了维托里奥的秘密，但其他人也不会，这结果对他来说已经足够好了。于是，他踹开了地牢的门。他快步走了两步，来到一间老鼠出没的空房间，沉思了片刻。
+他听到打斗的声音在全城回荡，怒不可遏，他立刻跌跌撞撞的穿过走廊，冲上扭曲的楼梯，从月光照耀下的门口一跃而出，跨过一堆堆闪闪发光的血泊和内脏，冲破敌人的防线。燃烧的巨石和树枝如雨点般落在城中，“正义道德军”冲入民宅，碾碎村民就像碾碎蚂蚁一样，大地都被撼动，一堆堆的干草和木柴被点燃。
+在屠杀和混乱中，追随者们发现了塔尔霍斯，他们背靠着背，变成了死亡旋风。一些人相信是勇气给了他们好运，另一些人则相信有某种超自然的东西保护着他们。不管是什么，他们每一个人都可以像踩死蚂蚁一样轻而易举地打倒几十个战士。屠杀敌人的时候，塔尔霍斯并没有注意到从尸体和铠甲中升起的奇怪雾气，直到他已看不到前面两英寸的任何方向。
+塔尔霍斯跌跌撞撞地向前走着，在浓雾中摸索着，浓雾就像多年前他母亲灌给他的黑色液体。他喊着战友们的名字，他感觉自己的协调性和方向感十分混乱。他不知道自己在几乎完全漆黑的暗夜中前行了多久。但突然间，雾散了，映入眼帘的是一片梦幻般的荒原，到处都是腐烂的尸体、燃烧的村庄和摇摇欲坠的高楼，倾斜在地平线上。他敬畏地盯着。一阵熟悉的尖厉哀鸣在他耳边响起，他的汗毛竖了起来。他呆呆地站在那里，突然意识到，由于某种神秘契机，他找到了一直都在寻找的东西。他不需要维托里奥，他也不需要那块石头。他找到了自己的天堂。他发现了——暴戾之美。
+他已经找到了——敬畏。
+
+────────────────────────────────────────
+【装备配置 [ ]】
+────────────────────────────────────────
+
+▶ 惡騎士的技能 [ ]
+惡騎士 有 3 个专属的 技能 ：
+膽怯和情弱會激怒你，而你的憤怒會讓倖存者無處造遁形。
+  • 當你毀壞 發電機 時，你能看到所有在你附近 24 米之內的倖存者的 氣場 3 / 4 / 5 秒。
+“滾出來吧，膽小鬼!別躲了!”——塔爾理斯·科瓦克斯
+殺雞儆猴。 對倖存者造成傷害，會點亮 晦暗圖騰 並對該倖存者施以厄咒。
+  • 厄咒生效時，所有 恐懼範圍 內所有倖存者每隔 35 / 30 / 25 秒間歇性發出尖叫聲，暴露氣場 2秒 。
+當被詛咒的倖存者進入 瀕死狀態 或恢復 健康 狀態，厄咒解除，厄咒圖騰熄滅。淨化圖騰可使 厄咒：直面黑暗 永久失效。 “我要殺雞儆猴，這些聒噪的廢物永遠不會安靜下來。”——塔爾霍斯·科瓦克斯
+對那些愚蠢到反抗的人，你可以毫不留情。
+  • 被倖存者擊暈後，該倖存者將會受到 危險狀態 影響 10 / 15 / 20 秒。
+驕傲自大 會有 20秒 冷卻時間。 “跟我對著幹，你可真犯了一個嚴重的錯誤。”——塔爾霍斯·科瓦克斯
+
+▶ 转生 [ ]
+转生 惡騎士 会自动将他的可分享技能 等级 I 添加到所有杀手的技能库中，並解锁其他杀手可在 血网 升级的能力。 再转生两次 惡騎士 将会自动把 等级 II 和 等级 III 添加到所有杀手的技能库里。
+
+▶ 武器：威慑双刃砍刀 [ ]
+威慑双刃砍刀 是 惡騎士 的主要武器。 如果用的顺手，能把敌人劈成两半的强大武器。
+
+▶ 力量：国家卫队 [ ]
+
+▶ 特殊能力：守衛召喚 [ ]
+按住力量鍵進入 守衛 召喚模式。
+關閉守衛召喚模式將按固定順序召喚 3 名守衛 中的一名，他們將遵照你的命令行動。每個守衛都有自己的特殊能力：
+  • 劊子手 能快速的執行破壞動作，並擁有較長的巡邏時間。
+  • 暗殺者 能在追逐時快速移動，並對倖存者造成 深度傷口 。
+  • 獄卒 能在追逐時快速移動，偵測範圍更廣，巡邏時間更長。
+當惡騎士處於守衛召喚模式，倖存者是不可見的。
+
+▶ 守衛特殊能力：巡邏 [ ]
+在 守衛召喚模式 下，以提升的移動速度自由移動並設置 巡邏路徑 。再次按下力量鍵或耗盡能量以結束守衛召喚模式。 守衛 將生成於 巡邏路徑 上進行巡邏，直到能量條耗盡或守衛檢測到倖存者，並 開始狩獵 。
+巡邏總是從守衛召喚模式結束的地方開始。
+如果守衛到達 巡邏路徑 的另一端，他將以反方向繼續巡邏。
+只要召喚 守衛 ，這種行為就會 重複 。
+
+▶ 守衛特殊能力：命令 [ ]
+守衛召喚下，瞄准目標按住攻擊鍵，可以召喚一個守衛來完成對目標的破壞行動。包括
+  • 發電機
+  • 木板
+  • 可破壞牆壁
+
+▶ 守衛特殊能力：獵捕 [ ]
+巡邏時若看見並檢測到倖存者，守衛會移動至該位置，插下標識旗幟，並開始在限定時間內獵捕倖存者。在此期間，倖存者可以通過以下方式來' 來逃脫守衛的獵捕 ':
+  • 解救其它倖存者
+  • 拔起旗幟
+  • 存活至獵捕結束
+如果倖存者被守衛或惡騎士成功攻擊，守衛將會消失。
+如果守衛擊倒一名倖存者，惡騎士會受到 殺手直覺 提示。
+
+▶ 力量的细节 [ ]
+主要文章
+  • 移動速度： 4.6m/s
+  • 創建巡邏路徑： 13.8m/s
+刽子手：
+  • 巡邏速度： 3.4m/s
+  • 執行破壞動作： 2秒
+  • 巡邏時間： 12秒
+  • 追逐速度： 4.1m/s
+  • 攻擊導致 深度傷口 ： 無
+  • 生成旗幟時間： 8秒
+  • 追逐持續速度： 12秒
+  • 生成視野範圍： 2米
+  • 巡邏視野範圍： 14米
+暗杀者：
+  • 巡邏速度： 3.4m/s
+  • 執行破壞動作： 2秒
+  • 巡邏時間： 12秒
+  • 追逐速度： 4.4m/s
+  • 攻擊導致 深度傷口 ： 有
+  • 生成旗幟時間： 2秒
+  • 追逐持續速度： 12秒
+  • 生成視野範圍： 2米
+  • 巡邏視野範圍： 8米
+狱卒：
+  • 巡邏速度： 4.1m/s
+  • 執行破壞動作： 6秒
+  • 巡邏時間： 24秒
+  • 追逐速度： 4.1m/s
+  • 攻擊導致 深度傷口 ： 無
+  • 生成旗幟時間： 2秒
+  • 追逐持續速度： 12秒
+  • 生成視野範圍： 2米
+  • 巡邏視野範圍： 14米
+冷卻：
+  • 能力冷卻時間： 3秒 這是指從 守衛 消失到力量再次充能所需要的時間。
+  • 這是指從 守衛 消失到力量再次充能所需要的時間。
+巡邏路線：
+  • 創建路徑蓄力時間： 0.01秒
+  • 創建路徑視野(FOV)增加： +25°
+  • 路徑最大長度： 32米
+  • 最大路徑長度警告臨界值: 70% 在繪製巡邏路徑時達到臨界值將發出警報，表示路徑即將抵達最大值。
+  • 在繪製巡邏路徑時達到臨界值將發出警報，表示路徑即將抵達最大值。
+  • 路徑節點之間的最大值： 5米
+
+▶ 国家卫队的附加品 [ ]
+Template:附加品：国家卫队(恶骑士)
+  • 增加守卫巡逻时长 8 秒
+  • 减少守卫完成命令所需时间 15%
+  • 增加守卫侦察范围 4 米
+  • 增加守卫巡逻移动速度 9%
+  • 被召唤作守卫时，暗杀者守卫 将会连续出现 两次
+  • 增加守卫猎捕逃生者的时间 4 秒
+  • 被召唤作守卫时，狱卒守卫 将会连续出现 两次
+  • 增加巡逻里程 10 米，并且在开辟 巡逻路径 时，移动速度增加 25%
+  • 被召唤作守卫时，刽子手守卫 将会连续出现 两次
+  • 当逃生者逃脱守卫捕猎， 两次 没有被击中， 恶骑士 会获得 无发侦测 状态 25 秒
+无法侦测状态会隐藏杀手的气场、恐惧范围与红光
+  • 当逃生者成功逃脱守卫捕猎时，逃生者会受到 浑然不觉 状态影响 20 秒
+浑然不觉状态会使逃生者无法听到或受到杀手的恐惧范围影响
+  • 逃生者被守卫发现时，逃生者将会受到 障目 影响 60 秒
+障目状态会使逃生者无法看到气场
+  • 守卫攻击逃生者时，造成 出血 状态
+出血状态会使治疗进度在中断治疗后回退，并使受伤逃生者留下的血迹增加
+  • 守卫攻击逃生者时，造成 重伤 状态
+重伤状态会使治疗所需时间增加 25%，直至被完全治疗
+  • 召唤狱卒守卫 后， 恶骑士 移动速度增加 10% ，持续 6 秒
+  • 召唤暗杀者守卫 后，所有在守卫位置 24 米以内的逃生者会尖叫并暴露位置 5 秒
+  • 对守卫 发出召唤后， 恶骑士 可以看到逃生者附近 24 米内倒下的 木板 气场 5 秒
+  • 当逃生者以拔旗帜以外的方式逃脱捕猎时，逃生者受到 减速 和 疲劳 影响 15 秒
+减速会降低逃生者移动速度 疲劳会使逃生者无法激活相关技能
+  • 在第四次召唤守卫后，距离守卫 12 米以内的逃生者会受 危险 状态影响 8 秒
+危险状态会使逃生者受到普通攻击时直接陷入濒死状态 “我担心他把我留在这里等死。”——维托里奥 托斯卡诺
+  • 开辟 巡逻路径 途径所翻越的地方，该位置将会被封锁 15 秒
+  • 当逃生者被守卫捕猎时， 出口大门 会被尖刺封锁
+  • 猎捕期间，逃生者所翻越的地方会对所有逃生者封锁
+“他们就像寄生虫一样活着，毫无生机！”——塔尔霍 斯科瓦克斯
+
+────────────────────────────────────────
+【成就 [ ]】
+────────────────────────────────────────
+主要内容： 成就
+与惡騎士相关的成就有 2 个:
+
+────────────────────────────────────────
+【自定义外观选项 [ ]】
+────────────────────────────────────────
+玩家们可以从套装中挑选部件来自定他们的角色。血衣会在惡騎士每次转生达到 4、5、6 转后獲获得 1 个，共 3 个。
+惡騎士的服装包含以下:
+
+▶ 预设 [ ]
+
+▶ 转生 [ ]
+
+▶ 技能护符 [ ]
+
+▶ 特殊 [ ]
+
+▶ 活动 [ ]
+
+▶ 藏书库 [ ]
+
+▶ 商城 [ ]
+
+▶ 替代角色 [ ]
+惡騎士 有 1 个替代角色可从商城购买：
+  • 镀法魔甲
+
+────────────────────────────────────────
+【DLC [ ]】
+────────────────────────────────────────
+主要文章： DLC
+惡騎士目前是 1 个 DLC 的一部份內容
+
+▶ 可购买的 DLC [ ]
+  • 章节26：雾铸重生
+
+────────────────────────────────────────
+【更新日志 [ ]】
+────────────────────────────────────────
+
+▶ 补丁 6.4.2 [ ]
+  • 增强 ： 守卫 破坏发电机时可以造成 2.5% 的进度损失，该进度损失不受技能影响
+
+▶ 补丁 6.5.0 [ ]
+  • 增强 ：使用 守卫 破坏发电机可立即造成 5% 进度损失（原 2.5% ）
+  • 增强 ：创建 巡逻路径 时 恶骑士 的光球会随路程增加而收缩，距离大于 10 米时光球消失
+  • 增强 ：创建一条长度超过 10 米的 巡逻路径 后，恶骑士将在短时间内获得 急速 状态。创建的路径越长，急速状态的持续时间就越长（2 秒~10 秒（32 米））
+  • 增强 ：在 巡逻路径 大于 10 米的情况下， 守卫 侦测到逃生者后前往发现地点所需要的时间将根据路径长度而缩短（10%~25%（32 米））
+  • 削弱 ：使用力量超过 10 秒时恶骑士会被强制退出守卫召唤模式 This change was motivated by some Knight players using his Power to hide his Terror Radius for extended periods of time, especially when near a hooked Survivor.
+  • This change was motivated by some Knight players using his Power to hide his Terror Radius for extended periods of time, especially when near a hooked Survivor.
+
+────────────────────────────────────────
+【冷知识 [ ]】
+────────────────────────────────────────
+  • 惡騎士 was originally a Hungarian slave, but was eventually granted freedom and a knighthood for his bravery in battle as a soldier.
+  • The Carnifex was originally called "The Executioner" , according to the Power icon's file name. This was likely changed to use the Latin terminology to avoid confusion with the actual Killer The 处刑者 .
+  • 惡騎士 , unlike other average height Killers, does not hoist himself through 窗户 vaults, but rather steps through them in the same manner as tall Killers do.
+
+▶ 配音员 [ ]
+  • 惡騎士 shares his voice actor, Misha Standjofski, with one of the many pained, wailing voices that can be heard during Nightfall when facing The 影魔 and William Birkin .
+  • The Carnifex shares his voice actor, David A.B., with the Male Zombie when facing Nemesis .
+
+▶ Patrol Path [ ]
+  • When 惡騎士 is drawing the Patrol Path , Survivors can see the current position of The Knight's free-floating camera represented as a green orb moving about the Trial Grounds, but only if the drawn Path is shorten than 10 metres , after which it becomes invisible to Survivors.
+  • The green orb will emit the same stinger sound effect Killers have when starting to move after having stood still for a while, if The Knight has been standing still long enough to be considered stationary before he enters the Guard Summon mode.
+  • The green orb represents The Knight's actual location in the game world, rather than his visible, physical one. This behaviour is analogous to The 怨灵 while Phase Walking , with the phase-walking Spirit representing the green orb, and her Husk representing the kneeling Knight . For 惡騎士 , this behaviour used to have implications on Perks such as 做出你的选择 or 厄咒：吞噬希望 , which have distance-related activation conditions and would activate based on the location of the green orb, rather than The Knight's " Husk" . For balancing purposes, this behaviour was deemed a "bug" and was remedied with Patch 6.4.2 .
+  • For 惡騎士 , this behaviour used to have implications on Perks such as 做出你的选择 or 厄咒：吞噬希望 , which have distance-related activation conditions and would activate based on the location of the green orb, rather than The Knight's " Husk" .
+  • For balancing purposes, this behaviour was deemed a "bug" and was remedied with Patch 6.4.2 .
+
+▶ Guards [ ]
+  • Each Guard is represented by a unique Power icon, meaning that the Power icon tells The Knight which particular Guard will be summoned next.
+  • That symbol is also shown as a green hologram floating above The Knight's left arm (which controls his Power). As the hologram is also visible to Survivors, attentive Survivor can see it and know which Guard he will summon next as well.
+  • As the hologram is also visible to Survivors, attentive Survivor can see it and know which Guard he will summon next as well.
+
+▶ 武器 [ ]
+  • 惡騎士 Weapon is a Claymore, a Scottish variant of the late medieval two-handed sword and one of the most recognisable types of swords in popular culture. 惡騎士 accurately uses both hands to wield this Weapon.
+  • 惡騎士 accurately uses both hands to wield this Weapon.
+  • While carrying a Survivor on his shoulder, The Knight is physically unable to wield the sword with both hands. To adjust for this, the Developers created a unique animation for attacking while carrying, having The Knight carry the sword at the hilt and hitting Survivors with its pommel (the tip of the hilt) by thrusting it forwards.
+  • To adjust for this, the Developers created a unique animation for attacking while carrying, having The Knight carry the sword at the hilt and hitting Survivors with its pommel (the tip of the hilt) by thrusting it forwards.
+
+▶ Standard [ ]
+  • A Standard is a special form of a flag, whose use dates back to ancient times to mark locations for troops on a battlefield.
+
+▶ The Faithful Three [ ]
+  • 惡騎士 had three loyal followers that formed his pack known as "The Faithful Three" : 亚历杭德罗·圣地亚哥 ( The Jailer ), who apprenticed with the Guardia Compagnia's Armourer. 杜尔科思· 马列克 ( The Assassin ), who showed an aptitude for stealth and silent kills. 桑德尔·罗特 ( The Carnifex ), who matched Tarhos in size and strength, and wielded a massive Battle Axe.
+  • 亚历杭德罗·圣地亚哥 ( The Jailer ), who apprenticed with the Guardia Compagnia's Armourer.
+  • 杜尔科思· 马列克 ( The Assassin ), who showed an aptitude for stealth and silent kills.
+  • 桑德尔·罗特 ( The Carnifex ), who matched Tarhos in size and strength, and wielded a massive Battle Axe.
+
+▶ 名字 [ ]
+  • "Tarhos" is a Hungarian given name.
+  • "Kovács" (anglicised as "Kovach" ) is the Hungarian word for "Forger" or "Smith" and is the Hungarian equivalent to the common English last name "Smith" , which denotes the profession.
+  • "Carnifex" is the Latin word for "Butcher" , but was also used in Ancient Rome to refer to an executioner. The connection to the Roman terminology is also evidenced by the fact that The Carnifex is referred to as The Executioner in the game files.
+  • The connection to the Roman terminology is also evidenced by the fact that The Carnifex is referred to as The Executioner in the game files.
+惡騎士的角色設計靈感可能來自於榮耀戰魂裡的角色，惡騎士：看守者(Warden)、刺客：和平使者(Peacekeeper)....
+
+────────────────────────────────────────
+【视频 [ ]】
+────────────────────────────────────────
+
+────────────────────────────────────────
+【图库 [ ]】
+────────────────────────────────────────
+
+▶ 游戏内图片 [ ]
+  • 惡騎士
+  • 惡騎士（人形肖像渲染图）
+  • 惡騎士（背景画像）

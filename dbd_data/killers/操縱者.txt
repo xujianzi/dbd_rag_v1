@@ -1,0 +1,254 @@
+【页面标题】操縱者
+==================================================
+操縱者 （简体名称；繁体名称为 首腦 ），本名 阿尔伯特·威斯克 ，是 黎明杀机 中的 37 位 杀手 之一。
+他是发行于 2022年 8月 30日的 DLC 章节 25：生化危机™：W 计划 中所推出的一名杀手。
+他来源于电子游戏系列《生化危机》，更具体來说是 2009年的《生化危机 5》。
+
+────────────────────────────────────────
+【目录】
+────────────────────────────────────────
+  • 1 概述
+  • 2 背景故事
+  • 3 装备配置 3.1 操縱者的技能 3.1.1 转生 3.2 武器：战斗刀 3.3 力量：病毒跃击 3.3.1 特殊狀態：Uroboros感染 3.3.2 特殊互動：急救噴霧 3.3.3 力量的细节 3.4 病毒跃击的附加品
+  • 3.1 操縱者的技能 3.1.1 转生
+  • 3.1.1 转生
+  • 3.2 武器：战斗刀
+  • 3.3 力量：病毒跃击 3.3.1 特殊狀態：Uroboros感染 3.3.2 特殊互動：急救噴霧 3.3.3 力量的细节
+  • 3.3.1 特殊狀態：Uroboros感染
+  • 3.3.2 特殊互動：急救噴霧
+  • 3.3.3 力量的细节
+  • 3.4 病毒跃击的附加品
+  • 4 成就
+  • 5 自定义外观选项 5.1 预设 5.2 转生 5.2.1 技能护符 5.3 商城
+  • 5.1 预设
+  • 5.2 转生 5.2.1 技能护符
+  • 5.2.1 技能护符
+  • 5.3 商城
+  • 6 DLC 6.1 可购买的 DLC
+  • 6.1 可购买的 DLC
+  • 7 更新日志 7.1 补丁 6.2.1 7.2 补丁 7.0.1 7.3 补丁 7.1.2
+  • 7.1 补丁 6.2.1
+  • 7.2 补丁 7.0.1
+  • 7.3 补丁 7.1.2
+  • 8 冷知识 8.1 配音员 8.2 Voice-Lines
+  • 8.1 配音员
+  • 8.2 Voice-Lines
+  • 9 图库 9.1 游戏内图片
+  • 9.1 游戏内图片
+
+────────────────────────────────────────
+【概述 [ ]】
+────────────────────────────────────────
+阿尔伯特·威斯克是一名注入了 Uroboros 力量的聪明而无情的 操縱者 。
+他的专属技能包括 超人類體能 、 感知覺醒 与 終局戰術 ，让他可以更快翻越，搬运逃生者时看到其他逃生者的气场，并在出口大门通电后对逃生者永久施加不治状态。
+难度: 适中 （这些杀手要求玩家熟悉角色的基础知识，即使他们与简单的杀手有共同的机制）
+
+────────────────────────────────────────
+【背景故事 [ ]】
+────────────────────────────────────────
+阿尔伯特·威斯克是保护伞公司的一名高级职员。虽然他在保护伞公司取得了巨大的进步，但他的野心驱使他背叛了这个公司。他认为自己是最好的实验对象，于是将自己暴露在试作段阶的病毒之下。在拥有了惊人的力量后，他伪造了自己的死亡，并带着一个新计划转入地下：让世界接触 Uroboros，这种生物武器可以消灭弱者，只留下强者。
+威斯克一开始打算在非洲将他的计划付诸行动，但在某个储存有携带 Uroboros 的导弹的机库里遭到了生物恐怖防御评估联盟（BSAA）组织成员的对抗。他决心成为进化的先锋，再次将自己作为实验对象。将自己暴露给 Uroboros 病毒后，他开始以从未想象过的方式进化。但当他感到自己的细胞发生变化时，一股奇怪的黑雾渗入机库，充满了他的视野。当雾气最终消散时，他发现自己身处另一个世界，周围都是应该早受解脱的低等生物。
+
+────────────────────────────────────────
+【装备配置 [ ]】
+────────────────────────────────────────
+
+▶ 操縱者的技能 [ ]
+操縱者 有 3 个专属的 技能 ：
+數十年的研究在你身上達到了頂峰：比任何人類都更快、更強大、更危險的東西。 當倖存者在你 8米 範圍內進行 沖刺 時， 超人類體能 會啟動 :
+  • 下次你翻越 窗戶 時，翻越速度 提高 30 / 34 / 40 % 。
+跳躍後， 超人類體能 會失效。 超人類體能 有 30秒 的冷卻時間。
+你的基因發生突變，使你在極端狀況下大幅提升感知。
+  • 搬運倖存者時，你能看到 16 / 18 / 20 米範圍內其他倖存者的 氣場 。
+你是一名出色的戰術家，會為各種可能發生的情況做好準備。 出口大門 通電後，此技能生效。終局戰術生效後：
+  • 受傷、瀕死或被鉤住的 逃生者 會受到 不治 狀態影響，直至出口大門開啟。
+  • 出口大門開啟後，倖存者的不治狀態仍會持續 20 / 25 / 30 秒。
+
+▶ 转生 [ ]
+转生 操縱者 会自动将他的可分享技能 等级 I 添加到所有杀手的技能库中，並解锁其他杀手可在 血网 升级的能力。 再转生两次 操縱者 将会自动把 等级 II 和 等级 III 添加到所有杀手的技能库里。
+
+▶ 武器：战斗刀 [ ]
+战斗刀 是 操縱者 的主要武器。一把带有锯齿刃的凶恶刀刃，有助于撕碎他的对手
+
+▶ 力量：病毒跃击 [ ]
+更多关于 病毒跃击 的细节，请参考 主条目
+長按力量鍵為躍擊蓄力。蓄力時， 操縱者 的移動速度會略微降低。蓄力完畢時，按下攻擊鍵即可發動躍擊。被操縱者命中的倖存者會被感染（或加深感染程度）。如果操縱者在躍擊期間撞到任何物體，他就會撞向倖存者造成傷害；否則，倖存者則會被丟出去，如果撞到固體對象就會損失一層健康狀態。
+如果病毒躍擊命中扔下的 木板 或 窗戶 ，操縱者就會翻越障礙物。
+
+▶ 特殊狀態：Uroboros感染 [ ]
+被病毒躍擊命中的倖存者會被感染。感染條會隨時間累積，倖存者被完全感染後會受到 減速 狀態影響。如果病毒躍擊抓住並砸中一名被完全感染的倖存者，操縱者就會自動將其搬運。
+
+▶ 特殊互動：急救噴霧 [ ]
+每場比賽開始時，會生成數個補給箱。每個箱子里有一份 急救噴霧 。倖存者可以對被感染的自身或他人使用急救噴霧以移除感染。急救噴霧有一定耐久度。
+
+▶ 力量的细节 [ ]
+行动速度：
+主要文章
+  • 行走速度： 4.6 米/秒
+  • 病毒跃击速度： 14 米/秒
+病毒跃击 :
+  • 力量蓄力时间: 1.5 seconds
+  • 力量充能时间: 6 seconds per Charge 受感染的 幸存者减少力量充能时间奖励:每名感染存活者 -0.5 seconds
+  • 受感染的 幸存者减少力量充能时间奖励:每名感染存活者 -0.5 seconds
+  • 最小间距: 1 metre 低于此阈值，将不会启动病毒跃击。
+  • 低于此阈值，将不会启动病毒跃击。
+  • 衔接空期持续时间 : 2 seconds 这是指在第一次跃击之后多久可以启动第二次跃击。
+  • 这是指在第一次跃击之后多久可以启动第二次跃击。
+  • 跃击 抓住幸存者持续时间: 0.86 seconds
+病毒跃击持续时间:
+  • 首次跃击持续时间: 0.5 seconds
+  • 第二次跃击持续时间: 1 second 这个界限也被称为跃击最大界限, 因为 威斯克 可以将它衔接上第一次跃击.
+  • 这个界限也被称为跃击最大界限, 因为 威斯克 可以将它衔接上第一次跃击.
+病毒跃击范围: 威斯克 的 病毒跃击 没有 固定的范围，仅在代码中定义了它们各自的持续时间和共享的移动速度。
+由于这一点和具有加速度曲线的边界，在没有深入的开发人员知识(仅有近似值)的情况下，精确计算其范围是不可能的
+  • 第一次 病毒跃击 的射程约为 7 metres (由于加速度，实际射程较短).
+  • 第二次 病毒跃击 的射程约为 14 metres (由于加速度，实际射程较短).
+病毒跃击相机修改:
+  • 水平移动倍数: x1 水平移动是指相机的左右移动。
+  • 水平移动是指相机的左右移动。
+  • 水平移动极限: 140 °
+  • 垂直移动倍数: x1 垂直移动是指相机的上下移动
+  • 垂直移动是指相机的上下移动
+感染:
+  • 最大 感染 等级: 100 Charges 如果幸存者达到此级别，他们将进入 严重感染 并收到 减速状态效果 。
+  • 如果幸存者达到此级别，他们将进入 严重感染 并收到 减速状态效果 。
+  • 被动 感染 收益 : 0.8 Charges per second
+  • 初始感染级别: 20 Charges 这是指幸存者第一次所受到的 感染 量
+  • 这是指幸存者第一次所受到的 感染 量
+  • 感染孵育阈值: 20 Charges 低于此阈值, 感染 基本上不存在 HUD图标和被动感染增益仅在达到阈值后才开始显示/生效。
+  • 低于此阈值, 感染 基本上不存在 HUD图标和被动感染增益仅在达到阈值后才开始显示/生效。
+  • 已感染时抓取时感染惩罚: +20 Charges
+  • 感染清除杀手本能持续时间: 4 seconds
+  • 感染清除作用持续时间: 5 seconds
+  • 感染愈合乘数: x1 (用于附加组件的基数)
+冷却:
+  • 病毒跃击 取消时冷却: 1.5 seconds
+  • 跃击 冷却: 越过障碍物: 1.5 seconds 撞到易碎的墙壁或托盘上: 2 seconds 让衔接空期消失: 3 seconds 从窗台上掉下来: 3 seconds 有无击中幸存者的情况下完成: 3 seconds 投掷幸存者完成: 5 seconds
+  • 越过障碍物: 1.5 seconds
+  • 撞到易碎的墙壁或托盘上: 2 seconds
+  • 让衔接空期消失: 3 seconds
+  • 从窗台上掉下来: 3 seconds
+  • 有无击中幸存者的情况下完成: 3 seconds
+  • 投掷幸存者完成: 5 seconds
+碰撞体积检测:
+这是指在病毒跃击期间用于检测环境对象或幸存者的碰撞框
+  • 水平角度: ±10 °
+  • 垂直角度: ±20 °
+  • 障碍物检测尺寸: 20 centimetres
+  • 用于幸存者抓取检测的大小: 30 centimetres
+丢出:
+  • 丢出持续时间: 0.6 seconds
+  • 丢出损伤距离: 0.75 metres 如果一个幸存者被扔到距离内的障碍物上，他们会受到伤害无法移动。
+  • 如果一个幸存者被扔到距离内的障碍物上，他们会受到伤害无法移动。
+  • 丢出幸存者持续时间: 1.9 seconds 这是指被丢出去后，幸存者在多长时间内不能移动。
+  • 这是指被丢出去后，幸存者在多长时间内不能移动。
+受阻效应:
+该值作为幸存者移动速度的乘数。
+  • 强度: -8 %
+
+▶ 病毒跃击的附加品 [ ]
+  • 病毒躍擊的初始距離增加 +20% 。
+  • 病毒躍擊的後續距離減少 -20% 。
+  • 病毒躍擊的初始距離減少 -20% 。
+  • 病毒躍擊的後續距離增加 +20% 。
+  • 在躍擊中抓住倖存者，病毒躍擊延長距離減少 50% 。
+  • 病毒躍擊得分獲得 +100% 的額外血點。
+  • 病毒躍擊蓄力時的移動速度增加 5% 。
+  • 病毒躍擊在躍擊中抓住倖存者後，延長距離增加 50% 。
+  • 病毒躍擊恢復所需時間減少 10% 。
+  • 倖存者被丟出的距離增加 30% 。
+  • 使用 急救噴霧 的倖存者會受到 渾然不覺 狀態影響，持續 30秒 。
+  • 第一次與第二次病毒躍擊之間的移動速度增加 8% 。
+  • 病毒躍擊的額外判定增加 50% 。
+  • 感染被動增加 30% 。
+  • 倖存者使用 急救噴霧 所需時間增加 2秒 。
+  • 倖存者被 完全感染 時會受到 障目 狀態影響，持續 60秒 。
+  • 被病毒躍擊命中的倖存者會受到 出血 狀態影響，直到被完全治療。
+  • 病毒躍擊期間抓住倖存者時的感染速度增加 30% 。
+  • 倖存者使用 急救噴霧 時，其氣場顯示 8秒 。
+  • 有倖存者 完全感染 時，你會獲得 無法偵測 狀態，持續 20秒 。
+  • 倖存者被 完全感染 時，其氣場會顯示 4秒 。
+  • 病毒躍擊期間撞到 木板 與 易碎的木門 會將其摧毀。
+  • 移除病毒躍擊期間翻越 木板 的能力。
+  • 比賽開始時倖存者即被Uroboros病毒感染，倖存者被完全感染後會受到 危險 狀態，持續 30秒 。
+
+────────────────────────────────────────
+【成就 [ ]】
+────────────────────────────────────────
+主要内容： 成就
+与操縱者相关的成就有 2 个:
+
+────────────────────────────────────────
+【自定义外观选项 [ ]】
+────────────────────────────────────────
+玩家们可以从套装中挑选部件来自定他们的角色。血衣会在操縱者每次转生达到 4、5、6 转后獲获得 1 个，共 3 个。
+操縱者的服装包含以下:
+
+▶ 预设 [ ]
+
+▶ 转生 [ ]
+
+▶ 技能护符 [ ]
+
+▶ 商城 [ ]
+
+────────────────────────────────────────
+【DLC [ ]】
+────────────────────────────────────────
+主要文章： DLC
+操縱者目前是 1 个 DLC 的一部份內容
+
+▶ 可购买的 DLC [ ]
+  • 章节 25：生化危机™：W 计划
+
+────────────────────────────────────────
+【更新日志 [ ]】
+────────────────────────────────────────
+
+▶ 补丁 6.2.1 [ ]
+  • 增强 ：扩大了病毒跃击的逃生者检测范围从 20 厘米至 30 厘米 这一变化是由于社区对开发者的负面反馈，开发者将6.2.0版本的尺寸从原来的 在6.2.0PTB 40 centimetres 减小了。 然而，用于障碍物物的碰撞尺寸在6.2.0PTB上从原来的 45 centimetres 减小后保持不变，这有利于 The Mastermind .
+  • 这一变化是由于社区对开发者的负面反馈，开发者将6.2.0版本的尺寸从原来的 在6.2.0PTB 40 centimetres 减小了。 然而，用于障碍物物的碰撞尺寸在6.2.0PTB上从原来的 45 centimetres 减小后保持不变，这有利于 The Mastermind .
+
+▶ 补丁 7.0.1 [ ]
+  • 体验质量 (undocumented) ：为蓄力完成的 The Mastermind 添加了碰撞体积。 This change was motivated by his lack of collision at the end of the vaulting animation, allowing Survivors to clip through him enough to vault the Pallet while he is locked in the animation unable to do anything.
+  • This change was motivated by his lack of collision at the end of the vaulting animation, allowing Survivors to clip through him enough to vault the Pallet while he is locked in the animation unable to do anything.
+
+▶ 补丁 7.1.2 [ ]
+  • 体验质量 (undocumented) ：更新并改进了对执行紧急行动或解救挂钩的幸存者执行病毒跃击时的命中确认幸存者. This change was motivated by inconsistencies with The Mastermind being able to grab Survivors with Virulent Bound from various actions that he was not intended to do.
+  • This change was motivated by inconsistencies with The Mastermind being able to grab Survivors with Virulent Bound from various actions that he was not intended to do.
+
+────────────────────────────────────────
+【冷知识 [ ]】
+────────────────────────────────────────
+  • 操縱者 is one of the most normal-looking Killers in Dead by Daylight , with no initially visible physical alterations to him other than his glowing eyes, which he hides behind his sunglasses most of the time.
+  • 操縱者 is the first Killer with a Power that allows him to immediately grab Survivors that is separate from a basic grab.
+  • 操縱者 is the first Killer with the ability to throw Survivors as a means of damaging them.
+  • 操縱者 has the largest Terror Radius of any Killer at a base of 40 metres .
+  • 操縱者 is the only Killer to be referred to by his real name in the Killer Selection Menu rather than by a descriptive type or his Killer alias.
+  • The way 操縱者 swings his knife is a reference to the way the characters swing their knife in Resident Evil games.
+  • 操縱者 default knife is the knife he uses when he is playable in the mercenaries mode of Resident Evil 5 .
+  • 操縱者 mori is a reference to both the first confrontation between Chris Redfield and Wesker in Resident Evil CODE: Veronica and Excella Gionne's death in Resident Evil 5 .
+  • 操縱者 running animation is a reference to Wesker's running dash attack from Resident Evil 5 .
+  • When stunned, The Mastermind's glasses may fall off, resulting in him pulling out another pair from his coat.
+  • The Mastermind's pose in his bio is a reference to one of his artwork from Teppen which also originated from The Mastermind's render from Resident Evil 5 . The same pose from Teppen appears in one of The Mastermind's menu animations.
+  • The same pose from Teppen appears in one of The Mastermind's menu animations.
+
+▶ 配音员 [ ]
+  • Despite some initial beliefs and theories pointing to Albert Wesker's original voice actor from ten Resident Evil games, D.C. Douglas, reprising his role for Dead by Daylight , he himself confirmed that someone else stepped into his shoes for Dead by Daylight , and wished the new voice actor best of luck taking on the role of Albert Wesker .
+  • It was ultimately revealed that actor and voice actor Connor Fogarty had taken on the role of voicing Albert Wesker for Dead by Daylight in collaboration with The Monster Factory Inc.
+
+▶ Voice-Lines [ ]
+  • 操縱者 was the fifth Killer in the Game to speak. All of his voice lines originate from Resident Evil 5 . He was the third Killer to speak English.
+  • All of his voice lines originate from Resident Evil 5 .
+  • He was the third Killer to speak English.
+  • Keeping with their infamous rivalry, 操縱者 has special voice lines when interacting with Chris Redfield .
+
+────────────────────────────────────────
+【图库 [ ]】
+────────────────────────────────────────
+
+▶ 游戏内图片 [ ]
+  • 操縱者
+  • 操縱者（人形肖像渲染图）
+  • 操縱者（背景画像）
+  • D.C. Douglas confirming on Instagram that he is not reprising his role for Dead by Daylight .

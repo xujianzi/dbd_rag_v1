@@ -1,0 +1,135 @@
+【页面标题】魔王
+==================================================
+魔王 （简体名称；繁体名称为 魔神 ），是 黎明杀机 中的 37 位 杀手 之一。
+它是 章节13：怪奇物语 中所推出的一名杀手，此 DLC 发布于 2021年 11月 17日。此章节曾于 2021年 11月 17日 至 2023年 11月 6日期间暂时离开黎明杀机，但在下架前已经购买角色的玩家仍可继续玩它。
+它来源于科幻恐怖网络电视剧 《怪奇物语》。
+
+────────────────────────────────────────
+【目录】
+────────────────────────────────────────
+  • 1 概述
+  • 2 Lore
+  • 3 装备配置 3.1 魔王的技能 3.1.1 转生 3.2 武器：殘酷之爪 3.3 力量：來自深淵 3.3.1 力量細項 3.4 附加品-來自深淵
+  • 3.1 魔王的技能 3.1.1 转生
+  • 3.1.1 转生
+  • 3.2 武器：殘酷之爪
+  • 3.3 力量：來自深淵 3.3.1 力量細項
+  • 3.3.1 力量細項
+  • 3.4 附加品-來自深淵
+  • 4 成就
+  • 5 自定义外观选项 5.1 预设 5.2 转生 5.2.1 技能护符 5.3 商城
+  • 5.1 预设
+  • 5.2 转生 5.2.1 技能护符
+  • 5.2.1 技能护符
+  • 5.3 商城
+  • 6 DLC 6.1 可购买的 DLC
+  • 6.1 可购买的 DLC
+  • 7 細項
+  • 8 圖庫
+
+────────────────────────────────────────
+【概述 [ ]】
+────────────────────────────────────────
+一名身份不明的杀手，能开启多出传送门并在其之间进行远距离有移动，同时能利用其力量 来自深渊 侦测到靠近传送门的逃生者，然后从远距离发动猛扑攻击造成伤害。
+它的专属技能包括 电涌 ， 瓦解意志 与 残酷禁制 ，能影响发电机周围的环境，并以出乎意料的方式影响附近的逃生者。
+在章节暂别期间，这些技能被通用版本所取代 ： 电能震荡 , 恐惧使者 与 幽闭恐惧症 。随着章节回归，这些通用版也回归成为魔王的可传授技能。
+难度: 困难 （这些杀手有他们特有的机制，需要更多的练习才能发挥作用）
+
+────────────────────────────────────────
+【Lore [ ]】
+────────────────────────────────────────
+一張長滿針狀牙齒的盛開的嘴巴，大而彎曲，鋒利的爪子和強大的腿可以撲向受害者，使 魔王 在任何維度上都是一個可怕的怪物。當它追捕獵物並將其撕成碎片時，它是一場肆無忌憚、狂暴的噩夢，吞食每一塊肉和血，不為拾荒者留下任何東西。該生物不受任何同情或克制的影響。在它的受害者面前若隱若現，它毫不懷疑或憐憫，只是它在致命一擊時無法滿足的血腥慾望的純粹本能。作為一個完美的獵人， 魔王 是潛伏在顛倒中的恐怖的可怕證明，以及為什麼它是實體的選擇。
+
+────────────────────────────────────────
+【装备配置 [ ]】
+────────────────────────────────────────
+
+▶ 魔王的技能 [ ]
+魔王 有 3 个专属的 技能 ：
+你令人毛骨悚然的存在使空氣帶電並干擾技術裝置。
+用普通攻擊使逃生者陷入 瀕死狀態 會導致 32米半徑 內所有 發電機 立刻爆炸且進度倒退。此效果時進度額外倒退 8% 。
+  • 電湧 每 60 / 50 / 40 秒只能觸發一次。
+"這個怪物似乎能對電能和附近的電子元器件產生未知的影響。" — 霍金斯國家實驗室
+你令人壓抑的存在使你的獵物虛弱無力。 逃生者在修理 發電機 時，會陷入 疲勞狀態 。 一切已有的 疲勞狀態 計時器會在逃生者修理發電機時暫停。結束修理後 疲勞狀態 會繼續存在 3 / 4 / 5 秒。 “該樣本明顯具有的念動能力能導致附近的人產生恐懼和疲勞感。”——霍金斯國家實驗室
+當你的獵物試圖逃跑時，你與異界的聯繫就會顯現出來。 每當一台 發電機 被修好時，在接下來的 20 / 25 / 30 秒裡， 32米半徑 內的所有 窗口和翻越地點 將被阻擋，令逃生者無法使用。 在此期間，你能看到被 殘酷禁制 阻擋的翻越地點的 氣場 。 “該樣本似乎能影響附近物件，使其彷彿在另一個維度理以別的形式存在一樣。”—— 霍金斯國家實驗室
+
+▶ 转生 [ ]
+转生 魔王 会自动将它的可分享技能 等级 I 添加到所有杀手的技能库中，並解锁其他杀手可在 血网 升级的能力。
+再转生两次 魔王 将会自动把 等级 II 和 等级 III 添加到所有杀手的技能库里。
+
+▶ 武器：殘酷之爪 [ ]
+武器名称 是 魔王 的主要武器。 力大无穷的巨手，长长的手指用来残杀猎物。
+
+▶ 力量：來自深淵 [ ]
+來自異界的未知能量湧遍它的全身。地面突然裂開，將魔王一口吞下。 來自深淵 長按 力量鍵 以完全充能並激活 來自深淵 。所有靠近激活傳送門的的逃生者都會被 殺手本能 發現。 特殊攻擊：撕碎 在充能或使用 來自深淵 時按下 攻擊鍵 向前猛衝並發動一次凶狠的揮砍。 特殊能力：傳送門 按下 主動能力鍵 可在你面前開啟一道傳送門。 穿越顛倒世界 站在一道傳送門前時，高亮顯示另一道傳送門並再次按下 主動能力鍵 即可穿越顛倒世界到達目標傳送門。 激活傳送門 傳送門首次被使用後即可被“激活”。僅激活的傳送門才可被逃生者封印。激活的傳送門氣場以黃色高亮顯示。
+
+▶ 力量細項 [ ]
+  • The Demogorgon can set up to 6 Portals by default (up to 8 Portals with Add-ons). Portals can only be set at least 8 metres away from each other, 4 metres from Hooks and Exit Gate Switches, and 2.5 metres from Pallets. Portals have a default Effect radius of 4 metres and can be dug up by to 4 Survivors simultaneously. Portals emit sounds within a range of 8 metres . If a Survivor is sealing off a portal, the Aura of this Portal will be revealed to all other Survivors. Survivors sealing off a Portal will be faced with Skill Checks . However, these don't have a Great Skill Check area. It takes one Survivor 12 seconds to dig a Portal up. If multiple Survivors perform this interaction, an efficiency penalty of 33 % (2 Survivors) or 50 % (3+ Survivors) is applied to that action speed.
+  • Portals can only be set at least 8 metres away from each other, 4 metres from Hooks and Exit Gate Switches, and 2.5 metres from Pallets.
+  • Portals have a default Effect radius of 4 metres and can be dug up by to 4 Survivors simultaneously.
+  • Portals emit sounds within a range of 8 metres .
+  • If a Survivor is sealing off a portal, the Aura of this Portal will be revealed to all other Survivors.
+  • Survivors sealing off a Portal will be faced with Skill Checks . However, these don't have a Great Skill Check area.
+  • It takes one Survivor 12 seconds to dig a Portal up. If multiple Survivors perform this interaction, an efficiency penalty of 33 % (2 Survivors) or 50 % (3+ Survivors) is applied to that action speed.
+  • If multiple Survivors perform this interaction, an efficiency penalty of 33 % (2 Survivors) or 50 % (3+ Survivors) is applied to that action speed.
+  • It takes The Demogorgon 1 second to set a Portal.
+  • It takes The Demogorgon 1.5 seconds to enter a Portal.
+  • The default Power Recovery takes 14 seconds .
+  • The default post-Teleportation Stealth lasts for 2 seconds .
+  • The time taken to travel from one Portal to another ranges from 1.5 to 3 seconds depending on the distance that is being traveled.
+  • The Demogorgon traverses the Upside Down at a speed of roughly 425% or 17 m/s without the use of any Add-ons.
+  • It takes The Demogorgon 1 second to fully charge Shred .
+  • The default Shred cool-down lasts for 2.25 seconds . If Shred hits a Pallet , the cool-down will last for 2 seconds . If Shred hits a Survivor , the cool-down will last for 3 seconds . Shred must be charged to at least 65 % to ensue in a pounce, otherwise The Demogorgon will perform a normal Lunge . Shred increases The Demogorgon's Field of View by 15 ° and boosts his Movement speed to 460 % or 18.4 m/s , for a maximum distance of 11 metres . Shred will go forward about 8.89 to 11.65 meters over a period of 0.483 to 0.633 seconds .
+  • If Shred hits a Pallet , the cool-down will last for 2 seconds .
+  • If Shred hits a Survivor , the cool-down will last for 3 seconds .
+  • Shred must be charged to at least 65 % to ensue in a pounce, otherwise The Demogorgon will perform a normal Lunge .
+  • Shred increases The Demogorgon's Field of View by 15 ° and boosts his Movement speed to 460 % or 18.4 m/s , for a maximum distance of 11 metres .
+  • Shred will go forward about 8.89 to 11.65 meters over a period of 0.483 to 0.633 seconds .
+
+▶ 附加品-來自深淵 [ ]
+
+────────────────────────────────────────
+【成就 [ ]】
+────────────────────────────────────────
+隨著章節離開《黎明死線》，不再有與 南茜 相關的成就。
+
+────────────────────────────────────────
+【自定义外观选项 [ ]】
+────────────────────────────────────────
+玩家们可以从套装中挑选部件来自定他们的角色。血衣会在魔王每次转生达到 4、5、6 转后获得 1 个，共 3 个。
+魔王的服装包含以下:
+
+▶ 预设 [ ]
+
+▶ 转生 [ ]
+
+▶ 商城 [ ]
+
+────────────────────────────────────────
+【DLC [ ]】
+────────────────────────────────────────
+主要文章： DLC
+魔王目前是 1 个 DLC 的一部份內容
+
+▶ 可购买的 DLC [ ]
+  • 章节13：怪奇物语
+
+────────────────────────────────────────
+【細項 [ ]】
+────────────────────────────────────────
+  • 魔王 是唯一一種非人類殺手在 黎明死缐 ，其余所有殺手生前都是人類。
+  • 魔王 是第十位被加進 Dead by Daylight 的授權角色。 魔王是第六位被加入的授權殺手。
+  • 魔王是第六位被加入的授權殺手。
+  • 魔王 featured in Dead by Daylight was modelled after the Demogorgon seen in a post-credit scene of the last episode of Stranger Things' Season 3.
+  • 魔王 is the second killer to have a unique terror radius and chase music, the first being The Shape .
+  • 魔王 is the third Killer to break Generators and Pallets with its hands, albeit using both of them.
+  • 魔王 is the fourth Killer to be able to teleport.
+  • Unlike most other tall Killers, 魔王 does not step, but rather crawls through Windows to get to the other side.
+  • 魔王 is one of a few Killers to have a unique Hatch-closing animation.
+  • 魔王's footsteps can be heard within a radius of 16 metres .
+  • The name of 魔王's Power, Of the Abyss , may be a direct reference to Dungeons and Dragons 5th Edition, as Demogorgon in Dungeons and Dragons appears as an enemy in the adventure "Out of the Abyss"
+
+────────────────────────────────────────
+【圖庫 [ ]】
+────────────────────────────────────────
+了解更多： 魔王相關圖庫

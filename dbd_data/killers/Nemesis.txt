@@ -1,0 +1,218 @@
+【页面标题】Nemesis
+==================================================
+Nemesis 是 黎明杀机 中的 37 位 殺手 之一。
+他是 章節20:惡靈古堡 中所推出的一名殺手，此DLC發布於2021年06月15日。
+他來源於電子遊戲系列《生化危機》，具體來說是2020年重製版《生化危機3》。
+
+────────────────────────────────────────
+【目录】
+────────────────────────────────────────
+  • 1 概述
+  • 2 背景故事
+  • 3 装备配置 3.1 Nemesis的技能 3.1.1 转生
+  • 3.1 Nemesis的技能 3.1.1 转生
+  • 3.1.1 转生
+  • 4 裝備 4.1 武器：雙拳 4.2 力量：T病毒 4.2.1 Power Trivia 4.3 T病毒的附加品-
+  • 4.1 武器：雙拳
+  • 4.2 力量：T病毒 4.2.1 Power Trivia
+  • 4.2.1 Power Trivia
+  • 4.3 T病毒的附加品-
+  • 5 成就
+  • 6 自定义外观选项 6.1 预设 6.2 转生 6.2.1 技能护符 6.3 商城
+  • 6.1 预设
+  • 6.2 转生 6.2.1 技能护符
+  • 6.2.1 技能护符
+  • 6.3 商城
+  • 7 DLC 7.1 可购买的 DLC
+  • 7.1 可购买的 DLC
+  • 8 更新日志 8.1 补丁 #.#.#
+  • 8.1 补丁 #.#.#
+  • 9 冷知识
+  • 10 视频
+  • 11 图库 11.1 游戏内图片
+  • 11.1 游戏内图片
+
+────────────────────────────────────────
+【概述 [ ]】
+────────────────────────────────────────
+Nemesis 是一名不屈不撓的殺手，可以從中距離發動觸手攻擊，並可以讓喪屍在區域內遊蕩作為支援。
+他的專屬技能， 致命追蹤者 、 歇斯底里 和 爆發 ，能讓他迅速伏擊逃生者，同時在傷害或勾住逃生者時為其帶來迷惑與恐懼。 操作難易度為 適中 (基於熟悉他的玩法以及學習他的技能所需付出的時間和努力)
+
+────────────────────────────────────────
+【背景故事 [ ]】
+────────────────────────────────────────
+由保护伞公司设计的Nemesis是一种几乎无可阻挡的有机生物武器，专门用于追踪并消灭其目标。作为暴君T-103系列的一部分，此物种被植入了Ne-Alpha 寄生虫，因而有着更高的智力与感知力。它在首次任务中被投放至浣熊市，其目标只有一个：消灭S.T.A.R.S.成员。Nemesis在城市中横冲直撞，并多次直面吉儿·瓦伦丁，尽管后者成功逃脱，但他从未被甩开。正当他即将消灭目标时，一阵奇怪的迷雾降临，与混乱城市中的烟尘混杂在一起。这种现象对他来说不算什么——刺骨的冰冷与含氧量降低从来都不是威胁。重要的是他要进入迷雾，继续执行任务：找到S.T.A.R.S.，消灭S.T.A.R.S.，以及任何进行阻拦的人。
+
+────────────────────────────────────────
+【装备配置 [ ]】
+────────────────────────────────────────
+
+▶ Nemesis的技能 [ ]
+Nemesis 有 3 个专属的 技能 ：
+你被設計用於追蹤並消滅目標。
+  • 比賽開始時，全部 逃生者 的 氣場 將顯示 7 / 8 / 9 秒。
+  • 每當有逃生者的氣場顯示一定的範圍時，該 持續 時間 +2秒 。
+致命追蹤者受益於自身。 “......它知道自己想要什麼，並且在得到之前絕不停下。” —— 卡洛斯·奧利維拉
+你知道如何虐殺小隊成員已引起恐慌。 有健康逃生者陷入 受傷狀態 時，所有受傷逃生者會受到 渾然不覺 狀態 影響，持續 20 / 25 / 30 秒。 歇斯底里每 30秒 只能觸發一次。 “抱歉我有點一驚一乍了，我也不知道自己會遇到什麼。” —— 羅伯特·肯多
+NE-α 寄生蟲提升了你的智力與感知力，使你能夠鋪設陷阱。 被你破壞的 發電機 會顯示 黃色 的 氣場 。
+  • 有 逃生者 陷入 瀕死狀態 時，所有受影響的發電機都會爆炸。
+  • 進度立刻回退 -10% 。
+  • 當發電機爆炸時，正在修理的逃生者將發出尖叫並受到 無法行動 狀態 ，持續 12 / 14 / 16 秒。
+爆發 的冷卻時間為 30秒 。 “它還會用武器?” —— 吉兒·瓦倫丁
+
+▶ 转生 [ ]
+转生 Nemesis 会自动将他的可分享技能 等级 I 添加到所有杀手的技能库中，並解锁其他杀手可在 血网 升级的能力。
+再转生两次 Nemesis 将会自动把 等级 II 和 等级 III 添加到所有杀手的技能库里。
+
+────────────────────────────────────────
+【裝備 [ ]】
+────────────────────────────────────────
+
+▶ 武器：雙拳 [ ]
+強大的手臂可以迅速制伏目標。
+
+▶ 力量：T病毒 [ ]
+这种病毒可以引发极端变异并感染给其他人。副作用包括更强的进攻性与生体素质。
+特殊攻击：触手攻击
+长按力量键可蓄力攻击。蓄力之后，按下攻击键即可释放触手攻击。使用触手攻击命中逃生者会使其受到污染状态影响并提升你的变异等级。如果逃生者已被污染，触手攻击则会使其损失生命值。
+逃生者可以使用在补给箱内找到的疫苗治疗自身或其他人的污染状态。疫苗的数量有限。使用疫苗后，逃生者的位置会被杀手本能发现。
+变异等级：你的力量会随着变异等级提升而增长。在变异等级2时，触手攻击的范围会提升。在变异等级3时，触手攻击能够摧毁 木板 或可破坏墙壁 易碎的木门 。T 病毒图标显示了当前的变异等级。
+特殊敌人：丧尸
+丧尸攻击逃生者时，会使其受到污染状态影响。如果逃生者已被污染，则其生命值会受到损伤。
+可以通过触手攻击消灭丧尸以提升你的变异等级，同时逃生者也可以利用 木板 消灭丧尸。被消灭的丧尸会在短时间后重生。
+
+▶ Power Trivia [ ]
+Movement Speeds:
+  • Charging/Holding Tentacle Strike while in MR1/MR2 : 3.8 m/s
+  • Charging/Holding Tentacle Strike while in MR3 : 4.0 m/s
+  • Tentacle Strike cool-down: 4.2 m/s This applies to cancelling the attack.
+  • This applies to cancelling the attack.
+Tentacle Strike:
+  • Charge time: 0.35 seconds
+  • Charge and hold Movement speed: 3.8 m/s
+  • Cancellation Cool-down time: 1.5 seconds
+  • Cool-down Movement speed: 脚本错误：函数“clro”不存在。
+  • Attack ranges: Mutation Rates 1 & 2 : 脚本错误：函数“clro”不存在。 Mutation Rate 3 : 脚本错误：函数“clro”不存在。
+  • Mutation Rates 1 & 2 : 脚本错误：函数“clro”不存在。
+  • Mutation Rate 3 : 脚本错误：函数“clro”不存在。
+  • Attack Open time: 脚本错误：函数“clro”不存在。
+  • Attack Hit time: 脚本错误：函数“clro”不存在。
+  • Attack Cool-down: 脚本错误：函数“clro”不存在。
+Mutation Rate:
+  • Thresholds: MR1 to MR2: 脚本错误：函数“clror”不存在。 Contamination Points MR2 to MR3: 脚本错误：函数“clro”不存在。 Contamination Points MR Total Requirement: 脚本错误：函数“clro”不存在。 Contamination Points The total requirement refers to how many Contamination points are required to reach MR3 from MR1 .
+  • MR1 to MR2: 脚本错误：函数“clror”不存在。 Contamination Points
+  • MR2 to MR3: 脚本错误：函数“clro”不存在。 Contamination Points
+  • MR Total Requirement: 脚本错误：函数“clro”不存在。 Contamination Points The total requirement refers to how many Contamination points are required to reach MR3 from MR1 .
+  • The total requirement refers to how many Contamination points are required to reach MR3 from MR1 .
+  • Contamination Points: Contaminating Survivors with a Tentacle Strike : 脚本错误：函数“clro”不存在。 Contamination Points Hitting contaminated Survivors with a Tentacle Strike : 脚本错误：函数“clro”不存在。 Contamination Point Destroying Zombies with a Tentacle Strike : 脚本错误：函数“clro”不存在。 Contamination Point Destroying Zombies any other way: 脚本错误：函数“clro”不存在。 Contamination Points
+  • Contaminating Survivors with a Tentacle Strike : 脚本错误：函数“clro”不存在。 Contamination Points
+  • Hitting contaminated Survivors with a Tentacle Strike : 脚本错误：函数“clro”不存在。 Contamination Point
+  • Destroying Zombies with a Tentacle Strike : 脚本错误：函数“clro”不存在。 Contamination Point
+  • Destroying Zombies any other way: 脚本错误：函数“clro”不存在。 Contamination Points
+Contamination:
+  • Hindered strength: 脚本错误：函数“clror”不存在。
+  • Hindered duration: 脚本错误：函数“clro”不存在。
+  • Killer Instinct duration: 脚本错误：函数“clro”不存在。
+  • Vaccination duration: 脚本错误：函数“clro”不存在。
+  • Supply Crate Opening time: 脚本错误：函数“clro”不存在。
+  • Supply Crate Closing timer: 脚本错误：函数“clro”不存在。 This refers to how long a Supply Crate remains open if the Vaccine is not retrieved from it.
+  • This refers to how long a Supply Crate remains open if the Vaccine is not retrieved from it.
+Zombie Behaviour:
+Main Article: Zombies
+  • Zombies spawn out of the ground beneath a randomly chosen package.lua第80行Lua错误：module 'Module:Datatable/Icons' not found .
+  • Zombies will react to all sorts of noises produced by Survivors, e.g. rushed actions, Generator Repairs, Chest Unlocks, etc.
+  • Zombies shrink their collision hitbox when blinded, allowing Survivors to pass by them.
+  • Initial Spawn delay: 脚本错误：函数“clror”不存在。 This refers to how long it takes after loading into a Trial for the Zombies to spawn.
+  • This refers to how long it takes after loading into a Trial for the Zombies to spawn.
+  • Destruction animation: 脚本错误：函数“clro”不存在。
+  • Spawn animation: 脚本错误：函数“clro”不存在。
+  • Blind Stun timer: 脚本错误：函数“clro”不存在。
+  • Fall height threshold: 脚本错误：函数“clro”不存在。 This refers to how far a Zombie must drop to be considered falling.
+  • This refers to how far a Zombie must drop to be considered falling.
+  • Fall Stun timer: 脚本错误：函数“clro”不存在。
+  • Idle timer: 脚本错误：函数“clro”不存在。 This refers to how long Zombies idle before starting to patrol after (re-)spawning.
+  • This refers to how long Zombies idle before starting to patrol after (re-)spawning.
+Zombie Attack:
+  • Attack Open time: 脚本错误：函数“clror”不存在。
+  • Attack Hit time: 脚本错误：函数“clro”不存在。
+  • Attack Cool-down time: 脚本错误：函数“clro”不存在。
+Zombie Statistics:
+Zombie Detection Radius and Angles visualised.
+  • Walking speed: 脚本错误：函数“clror”不存在。
+  • Detection range: 脚本错误：函数“clro”不存在。 This refers to the range within which a Zombie will start chasing a Survivor, if the Survivor is in its Field of View .
+  • This refers to the range within which a Zombie will start chasing a Survivor, if the Survivor is in its Field of View .
+  • Detection half-angle: 脚本错误：函数“clro”不存在。 This refers to how far to the left or right a Zombie can spot Survivors in their Field of View from an imagined centre line.
+  • This refers to how far to the left or right a Zombie can spot Survivors in their Field of View from an imagined centre line.
+  • Detection boundary: 脚本错误：函数“clro”不存在。 This refers to the distance a Survivor must be from a Zombie for the Zombie to stop chasing them.
+  • This refers to the distance a Survivor must be from a Zombie for the Zombie to stop chasing them.
+  • Audio Detection range: 脚本错误：函数“clro”不存在。
+Pitch: This refers to the maximum vertical viewing angle The Nemesis is allowed from the horizon ( 0 ° ) while charging and holding Tentacle Strike :
+  • Maximum Pitch: 脚本错误：函数“clror”不存在。
+  • Minimum Pitch: 脚本错误：函数“clro”不存在。
+
+▶ T病毒的附加品- [ ]
+  • 喪屍 偵測範圍 增加 2米 。
+  • 喪屍 視野範圍 增加 10度 。
+  • 喪屍 偵測範圍 增加 4米 。
+  • 喪屍 視野範圍 增加 18度 。
+
+────────────────────────────────────────
+【成就 [ ]】
+────────────────────────────────────────
+主要内容： 成就
+与 Nemesis 相关的成就有 2 个：
+
+────────────────────────────────────────
+【自定义外观选项 [ ]】
+────────────────────────────────────────
+玩家们可以从套装中挑选部件来自定他们的角色。血衣会在每次转生达到 4、5、6 转后获得 1 个，共 3 个。
+Nemesis的服装包含以下:
+
+▶ 预设 [ ]
+
+▶ 转生 [ ]
+
+▶ 技能护符 [ ]
+
+▶ 商城 [ ]
+
+────────────────────────────────────────
+【DLC [ ]】
+────────────────────────────────────────
+主要文章： DLC
+Nemesis目前是 1 个 DLC 的一部份內容
+
+▶ 可购买的 DLC [ ]
+  • 章节 20：生化危机
+
+────────────────────────────────────────
+【更新日志 [ ]】
+────────────────────────────────────────
+
+▶ 补丁 #.#.# [ ]
+  • 增强 ：Buff
+  • 削弱 ：Nerf
+  • 修改 ：Change
+  • 重制 ：Rework
+  • 体验质量 ：Quality of Life
+  • 反转 ：Reversal
+
+────────────────────────────────────────
+【冷知识 [ ]】
+────────────────────────────────────────
+  • Nemesis 的冷知识 冷知识
+  • 冷知识
+
+────────────────────────────────────────
+【视频 [ ]】
+────────────────────────────────────────
+
+────────────────────────────────────────
+【图库 [ ]】
+────────────────────────────────────────
+
+▶ 游戏内图片 [ ]
+  • Nemesis Nemesis
+  • Nemesis（人形肖像渲染图） Nemesis（人形肖像渲染图）
+  • Nemesis（背景画像） Nemesis（背景画像）
+  • 图片的描述 图片的描述
